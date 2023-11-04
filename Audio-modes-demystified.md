@@ -4,13 +4,15 @@
 
 DDR, popn, etc, including many older versions of games (IIDX24 and below).
 
-Highest latency, but compatible with basically everything. Allows for multiple audio streams.
+Highest latency, but compatible with basically everything. Allows for multiple audio streams. Audio can be captured.
 
 ### WASAPI shared mode
 
 Used by some games.
 
-High latency, compatible with most devices. Allows for multiple streams.
+Some games using WASAPI exclusive mode can be patched (DLL hex edit) to use shared mode instead.
+
+High latency, compatible with most devices. Allows for multiple streams. Audio can be captured.
 
 You may need to set "Default Format" to the correct sample rate in Windows audio settings before starting the game.
 
@@ -18,11 +20,15 @@ You may need to set "Default Format" to the correct sample rate in Windows audio
 
 IIDX25-30 (LDJ), SDVX (nemsys), Gitadora, etc. Used by most newer games. Only allows one audio stream at a time (i.e., the game takes over all of audio)
 
+Audio cannot be captured, so a workaround is needed to record or share the audio stream.
+
 Low latency, requires that audio device supports exclusive mode at the correct sample rate. Needs "Allow applications to take exclusive control" setting enabled in Windows audio settings, on by default.
 
 ### ASIO
 
 Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB), as the game directly communicates with the audio card, skipping Windows audio layers.
+
+Audio cannot be captured, so a workaround is needed to record or share the audio stream.
 
 So far, only IIDX TDJ and SDVX VM support ASIO. They both require a specific sound card, Asus Xonar AE - the games will specifically look for this audio card by default and use it.
 
