@@ -24,7 +24,9 @@ Low latency, requires that audio device supports exclusive mode at the correct s
 
 Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB)
 
-So far, only IIDX TDJ and SDVX VM support ASIO. They both require a specific sound card, Asus Xonar AE. You can use options in Spice (-iidxasio and -sp2x-sdvxasio) to override this to use your own ASIO sound card. IIDX works reliably with some cards. No known cards for SDVX.
+So far, only IIDX TDJ and SDVX VM support ASIO. They both require a specific sound card, Asus Xonar AE - the games will specifically look for this audio card by default and use it.
+
+You can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO sound card. IIDX works reliably with some cards. No known cards for SDVX.
 
 # Spice audio hooks
 
