@@ -19,4 +19,4 @@
 
 ### Other issues
 
- * For more, please see the GitHub issue tracker.
+ * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
