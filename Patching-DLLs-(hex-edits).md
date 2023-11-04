@@ -1,10 +1,10 @@
 ## Using built-in patches
 
-SpiceTools does have the ability to apply known patches to the DLL using the Patches tab in the UI. However, the list of patches is not being updated in this fork.
+SpiceTools does have the ability to apply known patches to the DLL using the Patches tab in the UI. The built-in patches have not been updated since around 2021, and is not being updated in this fork.
 
 ## External patcher websites
 
-Instead, please use [Bemani Patcher](https://mon.im/bemanipatcher/) or other similar sites.
+Use [Bemani Patcher](https://mon.im/bemanipatcher/) or other similar sites.
 
 ## Manually adding patches.json for spice
 
