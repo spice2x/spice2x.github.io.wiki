@@ -54,4 +54,7 @@ This is especially true if you are using software ASIO drivers (ASIO4ALL or Flex
 
 [REAL](https://github.com/miniant-git/REAL) to minimize DSound and shared mode WASAPI latency.
 
+[win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application
+
+
 
