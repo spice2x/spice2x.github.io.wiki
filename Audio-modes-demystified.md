@@ -32,6 +32,12 @@ Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and 
 
 Use:
 
-* `-audiohookdisable` to disable all of this; can be useful if you run into trouble, or to minimize latency.
+* `-audiohookdisable` to disable all spice audio hooks; can be useful if you run into trouble, or to minimize latency.
 * `-audiobackend asio` to convert WASAPI exclusive to ASIO.
+* `-asiodriverid` to change your ASIO output device. This requires a number. If you don't know what number to use, open up log.txt to see the list of ASIO devices on your PC.
+
+Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio hook, as conversions via the audio hook will add to latency.
+
+This is especially true if you are using software ASIO drivers (ASIO4All or FlexASIO). Effectively, you are converting WASAPI Exclusive, to ASIO, then again back to WASAPI (shared) then finally to your audio device. This results in noticeably higher latency compared to just setting up the game to output shared mode directly to your audio device.
+
 
