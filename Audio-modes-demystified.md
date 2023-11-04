@@ -10,8 +10,6 @@ Highest latency, but compatible with basically everything. Allows for multiple a
 
 Used by some games.
 
-Some games using WASAPI exclusive mode can be patched (DLL hex edit) to use shared mode instead.
-
 High latency, compatible with most devices. Allows for multiple streams. Audio can be captured.
 
 You may need to set "Default Format" to the correct sample rate in Windows audio settings before starting the game.
@@ -20,9 +18,11 @@ You may need to set "Default Format" to the correct sample rate in Windows audio
 
 IIDX25-30 (LDJ), SDVX (nemsys), Gitadora, etc. Used by most newer games. Only allows one audio stream at a time (i.e., the game takes over all of audio)
 
-Audio cannot be captured, so a workaround is needed to record or share the audio stream.
+Some games using WASAPI exclusive mode can be patched (DLL hex edit) to use shared mode instead.
 
 Low latency, requires that audio device supports exclusive mode at the correct sample rate. Needs "Allow applications to take exclusive control" setting enabled in Windows audio settings, on by default.
+
+Audio cannot be captured, so a workaround is needed to record or share the audio stream.
 
 ### ASIO
 
