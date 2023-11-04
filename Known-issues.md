@@ -1,0 +1,22 @@
+### General
+
+ * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
+
+### Hangs and crashes
+
+ * Gitadora boots but hangs trying to display card-in scene on some AMD Ryzen processors - e.g., 3900X, 5950X, and others.
+   * This is a [known hardware issue](https://github.com/ValveSoftware/Proton/issues/838)
+   * As a workaround, try disabling SMT in the BIOS, or try Process Affinity option in spice2x and limit the game to half the processors available.
+
+### Graphics
+
+ * EG may launch at wrong refresh rate when using the auto-rotate option. Please enable -9on12 and -graphics-force-refresh to work around this.
+ * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
+   * Additionally, there is also no linear filtering that can be enabled in windowed mode.
+   * It's unlikely that these issues will be solved in the future.
+ * Multi-monitor games (TDJ, VM, etc) don't play nice with -monitor option. As a workaround, change the primary monitor before launching.
+ * Multi-monitor games (TDJ, VM, etc) don't work well with windowed mode (-w). Namely, interacting with subscreen will not work as expected. Please use full screen mode.
+
+### Other issues
+
+ * For more, please see the GitHub issue tracker.
