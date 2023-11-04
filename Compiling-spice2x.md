@@ -4,7 +4,7 @@ Use Docker scripts included with source (build_docker.sh / build_docker.bat). Th
 
 ### Arch
 
-See README.md included in the source file for more details on compiling. Arch Linux is
+See README.md included in the source file for more details on compiling on Arch Linux.
 
 If you're on Windows, WSL with Arch should also work in theory.
 
