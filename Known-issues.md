@@ -11,7 +11,7 @@
 
 ### Graphics
 
- * EG may launch at wrong refresh rate when using the auto-rotate option. Please enable -9on12 and -graphics-force-refresh to work around this.
+ * EG may launch at wrong refresh rate when using the auto-rotate option. Please enable `-9on12` and `-graphics-force-refresh` to work around this.
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
