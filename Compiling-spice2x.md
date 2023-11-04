@@ -1,6 +1,6 @@
 ### Recommended method - Docker
 
-Use Docker scripts included with source (build_docker.sh / build_docker.bat). The Docker image is based on Arch.
+Use Docker scripts included with source (build_docker.sh / build_docker.bat). The Docker image is based on Arch. This is the method used to produce release packages.
 
 ### Ubuntu
 
