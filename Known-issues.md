@@ -16,7 +16,7 @@
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
  * Multi-monitor games (TDJ, VM, etc) don't play nice with -monitor option. As a workaround, change the primary monitor before launching.
- * Multi-monitor games (TDJ, VM, etc) don't work well with windowed mode (-w). Namely, interacting with subscreen will not work as expected. Please use full screen mode.
+ * Multi-monitor games (TDJ, VM, etc) don't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode.
  * -graphics-single-adapter doesn't work for Nostalgia, it'll just use 2 displays anyway.
 
 ### I/O
