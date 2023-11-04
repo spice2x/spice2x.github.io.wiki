@@ -22,7 +22,7 @@ Low latency, requires that audio device supports exclusive mode at the correct s
 
 ### ASIO
 
-Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB)
+Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB), as the game directly communicates with the audio card, skipping Windows audio layers.
 
 So far, only IIDX TDJ and SDVX VM support ASIO. They both require a specific sound card, Asus Xonar AE - the games will specifically look for this audio card by default and use it.
 
