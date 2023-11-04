@@ -28,7 +28,7 @@ So far, only IIDX TDJ and SDVX VM support ASIO. They both require a specific sou
 
 # Spice audio hooks
 
-Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO or waveOut. waveOut is not recommended. To be clear, MUST be set to WASAPI exclusive mode for this to work.
+Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO or waveOut. waveOut is not recommended. To be clear, MUST be set to WASAPI exclusive mode for this to work. Otherwise, spice hooks will not hook.
 
 Use:
 
