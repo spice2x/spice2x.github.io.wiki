@@ -7,6 +7,7 @@
  * Gitadora boots but hangs trying to display card-in scene on some AMD Ryzen processors - e.g., 3900X, 5950X, and others.
    * This is a [known hardware issue](https://github.com/ValveSoftware/Proton/issues/838)
    * As a workaround, try disabling SMT in the BIOS, or try Process Affinity option in spice2x and limit the game to half the processors available.
+ * DDR is known to crash when you change window decoration (borderless window) - option has been disabled in the UI.
 
 ### Graphics
 
