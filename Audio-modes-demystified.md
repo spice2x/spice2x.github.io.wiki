@@ -40,7 +40,7 @@ Use:
 
 Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio hook, as conversions via the audio hook will add to latency.
 
-This is especially true if you are using software ASIO drivers (ASIO4ALL or FlexASIO). Effectively, you are converting WASAPI Exclusive, to ASIO, then again back to WASAPI (shared or exclusive) then finally to your audio device. This results in noticeably higher latency compared to just setting up the game to output shared mode directly to your audio device. Therefore, unless you have an odd configuration that requires up- or down-sampling, it is **not** recommended that you use ASIO4ALL or FlexASIO.
+This is especially true if you are using software ASIO drivers (ASIO4ALL or FlexASIO). Effectively, you are converting WASAPI Exclusive, to ASIO, then again back to WASAPI (shared or exclusive) then finally to your audio device. This results in noticeably higher latency compared to just setting up the game to output shared mode directly to your audio device. Therefore, unless you have an incompatibility issue, it is **not** recommended that you use software ASIO drivers.
 
 # Other audio hooks and hacks
 
