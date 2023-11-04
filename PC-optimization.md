@@ -1,5 +1,8 @@
 To reduce desyncs, frame drops, and stuttering:
 
+## General advice
+* Follow https://iidx.org/infinitas_pc - do it for spice(64).exe instead of bm2dx.exe, of course.
+
 ## CPU
 * Set Windows power profile to High Performance to keep the processor frequencies high.
 * Use Process Affinity (-sp2x-processaffinity) to avoid using the lower-numbered processors. Avoiding the first physical core is especially helpful since it tends to be busy with various affinitized work and drivers.
@@ -20,4 +23,3 @@ To reduce desyncs, frame drops, and stuttering:
 ## Other tips
 
 * Don't leave spicecfg.exe open, due to the way the ImGUI framework is designed, it uses a lot of CPU cycles painting the UI.
-* Follow https://iidx.org/infinitas_pc - do it for spice(64).exe instead of bm2dx.exe, of course
