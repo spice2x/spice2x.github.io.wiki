@@ -19,7 +19,3 @@ To reduce desyncs, frame drops, and stuttering:
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible.
-
-## Other tips
-
-* Don't leave spicecfg.exe open, due to the way the ImGUI framework is designed, it uses a lot of CPU cycles painting the UI.
