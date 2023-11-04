@@ -28,7 +28,7 @@ So far, only IIDX TDJ and SDVX VM support ASIO. They both require a specific sou
 
 You can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO sound card. IIDX works reliably with some cards. No known cards for SDVX.
 
-# Spice audio hooks
+# Spice audio hook
 
 Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO. To be clear, MUST be set to WASAPI exclusive mode for this to work. Otherwise, spice hooks will not hook.
 
