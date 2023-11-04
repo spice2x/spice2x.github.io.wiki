@@ -1,10 +1,10 @@
 ### Recommended method - Docker
 
-Use Docker scripts included with source (build_docker.sh / build_docker.bat). The Docker image is based on Arch. This is the method used to produce release packages.
+Use Docker scripts included with source (`build_docker.sh` / `build_docker.bat`). The Docker image is based on Arch. This is the method used to produce release packages.
 
 ### Arch
 
-See README.md included in the source file for more details on compiling on Arch Linux.
+See `README.md` included in the source file for more details on compiling on Arch Linux.
 
 If you're on Windows, WSL with Arch should also work in theory.
 
