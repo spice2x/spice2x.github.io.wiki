@@ -52,7 +52,7 @@ This is especially true if you are using software ASIO drivers (ASIO4ALL or Flex
 
 [hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) to use WASAPI instead of DSound.
 
-[REAL](https://github.com/miniant-git/REAL) to minimize DSound and shared mode WASAPI latency.
+[REAL](https://github.com/miniant-git/REAL)to minimize DSound and shared mode WASAPI latency - works well for popn.
 
 [win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application
 
