@@ -17,8 +17,8 @@
    * It's unlikely that these issues will be solved in the future.
  * Multi-monitor games (TDJ, VM, etc) don't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * Multi-monitor games (TDJ, VM, etc) don't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode.
- * -graphics-single-adapter doesn't work for Nostalgia, it'll just use 2 displays anyway.
- * Image resize and window resize options (F11) do not work with Jubeat.
+ * [-graphics-single-adapter doesn't work for Nostalgia, it'll just use 2 displays regardless.](https://github.com/spice2x/spice2x.github.io/issues/19)
+ * [Image resize and window resize options (F11) do not work with Jubeat.](https://github.com/spice2x/spice2x.github.io/issues/66)
  
 ### I/O
 
