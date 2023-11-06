@@ -19,4 +19,4 @@ To reduce desyncs, frame drops, and stuttering:
 * Play at the right refresh rate; 60Hz for most games, and 120Hz for IIDX/SDVX when enabled. Sure, you can boot the game with various hacks at different refresh rate (like 165Hz) but there is no guarantee that the game will behave correctly.
 
 ## Audio
-* Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible.
+* Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
