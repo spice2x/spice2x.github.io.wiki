@@ -2,6 +2,7 @@ To reduce desyncs, frame drops, and stuttering:
 
 ## General advice
 * Having a powerful PC with expensive CPU and GPU will not automatically let you run these games better. In fact, it can actually run worse - read below.
+* On the contrary; it is no longer recommended that you buy used Office computers (Optiplex) for this purpose. Newer games run on low-spec "gaming" PCs, so you'll want a standard form factor PC with upgradable parts.
 
 ## CPU
 * Set Windows power profile to `High Performance` to keep the processor frequencies high.
