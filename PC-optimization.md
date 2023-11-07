@@ -29,7 +29,7 @@ To reduce desyncs, frame drops, and stuttering:
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
-* Don't run audio over HDMI or DisplayPort.
+* Don't run audio over HDMI or DisplayPort as they may add significant latency. Some games are incompatible with this unless patched.
 
 ## Memory and disk
 * It is indeed recommended that you disable paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is strongly recommended for playing these games.
