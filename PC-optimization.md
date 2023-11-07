@@ -11,6 +11,7 @@ To reduce desyncs, frame drops, and stuttering:
   * Instead of setting an entire profile, you could also edit an existing profile and change `Minimum processor state` to 100%.
 * Use Process Affinity (`-sp2x-processaffinity`) to avoid using the lower-numbered processors.
   * Avoiding the first physical core is especially helpful since it tends to be busy with various affinitized work and drivers.
+  * If you have a hybrid processor (hetero-genius configuration with E-Cores and P-Cores) - use this to run the games on the powerful cores.
 * Process Priority (`-sp2x-processpriority`) can help but it's recommended that you just leave it to the default.
 * For newer games, get CPUs that support SSE4.2 and AVX2 instruction set, as they will require it. If you have a CPU built in the last decade, you're probably fine.
   * Some workarounds exist to patch out unsupported instructions, but you may be missing features.
