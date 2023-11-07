@@ -13,7 +13,6 @@ To reduce desyncs, frame drops, and stuttering:
 * Process Priority (`-sp2x-processpriority`) can help but it's recommended that you just leave it to the default.
 * If `log.txt` tends to be spammed with messages, it can affect performance; set Log Level (`-loglevel`) to Fatal if this becomes an issue.
   * Remember to set it back to the default if you want to share `log.txt` with others for troubleshooting.
-* If you're on a laptop, make sure it's plugged into a power source. 
 
 ## GPU
 
@@ -22,16 +21,24 @@ To reduce desyncs, frame drops, and stuttering:
 * Manually turn off VRR features - G-SYNC, FreeSync, Adaptive Sync should be always OFF.
 * Manually set GPU to `maximum performance` - most games will greatly benefit from this for keeping a steady frame rate.
   * This is especially helpful for high-end GPUs, because they will downclock aggressively for not-so-demanding games (like the games supported by spice) to reduce heat / power.
-* If your laptop has switchable graphics (iGPU + dGPU), make sure it's set to use the dGPU for spice.
 * Play at the right refresh rate; 60Hz for most games, and 120Hz for IIDX/SDVX when enabled.
   * Sure, you can boot the game with various hacks at different refresh rate (like 165Hz) but there is no guarantee that the game will behave correctly.
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
+* Don't run audio over HDMI or DisplayPort.
 
 ## Memory and disk
 * It is indeed recommended that you disable paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is strongly recommended for playing these games.
 * Most modern versions will require that you run the games off an SSD.
+
+## On laptops...
+* It's discouraged that you run these games on a laptop due to endless oddities people have encountered in the past.
+  * The issues range from: display panel not supporting the required resolution, firmware triggering a hard throttle resulting in low performance, audio incompatibility issues, switchable graphics causing games to display a white screen....
+* If you must run on a laptop:
+  * Try to run on an external monitor.
+  * Make sure it's plugged into a power source. 
+  * If you have switchable graphics (iGPU + dGPU), make sure it's set to use the dGPU for spice.
 
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
