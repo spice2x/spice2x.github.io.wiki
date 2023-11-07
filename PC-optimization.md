@@ -33,7 +33,8 @@ To reduce desyncs, frame drops, and stuttering:
 * Don't run audio over HDMI or DisplayPort as they may add significant latency. Some games are incompatible with this unless patched.
 
 ## Memory and disk
-* It is indeed recommended that you disable paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is strongly recommended for playing these games.
+* Make sure you have enough RAM. 4gb isn't going to cut it these days, even on a minimal OS setup.
+* It is indeed recommended that you disable paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is strongly recommended for playing these games. Just make sure you have enough RAM.
 * Most modern versions will require that you run the games off an SSD.
 
 ## On laptops...
