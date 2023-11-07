@@ -17,7 +17,7 @@ To reduce desyncs, frame drops, and stuttering:
 
 ## GPU
 
-* For NVIDIA GPU, use Add NVIDIA application profile (`-sp2x-nvprofile`) option.
+* For NVIDIA GPU, use `Add NVIDIA application profile` (`-sp2x-nvprofile`) option.
   * This will attempt to automatically disable G-SYNC and set power mode to `maximum performance`.
 * Manually turn off VRR features - G-SYNC, FreeSync, Adaptive Sync should be always OFF.
 * Manually set GPU to `maximum performance` - most games will greatly benefit from this for keeping a steady frame rate.
