@@ -12,7 +12,8 @@ To reduce desyncs, frame drops, and stuttering:
 * Use Process Affinity (`-sp2x-processaffinity`) to avoid using the lower-numbered processors.
   * Avoiding the first physical core is especially helpful since it tends to be busy with various affinitized work and drivers.
 * Process Priority (`-sp2x-processpriority`) can help but it's recommended that you just leave it to the default.
-* If `log.txt` tends to be spammed with messages, it can affect performance; set Log Level (`-loglevel`) to Fatal if this becomes an issue.
+* For newer games, get CPUs that support SSE4.2 and AVX2 instruction set, as they will require it. If you have a CPU built in the last decade, you're probably fine.
+  * Some workaround exists to patch out unsupported instructions, but you may be missing features.* If `log.txt` tends to be spammed with messages, it can affect performance; set Log Level (`-loglevel`) to Fatal if this becomes an issue.
   * Remember to set it back to the default if you want to share `log.txt` with others for troubleshooting.
 
 ## GPU
