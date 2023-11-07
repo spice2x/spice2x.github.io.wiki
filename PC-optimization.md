@@ -5,7 +5,9 @@ To reduce desyncs, frame drops, and stuttering:
 * Having a powerful PC with expensive CPU and GPU will not automatically let you run these games better. In fact, it can actually run worse - read below.
 
 ## CPU
-* Set Windows power profile to `High Performance` to keep the processor frequencies high. Arcade cabinets run with similar configurations where CPUs are held at maximum frequency; some of these games depend on this aspect to keep a steady framerate. IIDX, SDVX, and Nostalgia are known to be heavily affected by this. Make sure you turn it back to normal profile when done playing.
+* Set Windows power profile to `High Performance` to keep the processor frequencies high.
+  * Arcade cabinets run with similar configurations where CPUs are held at maximum frequency; some of these games depend on this aspect to keep a steady framerate. IIDX, SDVX, and Nostalgia are known to be heavily affected by this.
+  * Make sure you turn it back to normal profile when done playing.
   * Instead of setting an entire profile, you could also edit an existing profile and change `Minimum processor state` to 100%.
 * Use Process Affinity (`-sp2x-processaffinity`) to avoid using the lower-numbered processors.
   * Avoiding the first physical core is especially helpful since it tends to be busy with various affinitized work and drivers.
