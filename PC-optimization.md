@@ -1,7 +1,6 @@
 To reduce desyncs, frame drops, and stuttering:
 
 ## General advice
-* Follow https://iidx.org/infinitas_pc - do it for spice(64).exe instead of bm2dx.exe, of course.
 * Having a powerful PC with expensive CPU and GPU will not automatically let you run these games better. In fact, it can actually run worse - read below.
 
 ## CPU
@@ -33,3 +32,6 @@ To reduce desyncs, frame drops, and stuttering:
 ## Memory and disk
 * It is indeed recommended that you disable paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is strongly recommended for playing these games.
 * Most modern versions will require that you run the games off an SSD.
+
+## Further reading / Reference
+This page is loosely based on https://iidx.org/infinitas_pc.
