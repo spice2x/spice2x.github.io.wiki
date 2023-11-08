@@ -4,7 +4,7 @@
 
 ### Hangs and crashes
 
- * Gitadora boots but hangs trying to display card-in scene on some processors:
+ * Gitadora boots but hangs trying to display card-in scene on some processors, or shows a black screen on title:
    * AMD Ryzen processors - e.g., 3900X, 5950X, and similar
    * Newer Intel processors (12th gen and up with E/P cores)
    * As a workaround, try disabling SMT in the BIOS, or try Process Affinity option in spice2x and limit the game to fewer processors (maybe ~4 cores total)
