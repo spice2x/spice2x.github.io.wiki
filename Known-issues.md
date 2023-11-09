@@ -42,7 +42,7 @@
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
 
-### Other issues
+## Other issues
 
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
  * Spice ships with ifs_layeredfs built in, but it's an old and slightly broken version. Download a newer version from [ifs_layeredfs](https://github.com/mon/ifs_layeredfs) and add it as a DLL hook.
