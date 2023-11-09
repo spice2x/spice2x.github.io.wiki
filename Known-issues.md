@@ -1,30 +1,46 @@
-### General
+## General
 
  * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
 
-### Hangs and crashes
+## Game-specific
+
+### Gitadora
 
  * Gitadora boots but hangs trying to display card-in scene on some processors, or shows a black screen on title:
    * AMD Ryzen processors - e.g., 3900X, 5950X, and similar
    * Newer Intel processors (12th gen and up with E/P cores)
    * As a workaround, try disabling SMT in the BIOS, or try Process Affinity option in spice2x and limit the game to fewer processors (maybe ~4 cores total)
    * This is possibly a [known hardware issue](https://github.com/ValveSoftware/Proton/issues/838)
+
+### DDR
+
  * DDR is known to crash when you change window decoration (borderless window) - option has been disabled in the UI.
 
-### Graphics
+### SDVX
 
  * EG may launch at wrong refresh rate when using the auto-rotate option. Please enable `-9on12` and `-graphics-force-refresh` to work around this.
+ * VM mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
+ * VM mode doesn't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode instead.
+
+### IIDX
+
+ * Camera hook does not work for IIDX 26 and above.
+ * TDJ mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
+ * TDJ doesn't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode instead.
+
+### Nostalgia
+
+ * [-graphics-single-adapter doesn't work for Nostalgia, it'll just use 2 displays regardless.](https://github.com/spice2x/spice2x.github.io/issues/19)
+
+### Jubeat
+
+ * [Image resize and window resize options (F11) do not work with Jubeat.](https://github.com/spice2x/spice2x.github.io/issues/66)
+
+## Graphics
+
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
- * Multi-monitor games (TDJ, VM, etc) don't play nice with -monitor option. As a workaround, change the primary monitor before launching.
- * Multi-monitor games (TDJ, VM, etc) don't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode.
- * [-graphics-single-adapter doesn't work for Nostalgia, it'll just use 2 displays regardless.](https://github.com/spice2x/spice2x.github.io/issues/19)
- * [Image resize and window resize options (F11) do not work with Jubeat.](https://github.com/spice2x/spice2x.github.io/issues/66)
- 
-### I/O
-
- * Camera hook does not work for IIDX 26 and above.
 
 ### Other issues
 
