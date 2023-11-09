@@ -21,12 +21,14 @@
  * EG may launch at wrong refresh rate when using the auto-rotate option. Please enable `-9on12` and `-graphics-force-refresh` to work around this.
  * VM mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * VM mode doesn't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode instead.
+ * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
 
 ### IIDX
 
  * Camera hook does not work for IIDX 26 and above.
  * TDJ mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * TDJ doesn't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode instead.
+ * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
 
 ### Nostalgia
 
