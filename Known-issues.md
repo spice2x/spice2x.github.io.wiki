@@ -30,7 +30,7 @@
  * Note that a touch screen is not required to play VM mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
  * Touch screen input must go to the *MAIN SCREEN*. To fix this, press Win+R, type `%windir%\explorer.exe shell:::{80F3F1D5-FECA-45F3-BC32-752C152E456E}`, press OK, and click on Setup, follow the wizard so that your inputs go to the main screen. If you did it correctly, when you touch the touch screen, the mouse cursor should show on the primary monitor, **not** the touch monitor
  * Enable `-sdvxnativetouch` if you are using an actual touch screen, otherwise your touch input will not work properly.
- * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sp2x-sdvxsubredraw`.
+ * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sp2x-sdvxsubredraw`. Don't enable it if there are no issues.
 
 ### IIDX
 
