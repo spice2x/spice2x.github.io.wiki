@@ -10,7 +10,6 @@
    * AMD Ryzen processors - e.g., 3900X, 5950X, and similar
    * Newer Intel processors (12th gen and up with E/P cores)
    * As a workaround, try disabling SMT in the BIOS, or try Process Affinity option in spice2x and limit the game to fewer processors (maybe ~4 cores total)
-   * This is possibly a [known hardware issue](https://github.com/ValveSoftware/Proton/issues/838)
 
 ### DDR
 
