@@ -46,11 +46,11 @@
 
 ### Nostalgia
 
- * [-graphics-single-adapter doesn't work for Nostalgia, it'll just use 2 displays regardless.](https://github.com/spice2x/spice2x.github.io/issues/19)
+ * -graphics-single-adapter doesn't work for Nostalgia, it'll just use 2 displays regardless. [#19](https://github.com/spice2x/spice2x.github.io/issues/19)
 
 ### Jubeat
 
- * [Image resize and window resize options (F11) do not work with Jubeat.](https://github.com/spice2x/spice2x.github.io/issues/66)
+ * Image resize and window resize options (F11) do not work with Jubeat. [#66](https://github.com/spice2x/spice2x.github.io/issues/66)
  * Jubeat always launches in windowed mode.
 
 ## Graphics
