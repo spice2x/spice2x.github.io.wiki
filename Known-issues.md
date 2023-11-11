@@ -10,7 +10,7 @@
    * AMD Ryzen processors - e.g., 3900X, 5950X, and similar
    * Newer Intel processors (12th gen and up with E/P cores)
    * As a workaround, try disabling SMT in the BIOS, or try Process Affinity option in spice2x and limit the game to fewer processors (maybe ~4 cores total)
- * Slightly older versions (Exchain and below) may crash on boot. Spicetools 2022-06-22 does not crash but Spicetools 2022-10-21 crashes. Cause is unknown.
+ * Slightly older versions (Exchain and below) may crash on boot. All versions of Spice2x crash. Spicetools 2022-06-22 does not crash but Spicetools 2022-10-21 crashes. Cause is unknown.
 
 ### DDR
 
