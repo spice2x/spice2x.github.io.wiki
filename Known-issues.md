@@ -39,7 +39,7 @@
 
 #### TDJ specific
 
- * Note that a touch screen is not required to play TDJ mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
+ * Note that a touch screen is **not** required to play TDJ mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
  * TDJ mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
