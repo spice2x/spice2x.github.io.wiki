@@ -44,6 +44,7 @@
  * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
  * TDJ requires that touch screen input goes to the *MAIN SCREEN*. To fix this, press Win+R, type `%windir%\explorer.exe shell:::{80F3F1D5-FECA-45F3-BC32-752C152E456E}`, press OK, and click on Setup, follow the wizard so that your inputs go to the main screen. If you did it correctly, when you touch the touch screen, the mouse cursor should show on the primary monitor, **not** the touch monitor
+* If using your touch screen results in double touches or dropped inputs, try `-sp2x-idxnativetouch` option.
 
 ### Nostalgia
 
