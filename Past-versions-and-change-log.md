@@ -10,7 +10,7 @@ For newer builds, please visit https://spice2x.github.io/
     * Add workaround for buggy ASIO drivers that lock up on close (Contributed by [whowechina](https://github.com/spice2x/spice2x.github.io/issues/38))
     * Hide Insert Card overlay by default, add option to show it again
 * [spice2x-2023-09-29](https://github.com/spice2x/spice2x.github.io/releases/download/23-09-29/spice2x-23-09-29.zip)
-    * Fix second monitor not updating in certain versions of EG; use Enable SDVX Subscreen Force Redraw option (-sp2x-sdvxsubredraw).
+    * Fix second monitor not updating in EG in some cases; use Enable SDVX Subscreen Force Redraw option (-sp2x-sdvxsubredraw).
     * Detect long paths and log a warning message.
 * [spice2x-2023-06-08](https://github.com/spice2x/spice2x.github.io/releases/download/23-06-08/spice2x-23-06-08.zip)
     * Jubeat: improved touch targets for touch screen play; now touching between the buttons (touching the edges) will not register.
