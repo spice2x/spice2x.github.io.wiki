@@ -22,12 +22,12 @@ To reduce desyncs, frame drops, and stuttering:
 
 * For NVIDIA GPU, use `Add NVIDIA application profile` (`-sp2x-nvprofile`) option.
   * This will attempt to automatically disable G-SYNC and set power mode to `maximum performance`.
-* Manually turn off VRR features - G-SYNC, FreeSync, Adaptive Sync should be always OFF.
-* Manually set GPU to `maximum performance` - most games will greatly benefit from this for keeping a steady frame rate.
+  * You can also manually turn off VRR features - G-SYNC, FreeSync, Adaptive Sync should be always OFF.
+  * You can also manually set GPU to `maximum performance` - most games will greatly benefit from this for keeping a steady frame rate.
   * This is especially helpful for high-end GPUs, because they will downclock aggressively for not-so-demanding games (like the games supported by spice) to reduce heat / power.
 * Play at the right refresh rate; 60Hz for most games, and 120Hz for IIDX/SDVX when enabled.
   * Sure, you can boot the game with various hacks at different refresh rate (like 165Hz) but there is no guarantee that the game will behave correctly.
-* Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed.
+* Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed. These are not games you downloaded from Steam that runs better with tweaks to graphics settings, these are arcade games designed to run on specific PC configuration with specific settings.
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
