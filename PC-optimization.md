@@ -27,7 +27,7 @@ To reduce desyncs, frame drops, and stuttering:
   * This is especially helpful for high-end GPUs, because they will downclock aggressively for not-so-demanding games (like the games supported by spice) to reduce heat / power.
 * Play at the right refresh rate; 60Hz for most games, and 120Hz for IIDX/SDVX when enabled.
   * Sure, you can boot the game with various hacks at different refresh rate (like 165Hz) but there is no guarantee that the game will behave correctly.
-* Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you read claimed.
+* Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed.
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
