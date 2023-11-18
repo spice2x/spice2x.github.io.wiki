@@ -23,9 +23,9 @@ To reduce desyncs, frame drops, and stuttering:
 
 * For NVIDIA GPU, use `Add NVIDIA application profile` (`-sp2x-nvprofile`) option.
   * This will attempt to automatically disable G-SYNC and set power mode to `maximum performance`.
-  * You can also manually turn off VRR features - G-SYNC, FreeSync, Adaptive Sync should be always OFF.
-  * You can also manually set GPU to `maximum performance` - most games will greatly benefit from this for keeping a steady frame rate.
+  * You can also manually turn off G-Sync and set power mode to `maximum performance` in NVIDIA settings.
   * This is especially helpful for high-end GPUs, because they will downclock aggressively for not-so-demanding games (like the games supported by spice) to reduce heat / power.
+* For other GPUs, make sure VRR (FreeSync, Adaptive Sync) is disabled, and see if it's possible to set power policy to `maximum performance` (and not `power saving` or `recommended`).
 * Play at the right refresh rate; 60Hz for most games, and 120Hz for IIDX/SDVX when enabled.
   * Sure, you can boot the game with various hacks at different refresh rate (like 165Hz) but there is no guarantee that the game will behave correctly.
 * Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed.
