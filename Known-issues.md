@@ -29,7 +29,7 @@
 #### Touch screen for VM
 
  * Note that a touch screen is **not** required to play VM mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
- * See [https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens] for instructions on how to set up your touch screen.
+ * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
  * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sp2x-sdvxsubredraw`. Don't enable it if there are no issues.
 
 ### IIDX
@@ -42,7 +42,7 @@
  * TDJ mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
- * See [https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens] for instructions on how to set up your touch screen.
+ * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
 
 ### Nostalgia
 
