@@ -30,7 +30,9 @@ Lowest latency. Requires special audio device to support ASIO, at specific forma
 
 Audio cannot be captured, so a workaround is needed to record or share the audio stream.
 
-So far, only IIDX TDJ and SDVX VM support ASIO. The games look for a specific sound card, Asus Xonar AE. If you purchase this card and install it, it will just work. Alternatively, you can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO device. IIDX works reliably with some cards and software ASIO devices. SDVX is more picky, but it does work with FlexASIO.
+So far, only IIDX and SDVX support ASIO. The games look for a specific sound card, Asus Xonar AE. If you purchase this card and install it, it will just work. Alternatively, you can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO device. IIDX works reliably with some cards and software ASIO devices. SDVX is more picky, but it does work with FlexASIO.
+
+IIDX requires `Int24LSB` output format at 44.1kHz. You can use [this application](https://web.archive.org/web/20190615192644/http://otachan.com/ASIO%20caps_009.1.7z) to check what your sound card supports.
 
 # Spice audio hook
 
