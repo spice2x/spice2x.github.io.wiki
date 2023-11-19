@@ -29,8 +29,7 @@
 #### Touch screen for VM
 
  * Note that a touch screen is **not** required to play VM mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
- * Touch screen input must go to the *MAIN SCREEN*. To fix this, press Win+R, type `%windir%\explorer.exe shell:::{80F3F1D5-FECA-45F3-BC32-752C152E456E}`, press OK, and click on Setup, follow the wizard so that your inputs go to the main screen. If you did it correctly, when you touch the touch screen, the mouse cursor should show on the primary monitor, **not** the touch monitor
- * Enable `-sdvxnativetouch` if you are using an actual touch screen, otherwise your touch input will not work properly.
+ * See [https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens] for instructions on how to set up your touch screen.
  * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sp2x-sdvxsubredraw`. Don't enable it if there are no issues.
 
 ### IIDX
@@ -43,8 +42,7 @@
  * TDJ mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
- * TDJ requires that touch screen input goes to the *MAIN SCREEN*. To fix this, press Win+R, type `%windir%\explorer.exe shell:::{80F3F1D5-FECA-45F3-BC32-752C152E456E}`, press OK, and click on Setup, follow the wizard so that your inputs go to the main screen. If you did it correctly, when you touch the touch screen, the mouse cursor should show on the primary monitor, **not** the touch monitor
-* If using your touch screen results in double touches or dropped inputs, try `-sp2x-idxnativetouch` option.
+ * See [https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens] for instructions on how to set up your touch screen.
 
 ### Nostalgia
 
