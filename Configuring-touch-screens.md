@@ -11,3 +11,5 @@ It's helpful to understand that Windows doesn't know if your second display has 
 1. Follow instructions on the screen. "Lie" so that Windows thinks the primary screen is a touch screen.
 1. To confirm that things were set up correctly, try touching again. The selection lasso should now appear on your primary screen.
 1. For TDJ, enable `IIDX native touch handling (-sp2x-idxnativetouch)` option. For VM, enable `SDVX native touch handling -sdvxnativetouch` option.
+
+You may also want to disable the little circles drawn by Windows when touch input is detected - this is in `Settings app > Accessibility > Mouse pointer and touch`.
