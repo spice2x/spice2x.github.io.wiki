@@ -1,0 +1,11 @@
+This page explains how to properly set up a touch screen for TDJ and VM.
+
+It's helpful to understand that Windows doesn't know how your second display has touch capabilities. They are seen as two entirely different devices: a display, and a touch sensor. Normally, you would want the touch input to be tied to the screen it's on; however, for TDJ and VM, you want touch input to be on the primary monitor. It's just the way the game is programmed, **unrelated to spicetools**.
+
+1. Connect your touch screen (usually, HDMI for display, USB for touch input, and power)
+1. Make sure it can display things, and touching on the screen results in input. Confirm by dragging around on the Windows desktop. You probably see the selection lasso on the touch screen, right underneath your fingers.
+1. Press Windows key + R, type `%windir%\explorer.exe shell:::{80F3F1D5-FECA-45F3-BC32-752C152E456E}`, and OK. This opens `Tablet PC Settings`, which is a legacy control panel UI.
+1. Next to `Configure your pen and touch displays`, click on `Setup` (this is the first button available).
+1. Follow instructions on the screen. "Lie" so that Windows thinks the primary screen is a touch screen.
+1. To confirm that things were set up correctly, try touching again. The selection lasso should now appear on your primary screen.
+1. For TDJ, enable `IIDX native touch handling (-sp2x-idxnativetouch)` option. For VM, enable `SDVX native touch handling -sdvxnativetouch` option.
