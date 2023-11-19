@@ -32,8 +32,6 @@ Audio cannot be captured, so a workaround is needed to record or share the audio
 
 So far, only IIDX and SDVX support ASIO. The games look for a specific sound card, Asus Xonar AE. If you purchase this card and install it, it will just work. Alternatively, you can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO device. IIDX works reliably with some cards and software ASIO devices. SDVX is more picky, but it does work with FlexASIO.
 
-IIDX requires `Int24LSB` output format at 44.1kHz. You can use [this application](https://web.archive.org/web/20190615192644/http://otachan.com/ASIO%20caps_009.1.7z) to check what your sound card supports.
-
 # Spice audio hook
 
 Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO. To be clear, MUST be set to WASAPI exclusive mode for this to work. Otherwise, spice hooks will not hook.
