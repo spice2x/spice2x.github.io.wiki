@@ -47,7 +47,7 @@ For newer builds, please visit https://spice2x.github.io/
     * Add clock / uptime to FPS overlay (F12), screen resize center option (F11), add new processor affinity option, and other bug fixes.
 * [spice2x-2023-03-20](https://github.com/spice2x/spice2x.github.io/releases/download/23-03-20/spice2x-23-03-20.zip)
     * SDVX "Valkyrie Model" mode is now fully playable, with touchscreen overlay and mouse input fixes.
-    * Experimental native ASIO support for SDVX has been added as well, although it's unclear what hardware is compatible, other than Asus XONAR AE.
+    * Experimental native ASIO support for SDVX has been added.
 * [spice2x-2023-03-17](https://github.com/spice2x/spice2x.github.io/releases/download/23-03-17-0731/spice2x-23-03-17-0731.zip)
     * Disable UPX, results in larger binary size, but hopefully incorrectly flagged as malware less often.
     * Add a bunch of options for uncommon scenarios.
