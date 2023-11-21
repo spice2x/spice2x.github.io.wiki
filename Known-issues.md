@@ -43,6 +43,7 @@
  * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
+ * Depending on the data you have, it may have come with DLL designed to work specifically on old cabs, not LM. In this case, enabling -iidxtdj isn't sufficient, you also need to find a patcher (hex edit) to enable TDJ mode in the game.
 
 ### Nostalgia
 
