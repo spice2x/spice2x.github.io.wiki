@@ -34,7 +34,7 @@
 
 ### IIDX
 
- * Camera hook does not work for IIDX 26 and above.
+ * Camera hook does not work for IIDX 26 and above. Use -iidxdisablecams option or look into https://github.com/aixxe/2dxcamhook
 
 #### TDJ specific
 
