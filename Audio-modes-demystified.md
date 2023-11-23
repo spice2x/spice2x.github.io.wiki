@@ -42,7 +42,7 @@ Requires Windows 10. Works for DirectSound and shared mode WASAPI, but does not 
 
 Enable the option and check `log.txt`. It'll look something like this
 
-Good scenario (reduction, 10ms -> 2.67ms)
+### Good scenario (reduction, 10ms -> 2.67ms) - using Windows inbox driver on Realtek audio device
 
 ```
 I:audio::lowlatency: low latency shared mode audio client initialized successfully
@@ -54,7 +54,7 @@ I:audio::lowlatency: ... default buffer size : 480 samples (10 ms)
 I:audio::lowlatency: ... Windows will use minimum buffer size (instead of default) for shared mode audio clients from now on
 ```
 
-Bad scenario (no reduction, stays at 10ms)
+### Bad scenario (no reduction, stays at 10ms) - using Realtek drivers on the same device as above
 
 ```
 I:audio::lowlatency: low latency shared mode audio client initialized successfully
