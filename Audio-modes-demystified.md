@@ -34,6 +34,42 @@ So far, only IIDX and SDVX support ASIO. The games look for a specific sound car
 
 # Spice audio hook
 
+## Audio latency reduction for DSound and Shared Mode WASAPI
+
+Use `Low Latency Shared Audio` option (`-sp2x-lowlatencysharedaudio`) to reduce latency. If your audio device supports it, it can lower the round-trip latency from a typical 10ms down to 2-3ms, which is enough for most people to notice.
+
+Requires Windows 10. Works for DirectSound and shared mode WASAPI, but does not work for exclusive WASAPI or ASIO.
+
+Enable the option and check `log.txt`. It'll look something like this
+
+Good scenario (reduction, 10ms -> 2.67ms)
+
+```
+I:audio::lowlatency: low latency shared mode audio client initialized successfully
+I:audio::lowlatency: this is NOT used to output sound, but rather to reduce buffer sizes when the game requests an audio client at a later point
+I:audio::lowlatency: ... sample rate         : 48000 Hz
+I:audio::lowlatency: ... min buffer size     : 128 samples (2.6666667 ms)
+I:audio::lowlatency: ... max buffer size     : 480 samples (10 ms)
+I:audio::lowlatency: ... default buffer size : 480 samples (10 ms)
+I:audio::lowlatency: ... Windows will use minimum buffer size (instead of default) for shared mode audio clients from now on
+```
+
+Bad scenario (no reduction, stays at 10ms)
+
+```
+I:audio::lowlatency: low latency shared mode audio client initialized successfully
+I:audio::lowlatency: this is NOT used to output sound, but rather to reduce buffer sizes when the game requests an audio client at a later point
+I:audio::lowlatency: ... sample rate         : 44100 Hz
+I:audio::lowlatency: ... min buffer size     : 441 samples (10 ms)
+I:audio::lowlatency: ... max buffer size     : 441 samples (10 ms)
+I:audio::lowlatency: ... default buffer size : 441 samples (10 ms)
+I:audio::lowlatency: ... Windows will use minimum buffer size (instead of default) for shared mode audio clients from now on
+```
+
+For best results, use [Windows inbox audio driver](https://matthewvaneerde.wordpress.com/2010/08/23/troubleshooting-how-to-install-the-microsoft-hd-audio-class-driver/).
+
+## Backend conversion
+
 Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO. To be clear, MUST be set to WASAPI exclusive mode for this to work. Otherwise, spice hooks will not hook.
 
 Use:
@@ -48,11 +84,8 @@ This is especially true if you are using software ASIO drivers (ASIO4ALL or Flex
 
 # Other audio hooks and hacks
 
-[hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) to use WASAPI instead of DSound.
+[REAL](https://github.com/miniant-git/REAL) to minimize DSound and shared mode WASAPI latency - works well for popn. No longer needed as the feature has been integrated into spice as of 2023-11-23 (`-sp2x-lowlatencysharedaudio`)
 
-[REAL](https://github.com/miniant-git/REAL) to minimize DSound and shared mode WASAPI latency - works well for popn.
+[hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) to use WASAPI instead of DSound. Can be used if `-sp2x-lowlatencysharedaudio` is not effective with your audio device.
 
 [win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application
-
-
-
