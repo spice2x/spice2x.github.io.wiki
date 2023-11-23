@@ -68,6 +68,8 @@ I:audio::lowlatency: ... Windows will use minimum buffer size (instead of defaul
 
 For best results, use [Windows inbox audio driver](https://matthewvaneerde.wordpress.com/2010/08/23/troubleshooting-how-to-install-the-microsoft-hd-audio-class-driver/).
 
+Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL).
+
 ## Backend conversion
 
 Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO. To be clear, MUST be set to WASAPI exclusive mode for this to work. Otherwise, spice hooks will not hook.
