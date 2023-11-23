@@ -74,10 +74,9 @@ Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL),
 
 Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO. To be clear, MUST be set to WASAPI exclusive mode for this to work. Otherwise, spice hooks will not hook.
 
-Use:
+Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following:
 
-* `-audiohookdisable` to disable all spice audio hooks; can be useful if you run into trouble, or to minimize latency.
-* `-audiobackend asio` to convert WASAPI exclusive to ASIO. waveOut is possible but not recommended or well tested.
+* `-audiobackend asio`
 * `-asiodriverid` to change your ASIO output device used by the audio hook. This requires an index (number). If you don't know what number to use, open up log.txt to see the list of ASIO devices on your PC.
 
 Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio hook, as conversions via the audio hook will add to latency.
