@@ -79,7 +79,7 @@ Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following
 * `-audiobackend asio`
 * `-asiodriverid` to change your ASIO output device used by the audio hook. This requires an index (number). If you don't know what number to use, open up log.txt to see the list of ASIO devices on your PC.
 
-Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio hook, as conversions via the audio hook will add to latency.
+Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add tiny bit of latency. 
 
 This is especially true if you are using software ASIO drivers (ASIO4ALL or FlexASIO). Effectively, you are converting WASAPI Exclusive, to ASIO, then again back to WASAPI (shared or exclusive) then finally to your audio device. This results in noticeably higher latency compared to just setting up the game to output shared mode directly to your audio device. Therefore, unless you have an incompatibility issue, it is **not** recommended that you use software ASIO drivers.
 
