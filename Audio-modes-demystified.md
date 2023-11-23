@@ -85,7 +85,7 @@ This is especially true if you are using software ASIO drivers (ASIO4ALL or Flex
 
 ## Volume change prevention
 
-Some games like to set the volume of your default audio device to 100% as it launches, which is very fun! Spice2x now has hooks to prevent this from happening, which means you might not need to patch your DLLs to do the same. 
+Some games like to set the volume of your default audio device to 100% as it launches, which is very fun! Spice2x now has hooks to prevent this from happening, which means you might not need to patch your DLLs to do the same. This is enabled by default.
 
 # Other audio hooks and hacks
 
