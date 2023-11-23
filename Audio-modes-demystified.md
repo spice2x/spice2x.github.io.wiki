@@ -80,16 +80,16 @@ Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following
 * `-asiodriverid <index>` to change your ASIO output device used by the audio hook. For most people with just one ASIO device, index should be 0. If you have multiple ASIO devices, open up `log.txt` and look for a section that looks like the following
 
 ```
-I:audio::asio: initializing ASIO thread
-I:audio::asio: Driver 0
-I:audio::asio: ... Name : ASIO4ALL v2
-I:audio::asio: ... Path : C:\Program Files (x86)\ASIO4ALL v2\asio4all64.dll
-I:audio::asio: Driver 1
-I:audio::asio: ... Name : FlexASIO
-I:audio::asio: ... Path : C:\Program Files\FlexASIO\x64\FlexASIO.dll
+audio::asio: initializing ASIO thread
+audio::asio: Driver 0
+audio::asio: ... Name : FlexASIO
+audio::asio: ... Path : C:\Program Files\FlexASIO\x64\FlexASIO.dll
+audio::asio: Driver 1
+audio::asio: ... Name : Realtek ASIO
+audio::asio: ... Path : c:\windows\system32\rthdasio64.dll
 ```
 
-in the example above, the user has two ASIO devices. If they want to use FlexASIO, then `-asiodriverid 1` should be used.
+in the example above, the user has two ASIO devices. If they want to use Realtek ASIO, then `-asiodriverid 1` should be used.
 
 Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add tiny bit of latency. 
 
