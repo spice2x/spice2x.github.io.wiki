@@ -84,6 +84,10 @@ Whenever possible, you should use the native audio output from the game, instead
 
 This is especially true if you are using software ASIO drivers (ASIO4ALL or FlexASIO). Effectively, you are converting WASAPI Exclusive, to ASIO, then again back to WASAPI (shared or exclusive) then finally to your audio device. This results in noticeably higher latency compared to just setting up the game to output shared mode directly to your audio device. Therefore, unless you have an incompatibility issue, it is **not** recommended that you use software ASIO drivers.
 
+## Volume change prevention
+
+Some games like to set the volume of your default audio device to 100% as it launches, which is very fun! Spice2x now has hooks to prevent this from happening, which means you might not need to patch your DLLs to do the same. 
+
 # Other audio hooks and hacks
 
 [REAL](https://github.com/miniant-git/REAL) to minimize DSound and shared mode WASAPI latency - works well for popn. No longer needed as the feature has been integrated into spice as of 2023-11-23 (`-sp2x-lowlatencysharedaudio`)
