@@ -72,7 +72,7 @@ Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL),
 
 ## Backend conversion
 
-Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO. To be clear, MUST be set to WASAPI exclusive mode for this to work. Otherwise, spice hooks will not hook.
+Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO.
 
 Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following:
 
