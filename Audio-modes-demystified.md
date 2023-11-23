@@ -59,10 +59,10 @@ Bad scenario (no reduction, stays at 10ms)
 ```
 I:audio::lowlatency: low latency shared mode audio client initialized successfully
 I:audio::lowlatency: this is NOT used to output sound, but rather to reduce buffer sizes when the game requests an audio client at a later point
-I:audio::lowlatency: ... sample rate         : 44100 Hz
-I:audio::lowlatency: ... min buffer size     : 441 samples (10 ms)
-I:audio::lowlatency: ... max buffer size     : 441 samples (10 ms)
-I:audio::lowlatency: ... default buffer size : 441 samples (10 ms)
+I:audio::lowlatency: ... sample rate         : 48000 Hz
+I:audio::lowlatency: ... min buffer size     : 480 samples (10 ms)
+I:audio::lowlatency: ... max buffer size     : 480 samples (10 ms)
+I:audio::lowlatency: ... default buffer size : 480 samples (10 ms)
 I:audio::lowlatency: ... Windows will use minimum buffer size (instead of default) for shared mode audio clients from now on
 ```
 
