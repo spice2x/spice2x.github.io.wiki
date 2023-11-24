@@ -20,6 +20,8 @@ To reduce desyncs, frame drops, and stuttering:
 * If `log.txt` tends to be spammed with messages, it can affect performance; set Log Level (`-loglevel`) to Fatal if this becomes an issue.
   * Remember to set it back to the default if you want to share `log.txt` with others for troubleshooting.
 
+* YMMV: disabling HyperThreading/SMT to reduce occasional microstutters. Not enough data has been gathered but some claim that this may help on some older processors, especially on Xeon processors found in workstation PCs. The typical recommendation is to disable via the BIOS, but you could also limit using Process Affinity option.
+
 ## GPU
 
 * For NVIDIA GPU, use `Add NVIDIA application profile` (`-sp2x-nvprofile`) option.
