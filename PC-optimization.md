@@ -5,6 +5,13 @@ To reduce desyncs, frame drops, and stuttering:
 * On the contrary; it is no longer recommended that you buy used office computers (Optiplex) for this purpose. Newer games run on low-spec "gaming" PCs, so you'll want a standard form factor PC with upgradable parts.
 * These are not games you downloaded from Steam that runs better with tweaks to graphics settings, these are arcade games designed to run on specific PC configuration with extremely specific settings. Throw out conventional wisdom on "how to make PC games run better"; instead, the goal is to mimic an arcade PCB as closely as possible
 
+## Monitor checks and framerate
+
+* Do not, under any circumstances, use "skip monitor check" patches. You might be asking, "why does the hex edit exist if you're not supposed to use it?" - the answer it that those were added for tools and EA server developers to boot the games quicker. If you're actually playing the game, you should keep monitor check.
+* It's OK if monitor checks aren't exactly 60.000Hz or 120.000Hz - because they're not like that at the arcade either. For example, IIDX LM cabs stabilize around 119.98xx.
+* Your monitor boot into 59.94Hz or 119.2Hz (for example). This is also OK, as monitor check will eventually stabilize to match your refresh rate.
+* If you're staring at a FPS counter, only do it while you're in a song. In menus, your framerate will swing wildly, and this is perfectly normal.
+
 ## CPU
 * Set Windows power profile to `High Performance` to keep the processor frequencies high.
   * Arcade cabinets run with similar configurations where CPUs are held at maximum frequency; some of these games depend on this aspect to keep a steady framerate. IIDX, SDVX, and Nostalgia are known to be heavily affected by this.
@@ -34,6 +41,7 @@ To reduce desyncs, frame drops, and stuttering:
 * Play at the right refresh rate; 60Hz for most games, and 120Hz for IIDX/SDVX when enabled.
   * Sure, you can boot the game with various hacks at different refresh rate (like 165Hz) but there is no guarantee that the game will behave correctly.
 * Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed.
+* Do not put an artificial FPS cap. Use V-Sync instead.
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
