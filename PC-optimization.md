@@ -9,7 +9,7 @@ To reduce desyncs, frame drops, and stuttering:
 
 * Do not, under any circumstances, use "skip monitor check" patches. You might be asking, "why does the hex edit exist if you're not supposed to use it?" - the answer it that those were added for tools and EA server developers to boot the games quicker. If you're actually playing the game, you should keep monitor check.
 * It's OK if monitor checks aren't exactly 60.000Hz or 120.000Hz - because they're not like that at the arcade either. For example, IIDX LM cabs stabilize around 119.98xx.
-* Your monitor boot into 59.94Hz or 119.2Hz (for example). This is also OK, as monitor check will eventually stabilize to match your refresh rate.
+* Your monitor may boot into 59.94Hz or 119.2Hz (for example). This is also OK, as monitor check will eventually stabilize to match your refresh rate.
 * If you're staring at a FPS counter, only do it while you're in a song. In menus, your framerate will swing wildly, and this is perfectly normal, as the games aren't perfectly optimized for menus; only during gameplay.
 
 ## CPU
