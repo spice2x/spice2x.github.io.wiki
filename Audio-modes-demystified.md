@@ -32,6 +32,31 @@ Audio cannot be captured, so a workaround is needed to record or share the audio
 
 So far, only IIDX and SDVX support ASIO. The games look for a specific sound card, Asus Xonar AE. If you purchase this card and install it, it will just work. Alternatively, you can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO device. IIDX works reliably with some cards and software ASIO devices. SDVX is more picky, but it does work with FlexASIO.
 
+# Game-specific information
+
+## IIDX
+
+IIDX 24 and below use DirectSound.
+
+IIDX 25-26 will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
+
+IIDX 27 and above: by default, Spice will tell the game to use exclusive WASAPI. Patches exist to use shared mode WASAPI. To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio`). 
+
+## SDVX
+
+Nemsys cab mode will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
+
+VM (UFC) mode will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). If ASIO initialization fails, it switches over to exclusive WASAPI. Patches exist to use shared mode WASAPI.
+
+## Gitadora
+Newer games will use exclusive WASAPI.
+
+For Guitar, you'll probably want to use cab type 3 (white cab, single guitar) so that you get guitar sounds from both speakers. In other cab types, they have two guitars, so you only hear guitar sounds from one speaker.
+
+## Popn
+
+All versions of Popn use DirectSound.
+
 # Spice audio hook
 
 ## Audio latency reduction for DSound and Shared Mode WASAPI
@@ -98,31 +123,6 @@ This is especially true if you are using software ASIO drivers (ASIO4ALL or Flex
 ## Volume change prevention
 
 Some games like to set the volume of your default audio device to 100% as it launches, which is very fun! Spice2x now has hooks to prevent this from happening, which means you might not need to patch your DLLs to do the same. This is enabled by default.
-
-# Game-specific information
-
-## IIDX
-
-IIDX 24 and below uses DirectSound.
-
-IIDX 25-26 will use exclusive WASAPI.
-
-IIDX 27 and above: by default, Spice will tell the game to use exclusive WASAPI. To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio`).
-
-## SDVX
-
-Nemsys cab mode will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
-
-VM (UFC) mode will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). If ASIO initialization fails, it switches over to exclusive WASAPI. Patches exist to use shared mode WASAPI.
-
-## Gitadora
-Newer games will use exclusive WASAPI.
-
-For Guitar, you'll probably want to use cab type 3 (white cab, single guitar) so that you get guitar sounds from both speakers. In other cab types, they have two guitars, so you only hear guitar sounds from one speaker.
-
-## Popn
-
-All versions of Popn use DirectSound.
 
 # Other audio hooks and hacks
 
