@@ -99,6 +99,31 @@ This is especially true if you are using software ASIO drivers (ASIO4ALL or Flex
 
 Some games like to set the volume of your default audio device to 100% as it launches, which is very fun! Spice2x now has hooks to prevent this from happening, which means you might not need to patch your DLLs to do the same. This is enabled by default.
 
+# Game-specific information
+
+## IIDX
+
+IIDX 24 and below uses DirectSound.
+
+IIDX 25-26 will use exclusive WASAPI.
+
+IIDX 27 and above: by default, Spice will tell the game to use exclusive WASAPI. To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio`).
+
+## SDVX
+
+Nemsys cab mode will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
+
+VM (UFC) mode will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). If ASIO initialization fails, it switches over to exclusive WASAPI. Patches exist to use shared mode WASAPI.
+
+## Gitadora
+Newer games will use exclusive WASAPI.
+
+For Guitar, you'll probably want to use cab type 3 (white cab, single guitar) so that you get guitar sounds from both speakers. In other cab types, they have two guitars, so you only hear guitar sounds from one speaker.
+
+## Popn
+
+All versions of Popn use DirectSound.
+
 # Other audio hooks and hacks
 
 [REAL](https://github.com/miniant-git/REAL) to minimize DSound and shared mode WASAPI latency - works well for popn. No longer needed as the feature has been integrated into spice as of 2023-11-23 (`-sp2x-lowlatencysharedaudio`)
