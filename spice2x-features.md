@@ -24,7 +24,7 @@ If you're NOT using a proper controller, but instead using a keyboard (or a butt
 
 By default, they are bound to the numpad. You can rebind them to top row number keys if you wish.
 
-Do not that not all games accept keypad input; namely, IIDX TDJ mode and SDVX VM modes **do not** accept any keypad input, and requires you to use the touch screen (or subscreen overlay in spice, using your mouse). Insert Card will still work though.
+Do note that not all games accept keypad input; namely, IIDX TDJ mode and SDVX VM modes **do not** accept any keypad input, and requires you to use the touch screen (or subscreen overlay in spice, using your mouse). Insert Card will still work though.
 
 ## Analog
 
