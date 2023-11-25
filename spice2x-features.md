@@ -87,6 +87,21 @@ See Image Resize section below.
 ## Overlay Toggle / FPS display (F12)
 Toggles all of Spice Overlay on/off. You can also see the FPS counter widget, which contains the current FPS, time, and uptime (session timer).
 
+## Hotkeys
+
+By default, overlay keys will just work (e.g., if you bound F7 to `Toggle Card Manager`, a single press of F7 will show you the Card Manager window).
+
+If you bind a key to `Hotkey Enable 1`, it will be required to be pressed *in addition* to the overlay key (e.g., if you bound Control to `Hotkey Enable 1`, you will now have to press CTRL+F7 instead of just F7)
+
+If you bind a key to `Hotkey Enable 2`, now you have to press three buttons (e.g., if you bound Shift to `Hotkey Enable 2` in addition to above, now you have to press CTRL+SHIFT+F7).
+
+Lastly, if you bind a key to `Hotkey Toggle` - then you can use it to switch between activating the overlay bindings or completely disabling them (e.g., if you bound Caps Lock to `Hotkey Toggle`, when Caps Lock is on, F7 works, and when Caps Lock is off, F7 doesn't work).
+
+This can be used for:
+
+1. preventing accidental presses of overlay buttons
+1. using buttons on a controller as overlay keys (e.g., START+SELECT+1 to take a screenshot)
+
 # Patches tab
 
 See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Patching-DLLs-(hex-edits)).
