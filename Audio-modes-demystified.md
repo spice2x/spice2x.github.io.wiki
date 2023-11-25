@@ -44,6 +44,8 @@ IIDX 27 and above: by default, Spice will tell the game to use exclusive WASAPI.
 
 ## SDVX
 
+SDVX 1-4 use DirectSound.
+
 SDVX VW will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
 
 For SDVX EG:
