@@ -8,8 +8,10 @@ If you hover over (?) - such as the ones on the left side of each menu item - a 
 
 ## Buttons
 
+* Press Bind, and press a button on your controller to bind keys.
 * You can bind multiple buttons for the same input. At the bottom of the UI, there is page navigation (Page 0), you just move to a different page and bind more controls.
 * Press Naive (instead of Bind) for device-independent keyboard binding.
+* Check `Bind Many` at the bottom of this page to bind multiple things in a row, instead of click on Bind over and over.
 * Press Edit after binding a button for more options, such as inverting the button press to a release.
 
 ### Buttons-as-analog
