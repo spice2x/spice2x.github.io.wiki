@@ -40,7 +40,7 @@ IIDX 24 and below use DirectSound.
 
 IIDX 25-26 will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
 
-IIDX 27 and above: by default, Spice will tell the game to use exclusive WASAPI. Patches exist to use shared mode WASAPI. To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio`). 
+IIDX 27 and above: by default, Spice will tell the game to use exclusive WASAPI. Patches exist to use shared mode WASAPI. To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio)`. 
 
 ## SDVX
 
