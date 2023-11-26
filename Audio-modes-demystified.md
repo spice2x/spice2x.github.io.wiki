@@ -22,13 +22,13 @@ Some games using WASAPI exclusive mode can be patched (DLL hex edit) to use shar
 
 Low latency, requires that audio device supports exclusive mode at the correct sample rate. Needs "Allow applications to take exclusive control" setting enabled in Windows audio settings, on by default.
 
-Audio cannot be captured, so a workaround is needed to record or share the audio stream.
+Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
 ### ASIO
 
 Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB), as the game directly communicates with the audio card, skipping Windows audio layers.
 
-Audio cannot be captured, so a workaround is needed to record or share the audio stream.
+Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
 So far, only IIDX and SDVX support ASIO. The games look for a specific sound card, Asus Xonar AE. If you purchase this card and install it, it will just work. Alternatively, you can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO device. IIDX works reliably with some cards and software ASIO devices. SDVX is more picky, but it does work with FlexASIO.
 
