@@ -49,11 +49,12 @@ To reduce desyncs, frame drops, and stuttering:
 * Make sure you have enough RAM. 4gb isn't going to cut it these days, even on a minimal OS setup.
 * Consider disabling paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is recommended for playing these games to reduce stutters. Just make sure you have enough RAM.
 * Most modern versions will require that you run the games off an SSD.
-
-## Others
-* Disable [the hypervisor](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v) and [VBS (Virtualization-Based Security)](https://www.tomshardware.com/how-to/disable-vbs-windows-11).
 * If `log.txt` tends to be spammed with messages, it can affect performance; set Log Level (`-loglevel`) to Fatal if this becomes an issue.
   * Remember to set it back to the default if you want to share `log.txt` with others for troubleshooting.
+
+## Windows
+* Disable [the hypervisor](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v) and [VBS (Virtualization-Based Security)](https://www.tomshardware.com/how-to/disable-vbs-windows-11).
+* If you're looking for a good clean OS image, `Windows 10 IoT Enterprise LTSC` is recommended. Just be mindful, it's not Windows 10 IoT, it's not Windows 10 IoT Enterprise, it's Windows 10 IoT Enterprise LTSC.
 
 ## On laptops...
 * It's discouraged that you run these games on a laptop due to endless oddities people have encountered in the past.
