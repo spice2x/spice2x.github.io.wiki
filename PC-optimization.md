@@ -53,6 +53,7 @@ To reduce desyncs, frame drops, and stuttering:
   * Remember to set it back to the default if you want to share `log.txt` with others for troubleshooting.
 
 ## Windows
+* Add an exception to Windows Defender to avoid scanning the game files.
 * Disable [the hypervisor](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v) and [VBS (Virtualization-Based Security)](https://www.tomshardware.com/how-to/disable-vbs-windows-11).
 * If you're looking for a good clean OS image - the same used on arcade cabinets - `Windows 10 IoT Enterprise LTSC` is recommended. Just be mindful, it's not Windows 10 IoT, it's not Windows 10 Enterprise, it's Windows 10 IoT Enterprise LTSC.
 
