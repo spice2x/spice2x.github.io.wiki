@@ -54,7 +54,7 @@ To reduce desyncs, frame drops, and stuttering:
 
 ## Windows
 * Disable [the hypervisor](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v) and [VBS (Virtualization-Based Security)](https://www.tomshardware.com/how-to/disable-vbs-windows-11).
-* If you're looking for a good clean OS image, `Windows 10 IoT Enterprise LTSC` is recommended. Just be mindful, it's not Windows 10 IoT, it's not Windows 10 IoT Enterprise, it's Windows 10 IoT Enterprise LTSC.
+* If you're looking for a good clean OS image, `Windows 10 IoT Enterprise LTSC` is recommended. Just be mindful, it's not Windows 10 IoT, it's not Windows 10 Enterprise, it's Windows 10 IoT Enterprise LTSC.
 
 ## On laptops...
 * It's discouraged that you run these games on a laptop due to endless oddities people have encountered in the past.
