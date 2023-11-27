@@ -52,6 +52,10 @@ To reduce desyncs, frame drops, and stuttering:
 * Consider disabling paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is recommended for playing these games to reduce stutters. Just make sure you have enough RAM.
 * Most modern versions will require that you run the games off an SSD.
 
+## Others
+
+* Disable [the hypervisor](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v) and [VBS (Virtualization-Based Security)](https://www.tomshardware.com/how-to/disable-vbs-windows-11).
+
 ## On laptops...
 * It's discouraged that you run these games on a laptop due to endless oddities people have encountered in the past.
   * The issues range from: display panel not supporting the required resolution, firmware triggering a thermal throttle resulting in low performance, audio incompatibility issues, switchable graphics causing games to display a white screen....
