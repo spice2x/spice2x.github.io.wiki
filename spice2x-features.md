@@ -193,9 +193,9 @@ API server can be started by specifying `API TCP Port number (-api)` and optiona
 
 The API server will start automatically when a game launches and become available on the local network.
 
-SpiceCompanion apps require that you set up the API server. Get [Android](https://play.google.com/store/apps/details?id=spicedev.spicecompanion) and [iOS](https://apps.apple.com/us/app/spicecompanion/id1512681974) versions, install them onto your device, and connect to your PC that is hosing the API server. Do note that those apps are owned and published by independent developers and not associated with spice2x dev team.
+SpiceCompanion apps require that you set up the API server. Get [Android](https://play.google.com/store/apps/details?id=spicedev.spicecompanion) and [iOS](https://apps.apple.com/us/app/spicecompanion/id1512681974) versions, install them onto your device, and connect to your PC that is hosting the API server, using the host server's local IP address, port, and password. Do note that those apps are owned and published by independent developers and not associated with spice2x dev team.
 
-Spice API is also available over the serial port (`apiserial` and `-apiserialbaud`).
+Spice API is also available over the serial port (`-apiserial` and `-apiserialbaud`).
 
 ## Performance
 
