@@ -55,6 +55,10 @@
  * Image resize and window resize options (F11) do not work with Jubeat. [#66](https://github.com/spice2x/spice2x.github.io/issues/66)
  * Jubeat always launches in windowed mode.
 
+### Popn
+
+ * Hello! popn, and some older popn games, may boot into a cyan boot screen with white text (instead of black background with white text). Normally, this should only happen on boot screen, and should go back to normal colors when the game boots to the title screenb. 
+
 ## Graphics
 
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
