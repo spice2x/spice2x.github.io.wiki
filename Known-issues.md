@@ -11,6 +11,7 @@
    * Newer Intel processors (12th gen and up with E/P cores)
    * As a workaround, try disabling SMT in the BIOS, or try Process Affinity option in spice2x and limit the game to fewer processors (maybe ~4 cores total)
  * Slightly older versions of Gitadora (Exchain and below) may crash on boot in `libgftools!gfHashCreateTable`. This was broken in original spicetools since 2022-10-21. [Issue tracked here](https://github.com/spice2x/spice2x.github.io/issues/71). **Fixed in the latest beta**.
+ * Gitadora may seem like it's stuttering, notes not moving at a steady framerate - if you see this, turn off full screen optimizations for spice64.exe.
 
 ### DDR
 
