@@ -2,8 +2,30 @@
 
 For newer builds, please visit https://spice2x.github.io/
 
-# Old, outdated builds
-
+# Past builds
+*   [spice2x-2023-11-23](https://github.com/spice2x/spice2x.github.io/releases/download/23-11-23/spice2x-23-11-23.zip)
+    *   Low latency shared audio option (-sp2x-lowlatencysharedaudio) - [read more here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#audio-latency-reduction-for-dsound-and-shared-mode-wasapi)
+    *   Automatic dev/raw/\* folder creation for popn19-21
+    *   Move overlay bindings to Overlay tab
+*   [spice2x-2023-11-17](https://github.com/spice2x/spice2x.github.io/releases/download/23-11-17/spice2x-23-11-17.zip)
+    *   Use E00401 prefix for card number generation (Contributed by [gar6a9e](https://github.com/spice2x/spice2x.github.io/issues/73))
+    *   Volume API hooks to prevent audio volume change (enabled by default) (Contributed by [gar6a9e](https://github.com/spice2x/spice2x.github.io/issues/67))
+    *   Small UI tweaks
+*   [spice2x-2023-11-15](https://github.com/spice2x/spice2x.github.io/releases/download/23-11-15/spice2x-23-11-15.zip)
+    *   Automatic card insert option (-sp2x-autocard)
+    *   Dump CPU features to log on startup
+*   [spice2x-2023-11-12](https://github.com/spice2x/spice2x.github.io/releases/download/23-11-12/spice2x-23-11-12.zip)
+    *   Fix crash in some games caused by linker changes, broken since 2022. This should fix older GITADORA versions (Exchain and below) crashing at boot, and potentially other games. (See [Issue #71](https://github.com/spice2x/spice2x.github.io/issues/71))
+    *   Add IIDX native touch option (-sp2x-iidxnativetouch)
+    *   Fix V-Sync issues with auto-screen-orientation (Contributed by [ASleepyCat](https://github.com/spice2x/spice2x.github.io/issues/65))
+*   [spice2x-2023-11-04](https://github.com/spice2x/spice2x.github.io/releases/download/23-11-04/spice2x-23-11-04.zip)
+    *   Option for NVIDIA GPU optimization (-sp2x-nvprofile) (Contributed by [ASleepyCat](https://github.com/spice2x/spice2x.github.io/issues/64))
+    *   SmartCard fixes (for -scardflip and -scardtoggle)
+    *   Small reorganization of options in configurator
+*   [spice2x-2023-10-30](https://github.com/spice2x/spice2x.github.io/releases/download/23-10-30/spice2x-23-10-30.zip)
+    *   Add multi-touch input support for DRS (experimental)
+    *   Add TDJ Windowed mode for IIDX (-sp2x-iidxtdjw)
+    *   Fix -iidxasio not working in some versions of IIDX.
 * [spice2x-2023-10-22](https://github.com/spice2x/spice2x.github.io/releases/download/23-10-22/spice2x-23-10-22.zip)
     * Add E-spec I/O emulation for IIDX (Contributed by [LupinThidr](https://github.com/spice2x/spice2x.github.io/issues/59))
     * Fix IIDX TDJ launching at 60Hz for some users (Contributed by [ASleepyCat](https://github.com/spice2x/spice2x.github.io/issues/57))
