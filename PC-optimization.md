@@ -63,5 +63,10 @@ To reduce desyncs, frame drops, and stuttering:
   * Make sure it's plugged into a power source. 
   * If you have switchable graphics (iGPU + dGPU), make sure it's set to use the dGPU for spice.
 
+## Game-specific
+
+### IIDX
+* If you have an underpowered PC, you could try disabling the video. You can accomplish this by going to the blue menu in song select and changing Camera Display Position to show the camera instead of the BGAs. If you don't have a camera, it'll just show a black box, saving you from a lot of CPU cycles.
+
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
