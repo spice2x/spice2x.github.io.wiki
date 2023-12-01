@@ -66,7 +66,10 @@ To reduce desyncs, frame drops, and stuttering:
 ## Game-specific
 
 ### IIDX
-* If you have an underpowered PC, you could try disabling the video. You can accomplish this by going to the blue menu in song select and changing Camera Display Position to show the camera instead of the BGAs. If you don't have a camera, it'll just show a black box, saving you from a lot of CPU cycles.
+* If you have an underpowered PC & experience stutters while playing, you could try disabling the video. You can accomplish this by going to the blue menu in song select and changing Camera Display Position to show the camera instead of the BGAs. If you don't have a camera, it'll just show a black box, saving you from a lot of CPU cycles.
+
+### Gitadora
+* Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Disable it for spice64.exe.
 
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
