@@ -26,6 +26,7 @@
  * VM mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * VM mode doesn't work well with windowed mode (`-w`). Namely, interacting with subscreen will not work as expected. Please use full screen mode instead.
  * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
+ * SpiceCompanion for Android cannot mirror VM subscreen. (It does work for iOS app, which is completely different code base)
 
 #### Touch screen for VM
 
@@ -64,11 +65,6 @@
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
-
-## SpiceCompanion
-
- * SpiceCompanion for Android does **not** work properly when trying to view subscreen for SDVX VM mode. (iOS app does work).
- * Neither of the apps have been updated for years.
 
 ## Other issues
 
