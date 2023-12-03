@@ -1,4 +1,6 @@
-This page explains how to properly set up a touch screen for TDJ and VM. (Please note that a touch screen is not *required* to play, you can use the subscreen overlay (Page Up button by default) and use your mouse. But if you have an actual second monitor with touch capabilities, this is the page for you)
+This page explains how to properly set up a touch screen for TDJ and VM.
+
+Please note that a touch screen is not *required* to play, you can use the subscreen overlay (Page Up button by default) and use your mouse. But if you have an actual second monitor with touch capabilities, this is the page for you.
 
 For other touch-enabled games, these steps are not necessary, as touch screen is already the primary screen.
 
