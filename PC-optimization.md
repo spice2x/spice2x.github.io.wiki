@@ -72,5 +72,12 @@ To reduce desyncs, frame drops, and stuttering:
 ### Gitadora
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
 
+## Turning off optional Spice features
+
+If you're on a low-end PC, you might want to try the following options:
+
+* `Disable Spice Overlay (-overlaydisable)`
+* `Disable All Spice Audio Hooks (-audiohookdisable)`
+
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
