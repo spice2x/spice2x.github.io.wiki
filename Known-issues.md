@@ -67,7 +67,8 @@
 
 ## SpiceCompanion
 
- * SpiceCompanion for Android does **not** work properly when trying to view subscreen for SDVX VM mode. (iOS app does work)
+ * SpiceCompanion for Android does **not** work properly when trying to view subscreen for SDVX VM mode. (iOS app does work).
+ * Neither of the apps have been updated for years.
 
 ## Other issues
 
