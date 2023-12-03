@@ -66,6 +66,10 @@
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
 
+## SpiceCompanion
+
+ * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side. Unlikely this will change as the Companion apps are not open source.
+
 ## Other issues
 
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
