@@ -28,7 +28,7 @@ TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your moni
 
 Displays using HDMI or DisplayPort are usually safe and preferred. Devices using USB Video (USB type A or type C) as the protocol may have issues - YMMV.
 
-Most displays that support the standard HID API, recognized by Windows and available to applications via Windows touch API, should work.
+Most displays that support the standard HID API for touch input - recognized by Windows and available to applications via Windows touch API - should work.
 
 You may need to tweak your GPU settings to stretch images (e.g., scaling options in NVIDIA Control Panel). You may also need to experiment with [CRU](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) - again, YMMV if it will help.
 
