@@ -65,6 +65,10 @@
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
 
+## SpiceCompanion
+
+ * SpiceCompanion for Android does **not** work properly when trying to view subscreen for SDVX VM mode. (iOS app does work)
+
 ## Other issues
 
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
