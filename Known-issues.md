@@ -67,7 +67,7 @@
 
 ## SpiceCompanion
 
- * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side. Unlikely this will change as the Companion apps are not open source.
+ * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side.
 
 ## Other issues
 
