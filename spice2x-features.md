@@ -188,6 +188,8 @@ It's not perfect, due to DirectX9 jank. Hover over the (?) marker next to this o
 
 Read [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) which goes into detail about various audio options.
 
+Read [this page](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE) for Asus Xonar AE specific instructions.
+
 ## SpiceCompanion and API
 API server can be started by specifying `API TCP Port number (-api)` and optionally, `API Password (-apipass)`.
 
