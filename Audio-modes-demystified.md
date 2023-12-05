@@ -48,9 +48,7 @@ SDVX 1-4 use DirectSound.
 
 SDVX VW will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
 
-For SDVX EG:
-* Nemsys cab mode will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
-* VM (UFC) mode will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). If ASIO initialization fails, it switches over to exclusive WASAPI. Patches exist to use shared mode WASAPI.
+For SDVX EG, the game will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). If ASIO initialization fails, it switches over to exclusive WASAPI. Patches exist to use shared mode WASAPI. This is the same for both KFC and UFC(VM) cab modes.
 
 ## Gitadora
 Newer games will use exclusive WASAPI.
