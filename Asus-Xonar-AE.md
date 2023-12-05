@@ -21,6 +21,14 @@ You will also not be able to directly capture audio when ASIO is in use. You are
 
 ## Setting up hardware
 
+The card has the following ports in order:
+
+`Mic/LineIn, Headphone, Front, Rear, Center, Side, SPDIF Out(Optical)`
+
+The jack configuration depends on the game. For most scenarios, plugging speakers or headphones into Front jacks will work. For game-specific jackread the bottom of this page.
+
+Note that SPDIF (optical out) won't work for our scenario.
+
 ## Setting up software
 
 1. Get Asus Xonar AE. There are many models in the Xonar line, but do note that they can be very different - depending on the model, they will use completely different chips.
@@ -31,4 +39,8 @@ You will also not be able to directly capture audio when ASIO is in use. You are
     * For IIDX, Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` as blank, and `-iidxsounddevice` as the default or asio, NOT wasapi. Both LDJ And TDJ will work.
     * For SDVX, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
     * If anything goes wrong, check the log.
+
+### Getting headphones to be natively recognized by IIDX and SDVX
+
+As mentioned above, keep Sonic Studio in speakers mode and not headphones mode, and plug in your headphones into Rear jack.
 
