@@ -25,8 +25,8 @@ While the card works great for ASIO, it's actually **not** good for other games 
 1. Install the [official driver](https://www.asus.com/us/motherboards-components/sound-cards/gaming/xonar-ae/helpdesk_download?model2Name=Xonar-AE) from Asus. 
 1. Open the Sonic Studio app that was installed. You can enable or disable audio effects, or switch between Speakers and Headphones mode. For IIDX/SDVX, it must be in Speakers mode, not Headphones.
 1. To adjust ASIO buffer size, right click on Sonic Studio tray icon and click on `Open ASIO` settings. It's usually fine to leave it at 4ms.
-1. In Spice:
-  * For IIDX, Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` as blank.
-  * For SDVX, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI.
+1. In Spice: 
+  * For IIDX, Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` as blank. Both LDJ And TDJ will work.
+  * For SDVX, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
   * If anything goes wrong, check the log.
 
