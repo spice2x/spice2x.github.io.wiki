@@ -2,7 +2,7 @@
 Asus Xonar AE is an audio card used by some configurations of Bemani PC. Namely:
 
 * IIDX Lightning Model (Heroic Verse and up)
-* IIDX old cab (only the ones that upgraded the PCB upgrade for "J:E:A" kit during IIDX Resident and up)
+* IIDX old cab (only the ones that upgraded the PCB upgrade for "J:E:A" kit during IIDX Resident. Resident and up)
 * SDVX Valkyrie Model cabinets
 
 It is also used in Konami's consumer gaming PC line, ARESPEAR, marketed for use with Infinitas.
