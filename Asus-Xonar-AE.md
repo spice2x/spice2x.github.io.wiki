@@ -49,6 +49,10 @@ Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` a
 
 Plugging into the Headphones jack and putting Sonic Studio Headphones mode will work fine. Plugging speakers (or headphones) into Front jack will also work with Sonic Studio in Speakers mode.
 
+### LDJ?
+
+Old LDJ cabs do not have a headphone jack, so the game doesn't have native volume controls.
+
 ### Arcade-like experience with speakers + headphones and volume control (TDJ only)
 
 1. Put Sonic Studio into Speakers mode.
