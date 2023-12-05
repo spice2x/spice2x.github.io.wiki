@@ -43,13 +43,11 @@ Sonic Studio will attempt to automatically switch between Speakers mode and Head
 # Game-specific instructions
 
 ## IIDX
-Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` as blank, and `-iidxsounddevice` as the default or asio, NOT wasapi. Both LDJ And TDJ will work.
+Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` as blank, and `-iidxsounddevice` as the default or asio, NOT wasapi.
 
-### Standard PC setup
+### Standard PC setup (LDJ or TDJ)
 
-Plugging into the Headphones jack and putting Sonic Studio Headphones mode will work with IIDX.
-
-Plugging speakers (or headphones) into Front jack will also work with Sonic Studio in Speakers mode.
+Plugging into the Headphones jack and putting Sonic Studio Headphones mode will work fine. Plugging speakers (or headphones) into Front jack will also work with Sonic Studio in Speakers mode.
 
 ### Arcade-like experience with speakers + headphones and volume control (TDJ only)
 
