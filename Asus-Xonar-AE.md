@@ -51,7 +51,7 @@ Plugging into the Headphones jack and putting Sonic Studio Headphones mode will 
 
 ### LDJ?
 
-Old LDJ cabs do not have a headphone jack, so the game doesn't have native volume controls.
+Old LDJ cabs do not have a headphone jack, so the game doesn't have native volume controls. If you saw old cabs with headphone jacks, those are after market modifications with an audio splitter.
 
 ### Arcade-like experience with speakers + headphones and volume control (TDJ only)
 
