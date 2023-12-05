@@ -51,6 +51,7 @@ Plugging into the Headphones jack and putting Sonic Studio Headphones mode will 
 
 ### Arcade-like experience with speakers + headphones and volume control (TDJ only)
 
+1. Put Sonic Studio into Speakers mode.
 1. Plug in speakers to `Front`.
 1. Plug in P1 headphones to `Side`, and P2 headphones to `Rear`.
 1. In SpiceCfg, bind any unused key to `P1 Headphone` or `P2 Headphone` in the Buttons tab. Press Edit, and enable `Invert`. This effectively tells the game that headphones are always plugged in, without having you press a key down the whole time.
@@ -65,12 +66,12 @@ In SpiceCfg, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO firs
 
 Plug in speakers or headphones into `Front` jack, and put Sonic Studio into Speakers mode. Plugging into the `Headphones` jack will not work, and will resulted in distorted audio.
 
-### Arcade-like experience with speakers + headphones and volume control (KFC/nvmsys cab mode)
+### Arcade-like experience with speakers + headphones and volume control
 
+1. Put Sonic Studio into Speakers mode.
 1. Plug in speakers to `Front`.
 1. Plug in headphones to `Rear`.
 1. In SpiceCfg, bind any unused key to `Headphone` in the Buttons tab. Press Edit, and enable `Invert`. This effectively tells the game that headphones are always plugged in, without having you press a key down the whole time.
-1. Press `7` to increase the volume and `1` to decrease the volume - the same keys you bound for entering the PIN. This only works after you selected a mode.
-
-### Arcade-like experience with speakers + headphones and volume control (UFC/VM cab mode)
-
+1. To adjust headphone volume in-game:
+    * For KFC, press `7` to increase the volume and `1` to decrease the volume - the same keys you bound for entering the PIN. This only works after you selected a mode.
+    * For UFC, on the subscreen, go to Options, and tap on the volume adjust buttons.
