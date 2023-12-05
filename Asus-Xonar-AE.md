@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 Asus Xonar AE is an audio card used by some configurations of Bemani PC. Namely:
 
 * IIDX Lightning Model (Heroic Verse and up)
@@ -19,7 +19,9 @@ While the card works great for ASIO, it's actually **not** good for other games 
 
 You will also not be able to directly capture audio when ASIO is in use. You are able to adjust Windows audio volume, however.
 
-## Setting up hardware
+# Set up instructions
+
+## Setting up the hardware
 
 The card has the following ports in order:
 
@@ -29,7 +31,7 @@ The jack configuration depends on the game. For most scenarios, plugging speaker
 
 Note that SPDIF (optical out) won't work for our scenario.
 
-## Setting up Asus software
+## Setting up the driver and Sonic Studio software
 
 1. Get Asus Xonar AE. There are many models in the Xonar line, but do note that they can be very different - depending on the model, they will use completely different chips.
 1. Install the [official driver](https://www.asus.com/us/motherboards-components/sound-cards/gaming/xonar-ae/helpdesk_download?model2Name=Xonar-AE) from Asus. 
@@ -38,16 +40,18 @@ Note that SPDIF (optical out) won't work for our scenario.
 
 Sonic Studio will attempt to automatically switch between Speakers mode and Headphones mode when headphones are plugged into the headphones jack. You may want to avoid this when the game is running; YMMV.
 
-### IIDX
+# Game-specific instructions
+
+## IIDX
 Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` as blank, and `-iidxsounddevice` as the default or asio, NOT wasapi. Both LDJ And TDJ will work.
 
-#### Standard PC setup
+### Standard PC setup
 
 Plugging into the Headphones jack and putting Sonic Studio Headphones mode will work with IIDX.
 
 Plugging speakers (or headphones) into Front jack will also work with Sonic Studio in Speakers mode.
 
-#### Arcade-like experience with speakers + headphones and volume control (TDJ only)
+### Arcade-like experience with speakers + headphones and volume control (TDJ only)
 
 1. Plug in speakers to `Front`.
 1. Plug in P1 headphones to `Side`, and P2 headphones to `Rear`.
@@ -56,5 +60,5 @@ Plugging speakers (or headphones) into Front jack will also work with Sonic Stud
 
 ** For this configuration, make sure you do not have the "Increase Game Volume" patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work! ** The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones, so you might need an amp as well if it's too quiet.
 
-### SDVX
+## In SDVX
 In SpiceCfg, Leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
