@@ -56,7 +56,7 @@ Plugging into the Headphones jack and putting Sonic Studio Headphones mode will 
 1. In SpiceCfg, bind any unused key to `P1 Volume Control` or `P2 Volume Control`. Press Edit, and enable `Invert`. This effectively tells the game that headphones are always plugged in, without having you press a key down the whole time.
 1. Open up the subscreen, go to Sound option, and use the headphone volume buttons at the bottom to change the volume for each player.
 
-**For this configuration, make sure you do not have the "Increase Game Volume" patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work!** The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones, so you might need an amp as well if it's too quiet.
+**For the headphone volume controls to work, make sure you do not enable the `Increase Game Volume` patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work!** The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones, so you might need an amp as well if it's too quiet.
 
 ## In SDVX
 In SpiceCfg, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
