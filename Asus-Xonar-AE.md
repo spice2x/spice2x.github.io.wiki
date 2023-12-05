@@ -17,6 +17,8 @@ It also seems to work well with PC rhythm games with ASIO support, such as Infin
 
 While the card works great for ASIO, it's actually **not** good for other games that use WASAPI - shared or exclusive. For example, Gitadora will result in completely garbled or distorted audio.
 
+You will also not be able to directly capture audio when ASIO is in use. You are able to adjust Windows audio volume, however.
+
 ## Setting up hardware
 
 ## Setting up software
