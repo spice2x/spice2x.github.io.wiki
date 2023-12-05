@@ -7,7 +7,7 @@ Asus Xonar AE is an audio card used by some configurations of Bemani PC. Namely:
 
 It is also used in Konami's consumer gaming PC line, ARESPEAR, marketed for use with Infinitas.
 
-The main purpose of this sound card is to use its ASIO capabilities.
+The main purpose of this sound card is to use its ASIO capabilities in 7.1 channel mode.
 
 ## Compatibility
 
