@@ -16,9 +16,14 @@ It's helpful to understand that Windows doesn't know if your second display has 
 1. Next to `Configure your pen and touch displays`, click on `Setup` (this is the first button available).
 1. Follow instructions on the screen. "Lie" so that Windows thinks the primary screen is a touch screen.
 1. To confirm that things were set up correctly, try touching again. The selection lasso should now appear on your primary screen.
-1. For TDJ, enable `IIDX native touch handling (-sp2x-iidxnativetouch)` option. For VM, enable `SDVX native touch handling -sdvxnativetouch` option. This disables any touch emulation hooks that spice inserts, allowing the game to access your touch input directly.
 
 You may also want to disable the little circles that Windows draws as touch indicators. In Windows 11, this is in `Settings app > Accessibility > Mouse pointer and touch > Touch indicator`. In Windows 10, this is in `Settings app > Ease of Access > Cursor & pointer size > Change touch feedback`.
+
+## Troubleshooting
+
+For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-sp2x-iidxnativetouch)` or `SDVX native touch handling -sdvxnativetouch` options.
+
+If your touch device has trouble with the default raw input API, you can try to use wintouch instead (native Windows API for touch, wider compatibility with more devices, but slower and not as responsive) - by enabling `Disable Raw Input Touch (-wintouch)` option.
 
 ## Compatible monitors
 
