@@ -21,7 +21,7 @@ You may also want to disable the little circles that Windows draws as touch indi
 
 ## Troubleshooting
 
-For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-sp2x-iidxnativetouch)` or `SDVX native touch handling -sdvxnativetouch` options.
+For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-sp2x-iidxnativetouch)` or `SDVX native touch handling (-sdvxnativetouch)` options.
 
 If your touch device has trouble with the default raw input API, you can try to use wintouch instead (native Windows API for touch, wider compatibility with more devices, but slower and not as responsive) - by enabling `Disable Raw Input Touch (-wintouch)` option.
 
