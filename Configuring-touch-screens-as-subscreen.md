@@ -32,5 +32,5 @@ You may need to tweak your GPU settings to stretch images (e.g., scaling options
 
 These will most likely not work:
 * Wireless display projection
-* Apps for using tablets as a second monitor for PC
+* Apps for using tablets as a second monitor for PC (SpaceDesk, Duet, etc)
 * Local streaming services like Moonlight
