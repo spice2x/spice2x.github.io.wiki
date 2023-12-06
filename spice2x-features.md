@@ -51,6 +51,8 @@ Overlay is not captured in the image.
 
 Some games use multiple monitors. Instead of requiring multiple monitors, Spice can show you the subscreen in a overlay window on your primary monitor. For subscreens that require touch screens, Spice can also emulate touch input by taking in your mouse input (i.e., you can just click on the subscreen overlay instead of having to purchase a separate touch screen monitor)
 
+Depending on the game, you can adjust subscreen window settings in the Options tab, under Overlay, such as automatically showing the window on launch, resizing or moving the window, setting the font size for IIDX ticker, and so on.
+
 The following games have subscreen overlays with touch:
 
 * IIDX TDJ - shows the secondary touch screen seen on LM cabs.
