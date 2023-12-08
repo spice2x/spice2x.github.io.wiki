@@ -1,6 +1,7 @@
 ## General
 
  * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
+ * Almost all of the supported games are meant to run in exclusive full screen. When run in windowed mode, things may not work as expected. This is especially true for multi-monitor games - don't expect to see all the windows displayed in a window.
 
 ## Game-specific
 
