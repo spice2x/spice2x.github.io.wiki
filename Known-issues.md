@@ -4,7 +4,11 @@
 
 ## Graphics
 
- * Almost all of the supported games are meant to run in exclusive full screen. Running in windowed mode is a hack done on per-game basis. When run in windowed mode, things may not work as expected. This is especially true for multi-monitor games - don't expect to see all the windows displayed in a window.
+ * Almost all of the supported games are meant to run in exclusive full screen. Running in windowed mode is a hack done on per-game basis. Things may not work as expected in windowed mode. Namely:
+  * For most multi-monitor games, only one window will display the main screen. TDJ is a notable exception but only because of a "dev mode" found in IIDX.
+  * For most touch screen games, touch coordinates will not be aligned.
+  * Games may launch in incorrect refresh rate.
+  
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
