@@ -207,6 +207,10 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 
 # Misc. information
 
+## Bonus features for games
+
+* These games that are not normally touch games can be played with a touch screen: DANCERUSH, Jubeat.
+
 ## Config files
 
 The config files for Spice are stored in `%appdata%`:
