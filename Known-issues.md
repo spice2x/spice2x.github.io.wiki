@@ -1,7 +1,13 @@
 ## General
 
  * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
+
+## Graphics
+
  * Almost all of the supported games are meant to run in exclusive full screen. When run in windowed mode, things may not work as expected. This is especially true for multi-monitor games - don't expect to see all the windows displayed in a window.
+ * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
+   * Additionally, there is also no linear filtering that can be enabled in windowed mode.
+   * It's unlikely that these issues will be solved in the future.
 
 ## Game-specific
 
@@ -59,12 +65,6 @@
 ### Popn
 
  * Hello! popn, and some older popn games, may boot into a cyan boot screen with white text (instead of black background with white text). Normally, this should only happen on boot screen, and should go back to normal colors when the game boots to the title screen. 
-
-## Graphics
-
- * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
-   * Additionally, there is also no linear filtering that can be enabled in windowed mode.
-   * It's unlikely that these issues will be solved in the future.
 
 ## SpiceCompanion
 
