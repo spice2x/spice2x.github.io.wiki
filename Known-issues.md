@@ -66,7 +66,7 @@
 
 ### Nostalgia
 
- * Same touch polling issue may be present in Nostalgia - see Beatstream section for a workaround.
+ * Same touch polling issue may be present in Nostalgia - see Beatstream section for a workaround. Fortunately, since you only need to navigate menus with the touch screen, you can just use a mouse instead.
  * `-graphics-single-adapter` doesn't work for Nostalgia, it'll just use 2 displays regardless. [#19](https://github.com/spice2x/spice2x.github.io/issues/19)
 
 ### Reflec Beat
