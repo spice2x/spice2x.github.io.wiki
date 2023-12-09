@@ -88,6 +88,10 @@
 
  * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side.
 
+## Touch
+
+ * `Always Show Cursor -s` option force enables WinTouch hooks. If you're using a touch screen, do not turn this on.
+
 ## Other issues
 
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
