@@ -30,7 +30,7 @@ Do note that not all games accept keypad input; namely, IIDX TDJ mode and SDVX V
 
 ## Analog
 
-Analog input is bound here.
+Analog input is bound here, such as knobs, turntables, sliders, etc.
 
 * It is indeed possible to adjust the sensitivity of analog HID devices by applying a multiplier. The multiplier is a squared value of the displayed number (e.g., setting sensitivity to 2.0 means 4x the speed compared to normal).
   * However, a hardware solution (adjusting the sensitivity in your controller) is better than this software-based solution. Therefore, it is recommended that you use 1.0x, unless you have a strong need to adjust the sensitivity.
