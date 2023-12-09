@@ -90,7 +90,7 @@
 
 ## Touch
 
- * `Always Show Cursor -s` option force enables WinTouch hooks. If you're using a touch screen, do not turn this on.
+ * `Always Show Cursor (-s)` option force enables WinTouch hooks. This is usually **not** what you want if you're using a touch screen, so leave it off.
 
 ## Other issues
 
