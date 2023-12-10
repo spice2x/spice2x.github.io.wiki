@@ -14,7 +14,7 @@ To reduce desyncs, frame drops, and stuttering:
 * If you're staring at a FPS counter, only do it while you're in a song. In menus, your framerate will swing wildly, and this is perfectly normal, as the games aren't perfectly optimized for menus; only during gameplay.
 * Play at the right refresh rate; 60Hz for most games, and 120Hz for IIDX/SDVX when enabled.
   * Sure, you can boot the game with various hacks at different refresh rate (like 165Hz) but there is no guarantee that the game will behave correctly.
-* If you have multiple monitors, be careful when using `Only use one monitor (-graphics-force-single-adapter)` option to display the game full screen on the primary monitor and showing the desktop on the other monitor. For IIDX TDJ, This may result in unstable monitor check, and rare microstutters / desyncs in the game. This may be affecting SDVX VM as well, but difficult to tell.
+* If you have multiple monitors, be careful when using `Only use one monitor (-graphics-force-single-adapter)` option to display the game full screen on the primary monitor and showing the desktop on the other monitor. For IIDX TDJ, this may result in unstable monitor check, and rare microstutters / desyncs in the game. This may be affecting SDVX VM as well, but difficult to tell. This is most likely due to how DirectX renders full screen games with V-Sync enabled, in addition to drawing the desktop on a different monitor.
 
 ## CPU
 * Set Windows power profile to `High Performance` to keep the processor frequencies high.
