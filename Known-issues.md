@@ -1,6 +1,7 @@
 ## General
 
  * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
+ * Spice will always process keyboard / mouse / gamepad input even if the game does not have focus.
 
 ## Graphics
 
