@@ -1,4 +1,4 @@
-# Latest version
+# Recent versions
 
 For newer builds, please visit https://spice2x.github.io/
 
