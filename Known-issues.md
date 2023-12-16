@@ -34,8 +34,9 @@
  * EG may launch at wrong refresh rate when using the auto-rotate option. Please enable `-9on12` and `-graphics-force-refresh` to work around this. (Note that, depending on your GPU, 9on12 may result in poor performance - or maybe better performance, it depends)
  * For EG, running on AMD GPUs (to be precise, non-NVIDIA GPUs) will need a few workarounds:
     * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you'll need to obtain them elsewhere. Don't download them from random websites that host DLLs though.
-    * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option
+    * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
+ * Some songs with heavy Live2D effects may result in lowered framerate. This is not the tool's fault.
 
 #### VM mode specific
 
