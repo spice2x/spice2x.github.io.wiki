@@ -26,7 +26,7 @@ To reduce desyncs, frame drops, and stuttering:
 * Process Priority (`-sp2x-processpriority`) can help but it's recommended that you just leave it to the default, which sets it to high priority.
 * For newer games, get CPUs that support SSE4.2 and AVX2 instruction set, as they will require it. If you have a CPU built in the last decade, you're probably fine.
   * Some workarounds exist to patch out unsupported instructions, but you may be missing features.
-
+* If you want to go above and beyond, on dedicated systems, you can go into the BIOS and disable any processor power management features. This would range from: Intel SpeedStep, Turbo Boost, various C-state and P-state scaling, etc. This may help with keeping a steady framerate throughout a long, but at a microscopic level (i.e., keep a steady 119.96x FPS, instead of 119.9xx FPS)
 ...
 
 * YMMV: disabling HyperThreading/SMT to reduce occasional microstutters. Not enough data has been gathered but some claim that this may help on some older processors. The typical recommendation is to disable via the BIOS.
