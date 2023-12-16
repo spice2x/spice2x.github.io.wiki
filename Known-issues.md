@@ -37,7 +37,7 @@
     * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you'll need to obtain them elsewhere. Don't download them from random websites that host DLLs though.
     * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
- * Some songs with heavy Live2D effects may result in lowered framerate. This is not the tool's fault.
+ * Some songs with heavy Live2D effects may result in lowered framerate. Even on systems with top-of-the-line specs are not able to keep a steady frame rate for these. This is not the tool's fault.
 
 #### VM mode specific
 
