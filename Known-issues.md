@@ -10,6 +10,7 @@
     * For most touch screen games, touch coordinates will not be aligned.
     * Games may launch in incorrect refresh rate.
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
+   * As a workaround, use ctrl+mouse wheel to use the zoom function of ImGUI.
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
  * DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU.
