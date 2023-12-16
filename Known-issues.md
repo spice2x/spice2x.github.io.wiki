@@ -9,10 +9,11 @@
     * For most multi-monitor games, only one window will display the main screen. TDJ is a notable exception but only because of a "dev mode" found in IIDX.
     * For most touch screen games, touch coordinates will not be aligned.
     * Games may launch in incorrect refresh rate.
-  
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
    * Additionally, there is also no linear filtering that can be enabled in windowed mode.
    * It's unlikely that these issues will be solved in the future.
+ * DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU.
+   * Generally, NVIDIA handles games in DX9 mode fairly well, while AMD suffers from lower framerate, and other GPUs like Intel may flat out not support DX9. With 9on12 enabled, NVIDIA might actually perform slightly worse, while AMD will tend to be better than DX9.
 
 ## Game-specific
 
