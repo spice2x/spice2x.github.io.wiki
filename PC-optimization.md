@@ -24,12 +24,13 @@ To reduce desyncs, frame drops, and stuttering:
 * If you have a hybrid processor (heterogeneous configuration with E-Cores and P-Cores) - use Process Affinity (`-sp2x-processaffinity`) to run the games on the P-cores.
   * You can use [this tool](https://bitsum.com/tools/cpu-affinity-calculator/) to calculate the processor affinity mask if you are unsure what to do.
 * Process Priority (`-sp2x-processpriority`) can help but it's recommended that you just leave it to the default, which sets it to high priority.
-* For newer games, get CPUs that support SSE4.2 and AVX2 instruction set, as they will require it. If you have a CPU built in the last decade, you're probably fine.
-  * Some workarounds exist to patch out unsupported instructions, but you may be missing features.
-* If you want to go above and beyond, on dedicated systems, you can go into the BIOS and disable any processor power management features. This would range from: Intel SpeedStep, Turbo Boost, various C-state and P-state scaling, etc. This may help with keeping a steady framerate throughout a long, but at a microscopic level (i.e., keep a steady 119.96x FPS, instead of 119.9xx FPS)
-...
 
-* YMMV: disabling HyperThreading/SMT to reduce occasional microstutters. Not enough data has been gathered but some claim that this may help on some older processors. The typical recommendation is to disable via the BIOS.
+## Micro-optimizations
+
+These won't help with stuttering, but may help with keeping a steady framerate, keeping the frame time (milliseconds between frames) in 0-1ms error range. This may help if you have inconsistent timing in IIDX, for example.
+
+* You can go into the BIOS and disable any processor power management features. This would range from: Intel SpeedStep, Turbo Boost, various C-state and P-state scaling, OS-managed processor power management, any processor-idle power save features, etc.  
+* Disabling HyperThreading/SMT. Not enough data has been gathered but some claim that this may help on some older processors. The typical recommendation is to disable via the BIOS.
 
 ## GPU
 
