@@ -25,7 +25,7 @@ To reduce desyncs, frame drops, and stuttering:
   * You can use [this tool](https://bitsum.com/tools/cpu-affinity-calculator/) to calculate the processor affinity mask if you are unsure what to do.
 * Process Priority (`-sp2x-processpriority`) can help but it's recommended that you just leave it to the default, which sets it to high priority.
 
-## Micro-optimizations
+### Micro-optimizations
 
 These won't help with stuttering, but may help with keeping a steady framerate, keeping the frame time (milliseconds between frames) in 0-1ms error range. This may help if you have inconsistent timing in IIDX, for example.
 
