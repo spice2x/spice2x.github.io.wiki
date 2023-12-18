@@ -94,7 +94,10 @@
 
 ## SpiceCompanion
 
+Note that SpiceCompanion apps are not part of the spice2x project. Unfortunately, they are also not being updated.
+ 
  * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side.
+ * On Windows and Android apps, multi-touch does not seem to work properly.
 
 ## Touch
 
