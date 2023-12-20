@@ -40,6 +40,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 * For other GPUs, make sure VRR (FreeSync, Adaptive Sync) is disabled, and see if it's possible to set power policy to `maximum performance` (and not `power saving` or `recommended`).
 * Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed.
 * Do not put an artificial FPS cap. Use V-Sync instead.
+* DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU and the game you are trying to run.
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
