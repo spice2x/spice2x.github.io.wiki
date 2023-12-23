@@ -36,8 +36,8 @@
  * EG may launch at wrong refresh rate when using the auto-rotate option. If that happens, try specifying `-graphics-force-refresh` - and if that still doesn't work, try setting `-sp2x-dx9on12` to DX12on9. Note that, depending on your GPU, 9on12 may result in poor performance - or maybe better performance, it depends.
  * For EG, running on AMD GPUs (to be precise, non-NVIDIA GPUs) will need a few workarounds, due to the game taking dependency on NVIDIA SDK:
     * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you'll need to obtain them elsewhere. Don't download them from random websites that host DLLs though.
-    * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU
-    * For running in 120Hz+ (VM mode included), make sure you apply the "Note FPS Target" patch. If you don't do this, the game may launch at 120Hz, but the notes may scroll at 60Hz.
+    * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU.
+    * For running in 120Hz+ (VM mode included), make sure you apply the `Note FPS Target` patch. If you don't do this, the game may launch at 120Hz, but the notes may scroll at 60Hz.
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
  * Some songs with heavy Live2D effects may result in lowered framerate. Even on systems with top-of-the-line specs are not able to keep a steady frame rate for these. This is not the tool's fault.
 
@@ -46,6 +46,7 @@
  * VM mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * VM mode has odd quirks in windowed mode (`-w`). If you have one monitor connected, subscreen window will not show. If you have two monitors connected, the subscreen will show, and it can be interacted with using mouse / touch. Regardless, it's recommended that you stick to full screen for best performance.
  * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
+ * VM mode may launch at 120Hz, but the notes scroll at 60Hz. For NVIDIA GPUs, this is automatically fixed in `spice2x-2023-12-23`. For AMD/Intel GPUs, you must apply `Notes FPS Target` patch.
 
 #### Subscreen for VM
 
