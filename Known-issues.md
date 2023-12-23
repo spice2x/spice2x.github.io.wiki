@@ -46,7 +46,7 @@
  * VM mode doesn't play nice with -monitor option. As a workaround, change the primary monitor before launching.
  * VM mode has odd quirks in windowed mode (`-w`). If you have one monitor connected, subscreen window will not show. If you have two monitors connected, the subscreen will show, and it can be interacted with using mouse / touch. Regardless, it's recommended that you stick to full screen for best performance.
  * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
- * VM mode may launch at 120Hz, but the notes scroll at 60Hz. For NVIDIA GPUs, a fix is automatically applied starting with `spice2x-2023-12-23`. For AMD/Intel GPUs, you must apply `Notes FPS Target` hex edit in a patcher. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
+ * VM mode may launch at 120Hz, but the notes scroll at 60Hz. For NVIDIA GPUs, a fix is automatically applied starting with `spice2x-2023-12-23`. For AMD/Intel GPUs, you must apply `Notes FPS Target` hex edit in a patcher to match the refresh rate. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
 
 #### Subscreen for VM
 
