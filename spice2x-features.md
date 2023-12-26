@@ -127,7 +127,7 @@ If you plug in a storage device (such as a thumb drive), spice will read the roo
 You can also use `Player 1 Card (-card0)` or `Player 2 Card (-card1)` options to set the card number.
 
 ## More card reader support
-Check the Advanced options tab for ICCA reader, CardIO, HID Smartcard reader, and COM SextestStream support.
+Check the Advanced options tab for ICCA reader, CardIO, and HID Smartcard reader. There is support for BemaniTools5 API as well for card readers.
 
 # Options tab / Advanced options tab
 
