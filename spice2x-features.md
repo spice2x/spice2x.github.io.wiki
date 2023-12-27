@@ -223,4 +223,4 @@ The config files for Spice are stored in `%appdata%`:
 ## NVIDIA SDK stubs for AMD GPU / Intel GPU users
 Stub implementation of `nvcuda.dll`, `nvcuvid.dll`, `nvEncodeAPI64.dll` are distributed with each release, starting with 23-12-27 (check inside /stubs/64 directory).
 * If you have a non-NVIDIA GPU, you can use these files for IIDX and SDVX - place next to other DLL files (usually in modules directory).
-* If you have NVIDIA GPU with drivers installed, you should **not** use these stubs, as your system already has them (most likely in system32).
+* If you have NVIDIA GPU with drivers installed, you should **not** use these stubs, as your system already has proper implementations (most likely in system32).
