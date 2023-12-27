@@ -221,4 +221,4 @@ The config files for Spice are stored in `%appdata%`:
 * `%appdata%\spicetools_patch_manager.json.json`
 
 ## Stubs for NVIDIA
-Stub implementation of nvcuda.dll, nvcuvid.dll, nvEncodeAPI64.dll are distributed with each release, starting with 23-12-27 (check inside /stubs/64 directory). If you have a non-NVIDIA GPU, you can use these files for IIDX and SDVX - place next to other DLL files (usually in modules directory).
+Stub implementation of `nvcuda.dll`, `nvcuvid.dll`, `nvEncodeAPI64.dll` are distributed with each release, starting with 23-12-27 (check inside /stubs/64 directory). If you have a non-NVIDIA GPU, you can use these files for IIDX and SDVX - place next to other DLL files (usually in modules directory).
