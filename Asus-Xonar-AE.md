@@ -29,7 +29,8 @@ The card has the following ports in order:
 
 The jack configuration depends on the game. For most scenarios, plugging speakers or headphones into Front jacks will work. For game-specific configuration, read the bottom of this page.
 
-Note that SPDIF (optical out) won't work for our scenario, so it is not discussed here.
+> [!WARNING]  
+> SPDIF (optical out) should not be used for this scenario. If you need optical out, do not buy this card.
 
 ## Setting up the driver and Sonic Studio software
 
@@ -61,7 +62,11 @@ Old LDJ cabs do not have a headphone jack, so the game doesn't have native volum
 1. In SpiceCfg, bind any unused key to `P1 Headphone` or `P2 Headphone` in the Buttons tab. Press Edit, and enable `Invert`. This effectively tells the game that headphones are always plugged in, without having you press a key down the whole time.
 1. Open up the subscreen, go to Sound option, and use the headphone volume buttons at the bottom to change the volume for each player.
 
-**For the headphone volume controls to work, make sure you do not enable the `Increase Game Volume` patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work!** The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones, so you might need an amp as well.
+> [!NOTE]  
+> Yes, it's true that real LM cabinets use more than just front two channels for speakers (side, center channels). Feel free to experiment.
+
+> [!TIP]
+> For the headphone volume controls to work, make sure you do not enable the `Increase Game Volume` patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work!** The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones, so you might need an amp as well.
 
 ## In SDVX
 In SpiceCfg, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
@@ -79,3 +84,6 @@ Plug in speakers or headphones into `Front` jack, and put Sonic Studio into Spea
 1. To adjust headphone volume in-game:
     * For KFC, press `7` to increase the volume and `1` to decrease the volume - the same keys you bound for entering the PIN. This only works after you selected a mode.
     * For UFC, on the subscreen, go to Options, and tap on the volume adjust buttons.
+
+> [!NOTE]  
+> Yes, it's true that real VM cabinets use more than just front two channels for speakers (side, center channels). Feel free to experiment with other output jacks.
