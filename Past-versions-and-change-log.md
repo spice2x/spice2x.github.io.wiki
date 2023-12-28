@@ -3,6 +3,41 @@
 For newer builds, please visit https://spice2x.github.io/
 
 # Past builds
+*   [spice2x-2023-12-27](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-27/spice2x-23-12-27.zip)
+    *   Prevent SDVX from dumping PATH variable to log (Contributed by nibs)
+    *   Stubs for NVIDIA DLLs (nvcuda.dll, nvcuvid.dll, nvEncodeAPI64.dll)
+    *   UI tweaks
+*   [spice2x-2023-12-25](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-25/spice2x-23-12-25.zip)
+    *   Fix Lock Cursor option not updating capture area in windowed mode
+    *   Update TDJ rom file hooks
+*   [spice2x-2023-12-23](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-23/spice2x-23-12-23.zip)
+    *   Remove the need for hex edits to fix note scroll speed in SDVX VM on NVIDIA (Contributed by [ASleepyCat, LupinThidr](https://github.com/spice2x/spice2x.github.io/issues/107))
+    *   Improvements to -graphics-force-refresh (Contributed by [ASleepyCat](https://github.com/spice2x/spice2x.github.io/issues/107))
+*   [spice2x-2023-12-22](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-22/spice2x-23-12-22.zip)
+    *   HID analog relative axis mode
+    *   Automatic process affinity fix for Gitadora
+    *   Fix -cfgpath option not working
+    *   Buttons tab UI fix for Bind Many (Contributed by [scatterfish](https://github.com/spice2x/spice2x.github.io/issues/84))
+*   [spice2x-2023-12-18](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-18/spice2x-23-12-18.zip)
+    *   Fix Road Fighters 3D I/O error on boot (Contributed by [LupinThidr](https://github.com/spice2x/spice2x.github.io/issues/103)) - this has been broken since late 2020, apparently
+*   [spice2x-2023-12-17](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-17/spice2x-23-12-17.zip)
+    *   Integer multiplier / divisor for HID analog (alternative to existing sensitivity option)
+*   [spice2x-2023-12-15](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-15/spice2x-23-12-15.zip)
+    *   Add hooks to prevent display scaling changes when SDVX launches
+*   [spice2x-2023-12-12](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-12/spice2x-23-12-12.zip)
+    *   Add support for keypad in SDVX UFC/VM mode
+        *   (yes you read that right)
+        *   This completely removes the need for those "Force BIO2/KFC I/O" patches (unless you're on a real cab with real I/O of course)
+        *   Works for PIN entry during card-in, and also in-game; subscreen not affected
+    *   New DX9on12 flag with more options (-sp2x-dx9on12, replaces -9on12)
+    *   Small UI tweaks to show errors when subscreen cannot be displayed
+*   [spice2x-2023-12-11](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-11/spice2x-23-12-11.zip)
+    *   Fix crash at launch on AMD/Intel GPUs when nvapi DLL is present
+*   [spice2x-2023-12-09](https://github.com/spice2x/spice2x.github.io/releases/download/23-12-09/spice2x-23-12-09.zip)
+    *   Lights output for Gitadora
+    *   Lights output for DRS
+    *   Tape LED averaging algorithm option (-sp2x-tapeledalgo)
+    *   Fix occasional crash on shutdown
 *   [spice2x-2023-11-23](https://github.com/spice2x/spice2x.github.io/releases/download/23-11-23/spice2x-23-11-23.zip)
     *   Low latency shared audio option (-sp2x-lowlatencysharedaudio) - [read more here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#audio-latency-reduction-for-dsound-and-shared-mode-wasapi)
     *   Automatic dev/raw/\* folder creation for popn19-21
