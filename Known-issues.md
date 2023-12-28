@@ -36,7 +36,7 @@
 
  * EG may launch at wrong refresh rate when using the auto-rotate option. If that happens, try specifying `-graphics-force-refresh` - and if that still doesn't work, try setting `-sp2x-dx9on12` to DX12on9. Note that, depending on your GPU, 9on12 may result in poor performance - or maybe better performance, it depends.
  * For EG, running on AMD GPUs (to be precise, non-NVIDIA GPUs) will need a few workarounds, due to the game taking dependency on NVIDIA SDK:
-    * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you'll need to obtain them elsewhere. Don't download them from random websites that host DLLs though.
+    * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you can use the stub DLLs included in the release package, starting with version `2023-12-27` and up. Look in the /stubs/64 folder.
     * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU.
     * For running in VM mode with AMD GPU, see below regarding notes scroll speed issue.
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
