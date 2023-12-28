@@ -27,6 +27,8 @@ For IIDX and SDVX, if you have issues with touches not registering properly, use
 
 If your touch device has trouble with the default raw input API, you can try to use wintouch instead (native Windows API for touch, wider compatibility with more devices, but slower and not as responsive) - by enabling `Disable Raw Input Touch (-wintouch)` option.
 
+Assuming you have a 120Hz monitor as the primary monitor and 60Hz monitor as the sub screen, if you forcibly enable V-Sync, the game may incorrectly launch at 60Hz on both screens. To fix this, make sure to use default V-Sync settings. For example, in NVIDIA Control Panel, you want to set V-Sync settings to `Use the 3D application setting`.
+
 ## Compatible monitors
 
 TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your monitor doesn't support these resolutions, the game will fail to boot. There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
