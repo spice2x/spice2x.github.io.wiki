@@ -24,7 +24,7 @@
  * Gitadora boots but hangs trying to display card-in scene on some processors, or shows a black screen on title:
    * AMD Ryzen processors - e.g., 3900X, 5950X, and similar
    * Newer Intel processors (12th gen and up with E/P cores)
-   * A workaround is automatically applied starting with 2023-12-22 (process affinity set to the first 8 processors on boot). If it still doesn't work, try disabling SMT in the BIOS, or changing Process Affinity option manually.
+   * A workaround is automatically applied starting with `spice2x-2023-12-22` (process affinity set to the first 8 processors on boot). If it still doesn't work, try disabling SMT in the BIOS, or changing Process Affinity option manually.
  * Slightly older versions of Gitadora (Exchain and below) may crash on boot in `libgftools!gfHashCreateTable`. This was broken in original spicetools since 2022-10-21. [Issue tracked here](https://github.com/spice2x/spice2x.github.io/issues/71). **This is fixed in recent versions of spice2x.**
  * Gitadora may seem like it's stuttering, notes not moving at a steady framerate - if you see this, turn off full screen optimizations for spice64.exe.
 
