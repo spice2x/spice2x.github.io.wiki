@@ -107,7 +107,7 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
 ## Touch
 
  * `Always Show Cursor (-s)` option force enables WinTouch hooks. This is usually **not** what you want if you're using a touch screen, so leave it off.
- * Spice overlay may interfere with touch input. Toggle it off, or use `Disable Spice Overlay (-overlaydisable)`.
+ * In some rare cases, the overlay may interfere with touch input. Toggle it off, or use `Disable Spice Overlay (-overlaydisable)`.
 
 ## Other issues
 
