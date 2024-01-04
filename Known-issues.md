@@ -4,6 +4,10 @@
  * Spice will always process keyboard / mouse / gamepad input even if the game does not have focus.
  * Windows XP is not supported, due to upstream (mingw packages in AUR) changes dropping support for it. Spice2x exclusively uses Arch-based Docker builds for releases. In theory, if you compiled the binaries, along with mingw dependencies, from source, targeting XP, it would work. [Issue 109](https://github.com/spice2x/spice2x.github.io/issues/109)
 
+## Incomplete game support
+
+* Silent Scope: Bone Eater boots to test menu, but fails I/O check and does not boot to title screen. Serial I/O needs implementation. [Issue 114](https://github.com/spice2x/spice2x.github.io/issues/114)
+
 ## Graphics
 
  * Almost all of the supported games are meant to run in exclusive full screen. Running in windowed mode is a hack done on per-game basis. Things may not work as expected in windowed mode. Namely:
