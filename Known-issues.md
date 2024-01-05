@@ -104,6 +104,20 @@
 
  * Implementation is incomplete. It boots to test menu, but fails I/O check and does not boot to title screen. Serial I/O needs work. [Issue 114](https://github.com/spice2x/spice2x.github.io/issues/114)
 
+### Busou Shinki: Armored Princess Battle Conductor
+
+ * Busou Shinki is based on Unity. See [section on Unity Games](#Unity-based Games) for various limitations.
+
+### Chase Chase Jokers
+
+ * Local EA server does not work for CCJ; it has been explicitly disabled.
+ * CCJ is based on Unity. See [section on Unity Games](#Unity-based Games) for various limitations.
+
+## Unity-based Games
+
+ * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
+ * Graphics: no hooks are performed. This means: no windowed mode, no Spice overlay, no screenshots, and so on.
+
 ## SpiceCompanion
 
 Note that SpiceCompanion apps are not part of the spice2x project (not forked). Unfortunately, they are also not being updated.
