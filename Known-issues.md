@@ -106,12 +106,12 @@
 
 ### Busou Shinki: Armored Princess Battle Conductor
 
- * Busou Shinki is based on Unity. See [section on Unity Games](#Unity-based Games) for various limitations.
+ * Busou Shinki is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
 
 ### Chase Chase Jokers
 
  * Local EA server does not work for CCJ; it has been explicitly disabled.
- * CCJ is based on Unity. See [section on Unity Games](#Unity-based Games) for various limitations.
+ * CCJ is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
 
 ## Unity-based Games
 
