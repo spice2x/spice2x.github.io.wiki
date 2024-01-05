@@ -10,6 +10,7 @@ If you hover over the (?) icon - such as the ones on the left side of each menu 
 
 * Press `Bind`, and press a button on your controller to bind keys.
 * Press `Naive` (instead of Bind) for device-independent keyboard binding. Depending on your keyboard, this method may be better (or worse) if you have issues with NKRO.
+  * Additionally, if you have software simulating keyboard strokes (e.g., AutoHotKey, SliderShim, etc) then Naive will pick it up, while Bind will not. Just make sure the device generating the simulated keystrokes are running as administrator, as Spice always run as admin, and it's required to be at the same privilege level.
 * You can bind multiple buttons for the same input. At the bottom of the UI, there is page navigation (Page 0), you just move to a different page and bind more controls.
 * Check `Bind Many` at the bottom of this page to bind multiple things in a row, instead of click on Bind over and over.
 * Press Edit after binding a button for more options, such as inverting the button press to a release.
