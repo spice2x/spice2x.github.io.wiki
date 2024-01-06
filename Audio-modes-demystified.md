@@ -28,6 +28,8 @@ Audio cannot be directly captured by another application, so a workaround is nee
 
 Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB), as the game directly communicates with the audio card, skipping Windows audio layers.
 
+There are also software ASIO endpoints (e.g., FlexASIO) that will receive ASIO streams and convert them to other modes, such as exclusive or shared WASAPI. Keep in mind that this is just a software conversion, so you pay latency cost.
+
 Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
 So far, only IIDX and SDVX support ASIO. The games look for a specific sound card, [Asus Xonar AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE). If you purchase this card and install it, it will just work. Alternatively, you can use options in Spice (`-iidxasio` and `-sp2x-sdvxasio`) to override this to use your own ASIO device. IIDX works reliably with some cards and software ASIO devices. SDVX is more picky, but it does work with FlexASIO.
