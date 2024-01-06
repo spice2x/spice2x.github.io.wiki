@@ -134,7 +134,7 @@ Check the Advanced options tab for ICCA reader, CardIO, and HID Smartcard reader
 
 ## Graphics
 
-(Note that graphics-related features do not work for OpenGL games, such as Jubeat)
+(Note that graphics-related features do not work some games, such as Jubeat, Chase Chase Jokers, Busou Shinki)
 
 ### Windowed mode adjustments
 
