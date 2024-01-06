@@ -28,7 +28,7 @@ Audio cannot be directly captured by another application, so a workaround is nee
 
 Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB), as the game directly communicates with the audio card, skipping Windows audio layers.
 
-There are also software ASIO endpoints (e.g., FlexASIO) that will receive ASIO streams and convert them to other modes, such as exclusive or shared WASAPI. Keep in mind that this is just a software conversion, so you pay latency cost.
+There are also software ASIO endpoints (e.g., FlexASIO) that will receive ASIO streams and convert them to other modes, such as exclusive or shared WASAPI. Keep in mind that this is just a software conversion, so you pay latency cost, which is not desirable.
 
 Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
