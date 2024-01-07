@@ -2,7 +2,7 @@
 
  * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
  * Spice will always process keyboard / mouse / gamepad input even if the game does not have focus.
- * Windows XP is not supported, due to MinGW dropping support for it. In theory, if you recompiled MinGW with the correct flags set for XP compatibility, and then built Spice on top of it, it would work. Alternatively, you can use the original branch Spicetools, which is known to work on XP. [Issue 109](https://github.com/spice2x/spice2x.github.io/issues/109)
+ * Windows XP is not supported, due to MinGW dropping support for it. In theory, if you recompiled MinGW with the correct flags set for XP compatibility, and then built Spice on top of it, it would work. Alternatively, you can use the last version of original Spicetools, which is known to work on XP. [Issue 109](https://github.com/spice2x/spice2x.github.io/issues/109)
 
 ## Graphics
 
