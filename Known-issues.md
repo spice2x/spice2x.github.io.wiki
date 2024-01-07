@@ -130,6 +130,12 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
  * `Always Show Cursor (-s)` option force enables WinTouch hooks. This is usually **not** what you want if you're using a touch screen, so leave it off.
  * In some rare cases, the overlay may interfere with touch input. Toggle it off, or use `Disable Spice Overlay (-overlaydisable)`.
 
+## Card Readers
+
+Spice uses the standard Windows smartcard API, but many poor quality NFC card readers from China do not properly implement the needed protocol.
+
+This includes NFC readers branded as "ACR122U". Almost all of them are knock-offs of ACS ACR122U product, and ACS has discontinued it years ago. Many of these knock-offs have difficulty with reading FeliCa cards, making it unusable for Bemani games.
+
 ## Other issues
 
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
