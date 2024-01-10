@@ -44,7 +44,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
-* For games with shared audio (DirectSound or WASAPI Shared Mode) - try `Low Latency Shared Audio` option to reduce latency. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
+* For games with shared audio (DirectSound or WASAPI Shared Mode) - try `Low Latency Shared Audio` option to reduce latency. See [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#audio-latency-reduction-for-dsound-and-shared-mode-wasapi) for more details.
   * For IIDX <24, try [hypersonik](https://github.com/decafcode/hypersonik). 
   * For pop'n music, [popnhax](https://github.com/CrazyRedMachine/popnhax), which has various options for adjusting audio/visual offset.
 * Don't run audio over HDMI or DisplayPort as they may add significant latency. Some games are incompatible with this unless patched.
