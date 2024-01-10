@@ -45,6 +45,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
 * Don't run audio over HDMI or DisplayPort as they may add significant latency. Some games are incompatible with this unless patched.
+* Using optical out (SPDIF) port from audio cards usually results in higher latency than analog output.
 
 ## Memory and disk
 * Make sure you have enough RAM. 4gb isn't going to cut it these days, even on a minimal OS setup.
