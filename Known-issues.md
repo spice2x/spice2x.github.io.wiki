@@ -136,7 +136,7 @@ Spice uses the standard Windows smartcard API, but many poor quality NFC card re
 
 This includes NFC readers branded as "ACR122U". Almost all of them are knock-offs of ACS ACR122U product, and ACS has discontinued it years ago. Many of these knock-offs have difficulty with reading FeliCa cards, making it unusable for Bemani games.
 
-Instead, look into DIY solutions: https://rhythm-cons.wiki/w/Card_Readers
+Instead, look into DIY solutions based on cardIO HID protocol: https://rhythm-cons.wiki/w/Card_Readers
 
 ## Other issues
 
