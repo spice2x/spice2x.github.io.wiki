@@ -62,6 +62,7 @@
 
  * Camera hook does not work for IIDX 26 and above. Use -iidxdisablecams option or look into https://github.com/aixxe/2dxcamhook
  * Depending on the data you have, it may be forcing the usage of WASAPI, or ASIO, which means `IIDX Sound Output Device -iidxsounddevice` option may not have any effect. Use a web-based patcher to apply hex edits in order to convince the game what sound engine should be used.
+    * In log.txt, spice will detect this and log the following message: `This game does not accept SOUND_OUTPUT_DEVICE environment variable; it will be ignored. Make sure you applied appropriate patches to use the correct sound device (ASIO or WASAPI)`
 
 #### TDJ specific
 
