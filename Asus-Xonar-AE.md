@@ -46,6 +46,9 @@ Sonic Studio will attempt to automatically switch between Speakers mode and Head
 ## IIDX
 Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` as blank, and `-iidxsounddevice` as the default or asio, NOT wasapi.
 
+> [!CAUTION]
+> There has been many "dirty" data releases where the bm2dx DLL has been hacked to force the usage of WASAPI, rendering ASIO useless. You need to find a clean source of data or find patches to revert the dirty bits back.
+
 ### Standard PC setup (LDJ or TDJ)
 
 Plugging into the Headphones jack and putting Sonic Studio Headphones mode will work fine. Plugging speakers (or headphones) into Front jack will also work with Sonic Studio in Speakers mode.
