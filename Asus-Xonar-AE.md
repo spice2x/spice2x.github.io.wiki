@@ -73,7 +73,10 @@ In SpiceCfg, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO firs
 
 ### Standard PC setup (both KFC/nemsys and UFC/VM modes)
 
-Plug in speakers or headphones into `Front` jack, and put Sonic Studio into Speakers mode. Plugging into the `Headphones` jack will not work, and will result in distorted audio.
+Plug in speakers or headphones into `Front` jack, and put Sonic Studio into Speakers mode.
+
+> [!WARNING]  
+> Plugging into the `Headphones` jack will not work! ASIO will fail to initialize (due to insufficient number of audio channels), causing the game to switch over to WASAPI Exclusive, which results in distorted audio.
 
 ### Arcade-like experience with speakers + headphones and volume control
 
