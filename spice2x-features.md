@@ -20,11 +20,13 @@ If you hover over the (?) icon - such as the ones on the left side of each menu 
 
 ### Buttons-as-analog
 
-If you're NOT using a proper controller, but instead using a keyboard (or controller with only a button) for the turntable in IIDX or knobs in SDVX:
+If you're NOT using a proper controller, but instead using a keyboard (or controller with only buttons), Spice can translate digital input to analog for some games. For example, turntables in IIDX, spinners in Museca, knobs in SDVX, and so on.
 
-* In IIDX, there is `TT+/- Alternate` which can be used as an alternative scratch button.
-* You can use `IIDX Digital TT Sensitivity (-sp2x-iidxdigitalsens)` to adjust how much the turntable moves for each button press
-* In SDVX, similarly, there is `SDVX Digital Knob Sensitivity (-sp2x-sdvxdigitalknobsens)` to adjust how much the knob turns for each button presses
+Additionally,
+
+* In IIDX, there is `TT+/- Alternate` which can be used as an alternative scratch button, which makes IIDX play more like BMS on keyboard.
+* You can use `IIDX Digital TT Sensitivity (-sp2x-iidxdigitalsens)` to adjust how much the turntable moves for each button press.
+* In SDVX, similarly, there is `SDVX Digital Knob Sensitivity (-sp2x-sdvxdigitalknobsens)` to adjust how much the knob turns for each button press.
 
 ### Keypad buttons
 
