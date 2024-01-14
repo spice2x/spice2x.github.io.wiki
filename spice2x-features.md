@@ -9,7 +9,7 @@ If you hover over the (?) icon - such as the ones on the left side of each menu 
 ## Buttons
 
 * Press `Bind`, and press a button on your controller to bind keys.
-  * This method uses the Windows raw input API, therefore more responsive.
+  * This method uses the [Windows raw input API](https://learn.microsoft.com/en-us/windows/win32/inputdev/raw-input), therefore more responsive.
 * Press `Naive` (instead of Bind) for device-independent keyboard binding.
   * This method uses [GetAsyncKeyState](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getasynckeystate) API, which only works for keyboards and slightly less responsive in theory, but probably not enough for you to notice.
   * Depending on your keyboard, this method may be better (or worse) if you have issues with NKRO.
