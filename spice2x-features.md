@@ -20,7 +20,7 @@ If you hover over the (?) icon - such as the ones on the left side of each menu 
 
 ### Buttons-as-analog
 
-If you're NOT using a proper controller, but instead using a keyboard (or a button) for the turntable in IIDX or knobs in SDVX:
+If you're NOT using a proper controller, but instead using a keyboard (or controller with only a button) for the turntable in IIDX or knobs in SDVX:
 
 * In IIDX, there is `TT+/- Alternate` which can be used as an alternative scratch button.
 * You can use `IIDX Digital TT Sensitivity (-sp2x-iidxdigitalsens)` to adjust how much the turntable moves for each button press
