@@ -13,7 +13,7 @@ If you hover over the (?) icon - such as the ones on the left side of each menu 
 * Press `Naive` (instead of Bind) for device-independent keyboard binding.
   * This method uses [GetAsyncKeyState](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getasynckeystate) API, which only works for keyboards and slightly less responsive in theory, but probably not enough for you to notice.
   * Depending on your keyboard, this method may be better (or worse) if you have issues with NKRO.
-  * Additionally, if you have software simulating keyboard strokes (e.g., AutoHotKey, SliderShim, etc) then Naive will pick it up, while Bind will not. Just make sure that the software generating the simulated keystrokes is running as administrator, as Spice always run as admin, and it's required to be at the same privilege level.
+  * Additionally, if you have software simulating keyboard strokes (e.g., AutoHotKey, SliderShim, joy2key, etc) then Naive will pick it up, while Bind will not. Just make sure that the software generating the simulated keystrokes is running as administrator, as Spice always run as admin, and it's required to be at the same privilege level.
 * You can bind multiple buttons for the same input. At the bottom of the UI, there is page navigation (Page 0), you just move to a different page and bind more controls.
 * Check `Bind Many` at the bottom of this page to bind multiple things in a row, instead of click on Bind over and over.
 * Press Edit after binding a button for more options, such as inverting the button press to a release.
