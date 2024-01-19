@@ -51,7 +51,7 @@ SDVX 1-4 use DirectSound.
 SDVX VW will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
 
 For SDVX EG:
- * The game will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). It seems to require 8 channels; if you only have 2 audio channels for ASIO, initialization fails. There may be other requirements for ASIO that are not clearly known.
+ * The game will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). It seems to require 8 channels, 44.1kHz and 24-bit depth. If you only have 2 audio channels for ASIO, initialization fails. If bit-depth is 16 bit, you can garbled audio. There may be other requirements for ASIO that are not clearly known.
  * If ASIO initialization fails, it automatically switches over to exclusive WASAPI
  * Patches exist to use shared mode WASAPI
  * (all of this applies to both KFC and UFC modes)
