@@ -79,7 +79,7 @@ In SpiceCfg, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO firs
 
 ### Standard PC setup (both KFC/nemsys and UFC/VM modes)
 
-Plug in speakers or headphones into `Front` jack, and put Sonic Studio into Speakers mode.
+Plug in speakers or headphones into `Front` jack, put Sonic Studio into Speakers mode, and make sure Playback Configuration [is set to **24** bits (and not 16)](https://github.com/spice2x/spice2x.github.io/issues/122).
 
 ### Arcade-like experience with speakers + headphones and volume control
 
