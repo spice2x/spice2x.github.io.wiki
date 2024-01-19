@@ -79,11 +79,14 @@ In SpiceCfg, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO firs
 
 ### Standard PC setup (both KFC/nemsys and UFC/VM modes)
 
-Plug in speakers or headphones into `Front` jack, put Sonic Studio into Speakers mode, and make sure Playback Configuration [is set to **24** bits (and not 16)](https://github.com/spice2x/spice2x.github.io/issues/122).
+1. Put Sonic Studio into Speakers mode.
+1. Right click on Sonic Studio, and click on `Open ASIO`. Set `Bit-Depth` to **24** bits. [Issue 122](https://github.com/spice2x/spice2x.github.io/issues/122).
+1. Plug in speakers to `Front`.
 
 ### Arcade-like experience with speakers + headphones and volume control
 
-1. Put Sonic Studio into Speakers mode, and make sure Playback Configuration [is set to **24** bits (and not 16)](https://github.com/spice2x/spice2x.github.io/issues/122).
+1. Put Sonic Studio into Speakers mode.
+1. Right click on Sonic Studio, and click on `Open ASIO`. Set `Bit-Depth` to **24** bits. [Issue 122](https://github.com/spice2x/spice2x.github.io/issues/122).
 1. Plug in speakers to `Front`.
 1. Plug in headphones to `Rear`.
 1. In SpiceCfg, bind any unused key to `Headphone` in the Buttons tab. Press Edit, and enable `Invert`. This effectively tells the game that headphones are always plugged in, without having you press a key down the whole time.
