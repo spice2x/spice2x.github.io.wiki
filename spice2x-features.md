@@ -211,6 +211,10 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 
 `Process Priority`, `Process Affinity` and `Log Level` options are touched on over [here](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization).
 
+## Others
+
+`Auto Card Insert` - continuously insert card(s); equivalent to taping a card to the card reader on a cabinet. SDVX is an exception where the card is only inserted in the first few minutes of boot, as it waits forever on the Game Over screen if a card is present.
+
 # Misc. information
 
 ## Bonus features for games
