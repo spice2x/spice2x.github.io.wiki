@@ -93,8 +93,8 @@
  
 ### Jubeat
 
- * Image resize and window resize options (F11) do not work with Jubeat. [#66](https://github.com/spice2x/spice2x.github.io/issues/66)
- * Jubeat always launches in windowed mode.
+ * Jubeat is unique in that it's the only OpenGL game. Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, etc.
+ * The game always launches in windowed mode.
 
 ### Popn
 
