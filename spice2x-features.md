@@ -192,6 +192,12 @@ You can use `Auto-rotate Display (-sp2x-autoorientation)` option to automaticall
 
 It's not perfect, due to DirectX9 jank. Hover over the (?) marker next to this option to see more tips if it doesn't work properly.
 
+### Disable D3D9 device hooks
+
+`Disable D3D9 Device Hook (-sp2x-nod3d9devhook)` disables various DirectX9 hooks. It doesn't disable everything; e.g., force refresh rate option still works... but it does disable other key features like Spice Overlay (including subscreen overlay), screenshot feature, resize function, and so on.
+
+If you want to use the built-in gameplay recording function in IIDX30+, you need to turn this on. It's needed to make NvEncodeAPI happy.
+
 ## Audio
 
 Read [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) which goes into detail about various audio options.
