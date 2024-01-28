@@ -12,7 +12,7 @@ The main purpose of this sound card is to use its ASIO capabilities in 7.1 chann
 ## Compatibility
 
 > [!CAUTION]
-> Read this section before purchasing Xonar AE; it's not a good general purpose sound card. Additionally, do not purchase other products in the Xonar line thinking they will work similarly; they will not, as they use completely different chipsets.
+> Read this section before purchasing Xonar AE; it's not a good general purpose sound card.
 
 As described [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified), it will work great with games that officially use this card, which is just IIDX and SDVX for now.
 
@@ -21,6 +21,8 @@ It also seems to work well with PC rhythm games with ASIO support, such as Infin
 While the card works great for ASIO, it's actually **not** good for other games that use WASAPI, especially in exclusive mode. For example, Gitadora will result in completely garbled or distorted audio. YMMV how other games will work, but assume the worst (near unplayable)
 
 You will also not be able to directly capture audio when ASIO is in use. You are able to adjust Windows audio volume, however.
+
+Lastly, do not purchase other products in the Xonar line thinking they will work similarly; they will not, as they use completely different chipsets.
 
 # Set up instructions
 
