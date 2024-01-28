@@ -33,7 +33,7 @@ The card has the following ports in order:
 The jack configuration depends on the game. For most scenarios, plugging speakers or headphones into Front jacks will work. For game-specific configuration, read the bottom of this page.
 
 > [!WARNING]  
-> SPDIF (optical out) should not be used for this scenario. If you need optical out, do not buy this card.
+> SPDIF (optical out) cannot be used for this scenario, as it is stereo only. If you need optical out, do not buy this card.
 
 ## Setting up the driver and Sonic Studio software
 
