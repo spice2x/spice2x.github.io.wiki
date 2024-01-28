@@ -12,7 +12,7 @@ The main purpose of this sound card is to use its ASIO capabilities in 7.1 chann
 ## Compatibility
 
 > [!CAUTION]
-> Read this section before purchasing Xonar AE; it's not a good general purpose sound card.
+> Read this section before purchasing Xonar AE; it's not a good general purpose sound card. Additionally, do not purchase other products in the Xonar line thinking they will work similarly; they will not, as they use completely different chipsets.
 
 As described [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified), it will work great with games that officially use this card, which is just IIDX and SDVX for now.
 
@@ -37,7 +37,6 @@ The jack configuration depends on the game. For most scenarios, plugging speaker
 
 ## Setting up the driver and Sonic Studio software
 
-1. Get Asus Xonar AE. There are many models in the Xonar line, but do note that they can be very different - depending on the model, they will use completely different chips.
 1. Install the [official driver](https://www.asus.com/us/motherboards-components/sound-cards/gaming/xonar-ae/helpdesk_download?model2Name=Xonar-AE) from Asus. 
 1. Open the Sonic Studio app that was installed. You can enable or disable audio effects, or switch between Speakers and Headphones mode.
 1. To adjust ASIO buffer size, right click on Sonic Studio tray icon and click on `Open ASIO` settings. It's usually fine to leave it at 4ms.
