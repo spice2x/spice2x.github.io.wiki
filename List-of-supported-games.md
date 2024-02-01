@@ -17,6 +17,8 @@
 
 ### Dance Evolution
 
+✅ Needs a Kinect
+
 ### GITADORA
 
 ❓ GuitarFreaks & Drummania XG: XG, XG2, XG3 are technically supported, but not well tested.
