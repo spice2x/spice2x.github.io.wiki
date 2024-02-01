@@ -73,7 +73,7 @@ Old LDJ cabs do not have a headphone jack, so the game doesn't have native volum
 > Yes, it's true that real LM cabinets use more than just front two channels for speakers (center channel, presumably for the bass platform). Feel free to experiment.
 
 > [!TIP]
-> For the headphone volume controls to work, make sure you do not enable the `Increase Game Volume` patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work!** The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones, so you might need an amp as well.
+> For the headphone volume controls to work, make sure you do not enable the `Increase Game Volume` patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work! The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones. You may need to mess with impedance settings in Sonic Studio for headphones, or get an additional  amplifier. 
 
 ## In SDVX
 In SpiceCfg, leave `-sp2x-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
