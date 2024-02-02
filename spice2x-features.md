@@ -168,7 +168,7 @@ You can also bind a key to Screen Resize button. This gives you the abilty to to
 
 ### DirectX 9on12
 
-Most of the supported games use DirectX 9. AMD cards at known to have less than perfect support for DX9. Some GPUs - such as Intel dGPUs - don't out don't support DX9. In these cases, you may want to enable `DirectX 9 on 12 (-9on12)` flag which enables the [D3D9oOn12 translation layer](https://devblogs.microsoft.com/directx/coming-to-directx-12-d3d9on12-and-d3d11on12-resource-interop-apis/) to run DX9 games using DX12.
+Most of the supported games use DirectX 9. AMD cards at known to have less than perfect support for DX9. Some GPUs - such as Intel dGPUs - don't out don't support DX9. In these cases, you may want to enable `DirectX 9 on 12 (-9on12)` flag which enables the [D3D9On12 translation layer](https://devblogs.microsoft.com/directx/coming-to-directx-12-d3d9on12-and-d3d11on12-resource-interop-apis/) to run DX9 games using DX12.
 
 ### Force Refresh Rate
 
