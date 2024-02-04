@@ -6,9 +6,9 @@ Please note that a touch screen is not *required* to play, you can use the subsc
 
 For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen.
 
-## Step by step instructions
-
 It's helpful to understand that Windows doesn't know if your second display has touch capabilities. They are seen as two entirely different devices: a display, and a touch sensor. Normally, you would want the touch input to be tied to the screen it's on; however, for TDJ and VM, you want touch input to be on the primary monitor. **It's just the way the game is programmed, unrelated to spicetools**. Please stop filing bugs about it.
+
+## Step by step instructions
 
 1. Connect your touch screen (usually, HDMI for display, USB for touch input, and power)
 1. Make sure it can display things, and touching on the screen results in input. Confirm by dragging around on the Windows desktop. You probably see the selection lasso on the touch screen, right underneath your fingers.
