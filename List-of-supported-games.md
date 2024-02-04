@@ -22,7 +22,9 @@
 ### GITADORA
 
 ❌ XG: nope
+
 ❌ XG2, XG3: spice.exe crashes during boot, needs to be debugged
+
 ✅ GITADORA and up: all versions are well tested & should work.
 
 ### beatmania IIDX
