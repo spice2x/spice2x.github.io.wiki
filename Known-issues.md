@@ -55,7 +55,7 @@
 #### Subscreen for VM
 
  * Note that a touch screen is **not** required to play VM mode, you can press Page Up (Toggle Sub Screen button) and use your mouse.
- * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
+ * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for instructions on how to set up your touch screen.
  * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sp2x-sdvxsubredraw`. Don't enable it if there are no issues.
 
 ### IIDX
