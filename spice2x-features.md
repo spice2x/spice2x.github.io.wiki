@@ -221,6 +221,8 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 
 `Auto Card Insert` - continuously insert card(s); equivalent to taping a card to the card reader on a cabinet. SDVX is an exception where the card is only inserted in the first few minutes of boot, as it waits forever on the Game Over screen if a card is present.
 
+`VR` - enables the VR subsystem, which can be used for feet input in DRS. It does not display anything on the headset's display, nor does it do anything for other games. Very experimental feature that was left over from the original spicetools branch.
+
 # Misc. information
 
 ## Bonus features for games
