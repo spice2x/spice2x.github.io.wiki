@@ -243,4 +243,4 @@ Stub implementation of `nvcuda.dll`, `nvcuvid.dll`, `nvEncodeAPI64.dll` are dist
 * If you have a non-NVIDIA GPU, you can use these files for IIDX and SDVX - place next to other DLL files (usually in modules directory).
 * If you have NVIDIA GPU with drivers installed, you should **not** use these stubs, as your system already has proper implementations (most likely in system32).
 
-These stubs will be updated over time, so if a newer version of a game fails to launch due to missing dependencies, check back for an update.
+These stubs will be updated over time, so if a newer version of a game fails to launch due to missing dependencies, please file a bug in the issue tracker.
