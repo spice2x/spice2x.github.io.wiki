@@ -67,8 +67,11 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
   * The issues range from: display panel not supporting the required resolution, firmware triggering a thermal throttle resulting in low performance, audio incompatibility issues, switchable graphics causing games to display a white screen....
 * If you must run on a laptop:
   * Try to run on an external monitor.
+    * Display built into laptops tend to be more restrictive about what resolution and refresh rate combinations are supported, so connecting to an external monitor alleviates that.
   * Make sure it's plugged into a power source. 
+    * For thermal and battery issues, many laptop firmware implementations will force the entire system to be throttled on battery power.
   * If you have switchable graphics (iGPU + dGPU), make sure it's set to use the dGPU for spice.
+    * Do note that in some rare cases, even if you instruct the system to force usage of dGPU for spice, the laptop firmware ignores your preference and use the iGPU anyway; this usually happens when you hit the thermal limit, or when on battery power.
 
 ## Game-specific
 
