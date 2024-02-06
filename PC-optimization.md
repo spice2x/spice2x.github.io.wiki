@@ -6,7 +6,7 @@ To reduce desyncs, frame drops, and stuttering:
 * These are not games you downloaded from Steam that runs better with tweaks to graphics settings, these are arcade games designed to run on specific PC configuration with extremely specific settings. Throw out conventional wisdom on "how to make PC games run better"; instead, the goal is to mimic an arcade PCB as closely as possible.
 
 > [!CAUTION]
-> If your PC is underpowered, even if you follow all the steps here, you're not going to have a great experience.
+> If your PC is severely underpowered, even if you follow all the steps here, you're not going to have a great experience.
 >
 > Similarly, if your sound card / DAC can't properly support the required frequency, bitrate, and output format (wasapi exclusive or ASIO), no matter what you do, you're going to have desync issues.
 
