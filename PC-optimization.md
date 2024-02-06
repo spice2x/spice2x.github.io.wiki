@@ -1,3 +1,8 @@
+> [!CAUTION]
+> If your PC is underpowered, even if you follow all the steps here, you're not going to have a great experience.
+>
+> Similarly, if your sound card / DAC can't properly support the required frequency, bitrate, and output format (wasapi exclusive or ASIO), no matter what you do, you're going to have desync issues.
+
 To reduce desyncs, frame drops, and stuttering:
 
 ## General advice
