@@ -9,7 +9,8 @@
 
 ### Beatstream
 
-✅ First game, and Animu Tribe.
+✅ First game
+✅ Animu Tribe.
 
 ### Dance Dance Revolution
 
@@ -17,13 +18,11 @@
 
 ### Dance Evolution
 
-✅ Needs a Kinect
+✅ (Needs a Kinect to boot)
 
 ### GITADORA
 
-❌ XG: nope
-
-❌ XG2, XG3: spice.exe crashes during boot, needs to be debugged
+❌ XG, XG2, XG3: not supported
 
 ✅ GITADORA and up: all versions are well tested & should work.
 
@@ -45,11 +44,13 @@
 
 ### Museca
 
-✅ 1 and 1+1/2
+✅ 1
+
+✅ 1+1/2
 
 ### Nostalgia
 
-✅ All versions
+✅
 
 ### Pop'n Music
 
@@ -77,7 +78,7 @@
 
 ### Sound Voltex
 
-✅ All versions
+✅
 
 ### Mahjong Fight Club
 
