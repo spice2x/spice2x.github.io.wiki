@@ -45,13 +45,11 @@
 
 ### Museca
 
-✅ 1
-
-✅ 1+1/2
+✅ Both versions
 
 ### Nostalgia
 
-✅
+✅ All versions
 
 ### Pop'n Music
 
@@ -79,7 +77,7 @@
 
 ### Sound Voltex
 
-✅
+✅ All versions
 
 ### Mahjong Fight Club
 
