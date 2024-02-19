@@ -70,7 +70,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 ## On gaming laptops...
 
 > [!CAUTION]
-> It is generally discouraged that you run these games on a laptop due to endless oddities people have encountered in the past.
+> For best experience, it is generally discouraged that you run these games on laptops due to endless oddities people have encountered in the past.
 >
 > The issues range from: display panel not supporting the required resolution + refresh rate, firmware triggering a thermal throttle resulting in low performance, audio incompatibility issues, switchable graphics causing games to display a white screen....
 
