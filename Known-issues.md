@@ -98,7 +98,7 @@
  * The game always launches in windowed mode.
 
 ### Popn
- * pop'n 19 Tune Street is special; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack (i.e., setting up connection to a server in itself is not sufficient to boot the game). There are special instructions on how to set up Tune Street with networking support; it is not covered here.
+ * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
  * Hello! pop'n music, and some older popn games, may boot into a cyan boot screen with white text (instead of black background with white text). Normally, this should only happen on boot screen, and should go back to normal colors when the game boots to the title screen. 
  * Hello! pop'n music may completely freeze during boot up sequence on AMD Ryzen processors. Root cause is unknown and it has not been debugged yet. [#87](https://github.com/spice2x/spice2x.github.io/issues/87)
 
