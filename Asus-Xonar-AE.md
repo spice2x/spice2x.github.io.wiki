@@ -9,7 +9,7 @@ It is also used in Konami's consumer gaming PC line, ARESPEAR, marketed for use 
 
 The main purpose of this sound card is to use its ASIO capabilities in 7.1 channel mode.
 
-## Compatibility
+## Before you order one...
 
 > [!CAUTION]
 > Read this section before purchasing Xonar AE; it's not a good general purpose sound card.
