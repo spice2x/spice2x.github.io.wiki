@@ -9,7 +9,8 @@ For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as
 It's helpful to understand that Windows doesn't know if your second display has touch capabilities. They are seen as two entirely different devices: a display, and a touch sensor. Normally, you would want the touch input to be tied to the screen it's on; however, for TDJ and VM, you want touch input to be on the primary monitor. **It's just the way the game is programmed, unrelated to spicetools**. Please stop filing bugs about it.
 
 > [!TIP]
-> As noted below, the secondary touch screen must support 1280x720@60Hz (TDJ) or 1920x1080@60Hz (VM). It does **not** need to support 120hz.
+> As noted below, the secondary touch screen must support 1280x720@60Hz (TDJ) or 1920x1080@60Hz (VM).
+> It does **NOT** need to support 120hz - this is a common misconception.
 
 ## Step by step instructions
 
