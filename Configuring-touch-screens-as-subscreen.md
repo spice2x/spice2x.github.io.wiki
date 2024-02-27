@@ -11,7 +11,7 @@ It's helpful to understand that Windows doesn't know if your second display has 
 > [!TIP]
 > As noted below, the secondary touch screen must support 1280x720@60Hz (TDJ) or 1920x1080@60Hz (VM).
 >
-> It does **NOT** need to support 120hz - this is a common misconception. You can definitely have the primary screen at 120Hz and the secondary screen at 60Hz. If you are somehow unable to do this, you configured your GPU driver incorrectly.
+> It does **NOT** need to support 120hz - this is a common misconception. You can definitely have the primary screen at 120Hz and the secondary screen at 60Hz. If you are somehow unable to do this, it usually means you messed up your V-Sync settings for your GPU.
 
 ## Step by step instructions
 
