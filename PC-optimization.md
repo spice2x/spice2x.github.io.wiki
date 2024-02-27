@@ -73,6 +73,8 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 > For best experience, it is generally discouraged that you run these games on laptops due to endless oddities people have encountered in the past.
 >
 > The issues range from: display panel not supporting the required resolution + refresh rate, firmware triggering a thermal throttle resulting in low performance, audio incompatibility issues, switchable graphics causing games to display a white screen....
+>
+> This does not mean games *will* run poorly; rather, *if* the games run poorly, you are on your own to figure out workarounds.
 
 If you have no choice but to run on a laptop:
 
