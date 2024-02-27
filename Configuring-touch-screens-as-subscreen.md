@@ -38,6 +38,8 @@ Assuming you have a 120Hz monitor as the primary monitor and 60Hz monitor as the
 
 TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your monitor doesn't support these resolutions, the game will fail to boot. There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
 
+The secondary display does **NOT** need to support 120Hz.
+
 Displays using HDMI or DisplayPort are usually safe and preferred. Devices using USB Video (USB type A or type C) as the protocol may have issues - YMMV.
 
 Most displays that support the standard HID API for touch input - recognized by Windows and available to applications via Windows touch API - should work.
