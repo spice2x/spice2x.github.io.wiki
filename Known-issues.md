@@ -94,7 +94,7 @@
  
 ### Jubeat
 
- * Jubeat is unique in that it's the only OpenGL game. Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, streaming to Companion, etc.
+ * Jubeat is unique in that it's the only OpenGL game. Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
  * The game always launches in windowed mode.
 
 ### Popn
