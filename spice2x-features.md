@@ -198,6 +198,16 @@ It's not perfect, due to DirectX9 jank. Hover over the (?) marker next to this o
 
 If you want to use the built-in gameplay recording function in IIDX28+, you need to turn this on. It's needed to make the video encoder not crash when the recording starts. Losing overlay features does mean you're going to need a secondary touch screen to card in.
 
+### NVIDIA profile optimization
+
+Applies to NVIDIA GPUs only.
+
+When a game is launched with this option set, a new 3D application profile is added for spice.exe / spice64.exe, depending on what was launched. The profile is then modified to disable G-SYNC, and set power management to `Prefer maximum performance`.
+
+Sometimes, due to unknown NVIDIA issues, G-SYNC doesn't get disabled properly. This seems to happen occasionally for SDVX, for example. If this happens, try enabling FSO (full screen optimizations) for spice, or just disable G-SYNC globally in NVIDIA settings.
+
+It should be noted that unchecking the option does not remove the 3D application profile! To reset the configuration, open NVIDIA Control Panel, go to 3D Settings, Program Settings, find spice.exe / spice64.exe, and delete the profiles.
+
 ## Audio
 
 Read [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) which goes into detail about various audio options.
