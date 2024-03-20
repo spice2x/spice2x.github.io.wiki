@@ -206,7 +206,7 @@ When a game is launched with this option set, a new 3D application profile is ad
 
 Sometimes, due to unknown NVIDIA issues, G-SYNC doesn't get disabled properly. This seems to happen occasionally for SDVX, for example. If this happens, try enabling FSO (full screen optimizations) for spice, or just disable G-SYNC globally in NVIDIA settings.
 
-It should be noted that unchecking the option does not remove the 3D application profile! To reset the configuration, open NVIDIA Control Panel, go to 3D Settings, Program Settings, find spice.exe / spice64.exe, and delete the profiles.
+It should be noted that unchecking the option does not remove the 3D application profile! This is an intentional choice to avoid destructive behavior. To manually revert the changes made, open NVIDIA Control Panel, go to 3D Settings, Program Settings, find spice.exe / spice64.exe, and delete the profiles.
 
 ## Audio
 
