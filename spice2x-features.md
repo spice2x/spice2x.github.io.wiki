@@ -2,7 +2,7 @@ This page documents various features of spice2x, including new functionality add
 
 # General tips - PLEASE READ FIRST
 
-If you hover over the (?) icon - such as the ones on the left side of each menu item - a tooltip will show up and gives you a detailed explanation.
+If you hover over the (?) icon in SpiceCfg - such as the ones on the left side of each menu item - a tooltip will show up and gives you a detailed explanation.
 
 # Input tabs (Buttons, Analogs)
 
