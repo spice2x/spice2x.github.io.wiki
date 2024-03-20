@@ -1,6 +1,6 @@
 This page documents various features of spice2x, including new functionality added in spice2x and what was in original branch of spicetools.
 
-# General tips
+# General tips - PLEASE READ FIRST
 
 If you hover over the (?) icon - such as the ones on the left side of each menu item - a tooltip will show up and gives you a detailed explanation.
 
