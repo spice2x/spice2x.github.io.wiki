@@ -117,7 +117,7 @@
 
 ### Ongaku Paradise
 
-✅
+❓
 
 ### Busou Shinki: Armored Princess Battle Conductor
 
