@@ -115,7 +115,7 @@
  * Local EA server does not work for CCJ; it has been explicitly disabled.
  * CCJ is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
 
-#### Ongaku Paradise
+### Ongaku Paradise
 
  * Crash after boot screen, before title screen, showing the following message: `Assertion failed!` (contents may vary). See [this bug](https://github.com/spice2x/spice2x.github.io/issues/48) for a workaround.
 
