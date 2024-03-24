@@ -31,11 +31,11 @@ Touch monitors are finicky things, and a lot of the times, devices do not proper
 
 For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-sp2x-iidxnativetouch)` or `SDVX native touch handling (-sdvxnativetouch)` options.
 
-For SDVX, if your sub monitor display does not seem to be refreshing (instead refreshing every couple seconds), use `SDVX Subscreen Force Redraw (-sp2x-sdvxsubredraw)`.
-
 If your touch device has trouble with the default raw input API, you can try to use wintouch instead (native Windows API for touch, wider compatibility with more devices, but slower and not as responsive) - by enabling `Disable Raw Input Touch (-wintouch)` option.
 
 Assuming you have a 120Hz monitor as the primary monitor and 60Hz monitor as the sub screen, if you forcibly enable V-Sync, the game may incorrectly launch at 60Hz on both screens. To fix this, make sure to use default V-Sync settings. For example, in NVIDIA Control Panel, you want to set V-Sync settings to `Use the 3D application setting`.
+
+For SDVX, if your sub monitor display does not seem to be refreshing (instead refreshing every couple seconds), use `SDVX Subscreen Force Redraw (-sp2x-sdvxsubredraw)`.
 
 ## Compatible monitors
 
