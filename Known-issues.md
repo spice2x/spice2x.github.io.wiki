@@ -117,7 +117,7 @@
 
 ### Ongaku Paradise
 
- * Crash after boot screen, before title screen, showing the following message: `Assertion failed!` (contents may vary). See [this bug](https://github.com/spice2x/spice2x.github.io/issues/48) for a workaround.
+ * Crash after boot screen, before title screen, showing the following message: `Assertion failed!` (contents may vary). Update to the latest build for a fix. [Issue 48](https://github.com/spice2x/spice2x.github.io/issues/48).
 
 ## Unity-based Games
 
