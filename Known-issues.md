@@ -32,7 +32,7 @@
 ### DDR
 
  * DDR is known to crash when you change window decoration (borderless window) - option has been disabled in the UI.
- * -ea doesn't seems to work with recent DLLs (causes a crash).
+ * -ea doesn't seem to work with recent DLLs (unable to get past start screen or cause or a crash).
 
 ### SDVX
  * On laptops - especially ones with hybrid iGPU+dGPU configuration - seem to have a **lot** of trouble correctly launching recent EG versions. This includes: window launching on the wrong monitor, failing to launch at correct resolution and/or refresh rate, or just failing to launch completely. The main issue seems to be that the game uses Windows and NVIDIA APIs to determine monitor state, but ends up with wrong information on hybrid GPU configurations. There is no fix or workaround at the moment, other than playing in windowed mode (YMMV), or just switching to a desktop PC. [Issue 117](https://github.com/spice2x/spice2x.github.io/issues/117)
