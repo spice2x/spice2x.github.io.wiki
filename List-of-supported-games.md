@@ -117,7 +117,7 @@
 
 ### Ongaku Paradise
 
-✅ [may crash on boot a workaround exists](https://github.com/spice2x/spice2x.github.io/issues/48)
+✅
 
 ### Busou Shinki: Armored Princess Battle Conductor
 
