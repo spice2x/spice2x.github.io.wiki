@@ -6,6 +6,12 @@
  * Make sure the game contents are not marked as read-only on your filesystem. Having files with read only attribute can lead to game crashes or failures to launch. This commonly happens when a file-sharing program (like torrent clients) is open, or when copying files across filesystems or operating systems (Linux, Mac OS).
  * Discord Rich Presence doesn't show the proper game name. Presumably, one of the original Spicetools devs maintained app IDs in their Discord developer account, but the app IDs expired. As a result, all games just show up as "Playing a Game" in Discord. For a workaround: create your own app IDs and use the `Discord RPC AppID Override (-discordappid)` option.
 
+## Configurator (spicecfg)
+
+ * You may find yourself unable to type anything to the text boxes. If this happens, try the following:
+    * Make sure you're using English keyboard input and not an IME.
+    * If it still doesn't work, try resetting the settings (go to Advanced tab and press `Reset Configuration` button at the bottom, OR delete `%appdata%\spicetools.xml`) and try again.
+
 ## Graphics
 
  * Almost all of the supported games are meant to run in exclusive full screen. Running in windowed mode is a hack done on per-game basis. Things may not work as expected in windowed mode. Namely:
