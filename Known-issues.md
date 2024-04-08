@@ -4,7 +4,6 @@
  * Spice will always process keyboard / mouse / gamepad / touch input even if the game does not have focus, as it uses Windows raw input API to directly communicate with input devices.
  * Windows XP is not supported, due to MinGW dropping support for it. In theory, if you recompiled MinGW with the correct flags set for XP compatibility, and then built Spice on top of it, it would work. Alternatively, you can use the last version of original Spicetools, which is known to work on XP. [Issue 109](https://github.com/spice2x/spice2x.github.io/issues/109)
  * Make sure the game contents are not marked as read-only on your filesystem. Having files with read only attribute can lead to game crashes or failures to launch. This commonly happens when a file-sharing program (like torrent clients) is open, or when copying files across filesystems or operating systems (Linux, Mac OS).
- * Discord Rich Presence doesn't show the proper game name. Presumably, one of the original Spicetools devs maintained app IDs in their Discord developer account, but the app IDs expired. As a result, all games just show up as "Playing a Game" in Discord. For a workaround: create your own app IDs and use the `Discord RPC AppID Override (-discordappid)` option.
 
 ## Configurator (spicecfg)
 
