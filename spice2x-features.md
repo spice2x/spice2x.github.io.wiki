@@ -236,6 +236,8 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 
 `VR` - enables the VR subsystem, which can be used for feet input in DRS. It does not display anything on the headset's display, nor does it do anything for other games. Very experimental feature that was left over from the original spicetools branch.
 
+`Discord Rich Presence` - when enabled, allows Discord to detect the running game and set as your current activity (Now playing). Remember that this is a per-game setting, so you must enable it for every game you want Discord to detect. App ID can be overridden using `Discord RPC AppID Override (-discordappid)` option.
+
 # Misc. information
 
 ## Bonus features for games
