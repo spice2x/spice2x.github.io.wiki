@@ -57,6 +57,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 
 ## Memory and disk
 * Make sure you have enough RAM. 4gb isn't going to cut it these days, even on a minimal OS setup.
+* [Ensure XMP is enabled](https://www.digitaltrends.com/computing/how-to-enable-xmp-1/), if your hardware is capable. This helps with frame drops in animation-heavy scenes (Live2D in SDVX for example).
 * Consider disabling paging in Windows. Arcade machines run with paging disabled, and the games will assume this is the case (instead of pinning the memory to RAM, they assume that memory is never paged out). While this is not recommended for general use PCs, it is recommended for playing these games to reduce stutters. Just make sure you have enough RAM.
 * Most modern versions will require that you run the games off an SSD.
 * If `log.txt` tends to be spammed with messages, it can affect performance; set Log Level (`-loglevel`) to Fatal if this becomes an issue.
@@ -93,6 +94,9 @@ If you have no choice but to run on a laptop:
 
 ### Gitadora
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
+
+### SDVX
+* Frame drops from Live2D are often solved by turning on XMP in BIOS, if it isn't on already.
 
 ## Turning off optional Spice features
 
