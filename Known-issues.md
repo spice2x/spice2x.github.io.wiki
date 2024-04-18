@@ -8,9 +8,9 @@
 ## Configurator (spicecfg)
 
  * You may find yourself unable to type anything to the text boxes. If this happens, try the following:
+    * Uncheck `Disable Win/Media/Special Keys (-nolegacy)` and restart application. [Issue 162](https://github.com/spice2x/spice2x.github.io/issues/162)
     * Make sure you're using English keyboard input and not an IME.
     * If it still doesn't work, try resetting the settings (go to Advanced tab and press `Reset Configuration` button at the bottom, OR delete `%appdata%\spicetools.xml`) and try again.
- * If you are unable to type into text boxes, uncheck `Disable Win/Media/Special Keys (-nolegacy)`. [Issue 162](https://github.com/spice2x/spice2x.github.io/issues/162)
 
 ## Graphics
 
