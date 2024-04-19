@@ -126,6 +126,10 @@
 
  * Crash after boot screen, before title screen, showing the following message: `Assertion failed!` (contents may vary). Update to the latest build for a fix. [Issue 48](https://github.com/spice2x/spice2x.github.io/issues/48).
 
+### Otoca Doll
+
+ * If you get a camera error, disable / unplug all webcams on your PC.
+
 ## Unity-based Games
 
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
