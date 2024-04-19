@@ -128,7 +128,7 @@
 
 ### Otoca Doll
 
- * If you get a camera error, disable / unplug all webcams on your PC.
+ * If you get a camera error, disable / unplug all webcams on your PC, including any VR headsets.
 
 ## Unity-based Games
 
