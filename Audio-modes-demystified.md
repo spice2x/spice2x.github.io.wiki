@@ -38,19 +38,40 @@ So far, only IIDX and SDVX support ASIO. The games look for a specific sound car
 
 ## IIDX
 
-IIDX 24 and below use DirectSound.
+### IIDX 24 and below
+* Uses DirectSound.
+* See Hypersonik DLL hook (linked below) to output audio via exclusive WASAPI.
 
-IIDX 25-26 will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
+### IIDX 25-26
+* Uses exclusive WASAPI.
+* See Backend Conversion section below if you want to output as shared mode WASAPI.
 
-IIDX 27 and above: by default, Spice will tell the game to use exclusive WASAPI. Patches exist to use shared mode WASAPI. To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio)`. 
+### IIDX 27-30
+* By default, Spice will tell the game to use exclusive WASAPI.
+  * This is done by Spice automatically setting `SOUND_OUTPUT_DEVICE` environment variable to `wasapi`.
+* Patches exist to use shared mode WASAPI.
+* To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio)`.
+
+### IIDX 31
+* All DLL types use ASIO.
+* Patches exist to use exclusive WASAPI or shared WASAPI.
+* `IIDX ASIO Driver (-iidxasio)` option no longer works, due to the game ignoring `SOUND_OUTPUT_DEVICE` environment variable 
+  * (note: very early versions of 31 are special and `-iidxasio` may continue to work)
+  * You will see this message in the log:
+```
+W:iidx: This game does not accept SOUND_OUTPUT_DEVICE environment variable; it will be ignored
+W:iidx: Make sure you applied appropriate patches to use the correct sound device (ASIO or WASAPI)
+```
 
 ## SDVX
 
-SDVX 1-4 use DirectSound.
+### SDVX 1-4 
+Uses DirectSound.
 
-SDVX VW will use exclusive WASAPI. Patches exist to use shared mode WASAPI.
+### SDVX VW
+Uses exclusive WASAPI. Patches exist to use shared mode WASAPI.
 
-For SDVX EG:
+### SDVX EG
  * The game will look for ASIO device first (use `SDVX ASIO Driver (-sp2x-sdvxasio)` to override device). It seems to require 8 channels, 44.1kHz and 24-bit depth. If you only have 2 audio channels for ASIO, initialization fails. If bit-depth is 16 bit, you can garbled audio. There may be other requirements for ASIO that are not clearly known.
  * If ASIO initialization fails, it automatically switches over to exclusive WASAPI
  * Patches exist to use shared mode WASAPI
