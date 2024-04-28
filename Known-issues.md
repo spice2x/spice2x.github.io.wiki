@@ -48,7 +48,7 @@
     * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU.
     * For running in VM mode with AMD GPU, see below regarding notes scroll speed issue.
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
- * Some songs with heavy Live2D effects may result in lowered framerate. Even on systems with top-of-the-line specs are not able to keep a steady frame rate for these. This is not the tool's fault.
+ * Some songs with heavy Live2D effects may result in lowered framerate. This is not a tools issue. Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
  * If you use `Auto Card Insert (-sp2x-autocard)`, SDVX may appear to hang at the Game Over screen, with the text at the bottom that reads "Remember to take your card with you". This is because the game is waiting for you to "take" your eamuse card away from the reader, but you set spice to continuously insert a card. A workaround is implemented in `spice2x-2023-12-30`.
 
 #### VM mode specific
