@@ -153,6 +153,8 @@ Whenever possible, you should use the native audio output from the game, instead
 
 Some games like to set the volume of your default audio device to 100% as it launches, which is very fun! Spice2x now has hooks to prevent this from happening, which means you might not need to patch your DLLs to do the same. This is enabled by default.
 
+Spice only hooks some of Windows volume APIs, which should cover most games. For most games, there are also patches that can be applied.
+
 # Other audio hooks and hacks
 
 [REAL](https://github.com/miniant-git/REAL) to minimize DSound and shared mode WASAPI latency - works well for popn. No longer needed as the feature has been integrated into spice as of 2023-11-23 (`-sp2x-lowlatencysharedaudio`)
