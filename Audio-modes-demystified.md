@@ -145,9 +145,9 @@ audio::asio: ... Path : c:\windows\system32\rthdasio64.dll
 
 in the example above, the user has two ASIO devices. If they want to use Realtek ASIO, then `-asiodriverid 1` should be used.
 
-Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add tiny bit of latency. 
+For example, this technique can be used with IIDX 25-26 to output shared WASAPI audio. The game would output as exclusive WASAPI, spice converts that to ASIO and pipes to FlexASIO, and FlexASIO converts to shared WASAPI. (Consult FlexASIO documentation on how to accomplish this).
 
-This is especially true if you are using software ASIO drivers (ASIO4ALL or FlexASIO). Effectively, you are converting WASAPI Exclusive, to ASIO, then again back to WASAPI (shared or exclusive) then finally to your audio device. This results in noticeably higher latency compared to just setting up the game to output shared mode directly to your audio device. Therefore, unless you have an incompatibility issue, it is **not** recommended that you use software ASIO drivers.
+Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add a bit of latency.  
 
 ## Volume change prevention
 
