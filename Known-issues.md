@@ -99,6 +99,7 @@
 
  * Jubeat is unique in that it's the only OpenGL game. Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
  * The game always launches in windowed mode.
+ * If you put the game in a top-level directory (e.g., `c:\jubeat\`) then the game crashes with EXCEPTION_STACK_OVERFLOW. To fix this, move the game folder one level deeper (e.g., `c:\jubeat\xyz\`)
 
 ### Popn
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
