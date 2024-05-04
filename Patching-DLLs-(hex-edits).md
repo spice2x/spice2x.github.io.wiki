@@ -4,7 +4,7 @@
 
 Spice2x can apply patches to the DLL using the Patches tab in the UI. Its built-in patches have not been updated since around 2021, and will not be updated in this fork. However, spice2x can use specific local files or remote sources to load patches from. This page serves as documentation for the format of these files.
 
-## Patches JSON file from disk
+## Reading from JSON files on disk
 
 Spice2x looks for specific files to fetch the patches from. It looks for patches in the following files, in order:
 
