@@ -66,8 +66,6 @@
  * Depending on the data you have, it may be forcing the usage of WASAPI, or ASIO, which means `IIDX Sound Output Device -iidxsounddevice` option may not have any effect. Use a web-based patcher to apply hex edits in order to convince the game what sound engine should be used.
     * In log.txt, spice will detect this and log the following message: `This game does not accept SOUND_OUTPUT_DEVICE environment variable; it will be ignored. Make sure you applied appropriate patches to use the correct sound device (ASIO or WASAPI)`
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
- * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
- * Enabled TDJ but subscreen overlay is blank/transparent - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
 
 #### TDJ specific
 
@@ -76,6 +74,8 @@
  * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`. This allows the subscreen to work properly, but only in the overlay; the separate window that launches for the subscreen is not intractable (the game is programmed that way).
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
+ * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
+ * Enabled TDJ but subscreen overlay is blank/transparent - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
 
 ### Beatstream
 
