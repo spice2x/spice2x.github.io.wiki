@@ -67,6 +67,7 @@
     * In log.txt, spice will detect this and log the following message: `This game does not accept SOUND_OUTPUT_DEVICE environment variable; it will be ignored. Make sure you applied appropriate patches to use the correct sound device (ASIO or WASAPI)`
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
  * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
+ * Enabled TDJ but subscreen overlay is blank/transparent - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
 
 #### TDJ specific
 
