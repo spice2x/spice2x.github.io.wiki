@@ -69,6 +69,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 * Add an exception to Windows Defender to avoid scanning the game files.
 * Disable [the hypervisor](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v) and [VBS (Virtualization-Based Security)](https://www.tomshardware.com/how-to/disable-vbs-windows-11).
 * If you're looking for a good clean OS image - the same used on arcade cabinets - `Windows 10 IoT Enterprise LTSC` is recommended. Just be mindful, it's not Windows 10 IoT, it's not Windows 10 Enterprise, it's Windows 10 IoT Enterprise LTSC.
+  * Contrary to popular belief, `IoT Enterprise` is a general-purpose OS with a full desktop environment, and is not too different from full version of Windows. (the non-Enterprise `IoT` SKU is different, however, as it lacks the desktop UI by default).
 
 ## On gaming laptops...
 
