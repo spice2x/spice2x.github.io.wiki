@@ -31,6 +31,12 @@ A remote source can be specified from which spice2x can fetch patches. The URL t
 
 and saves the patches to `patches/*.json`. Subsequently, the patches get loaded by spice2x from this local file.
 
+### Help! I'm having trouble importing patches from an URL
+
+99% of the time, it's because the patcher site you provided doesn't have patches for the game version.
+
+If you need more logs, run `spice.exe -cfg` in the command line to enable logging, instead of running `spicecfg.exe`.
+
 ### Available URLs
 
 Enter `https://djtrackers.github.io/BemaniPatcher/` when importing from URL.
