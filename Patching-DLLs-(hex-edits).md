@@ -22,6 +22,11 @@ The presence of any of these files supersedes the use of built-in patches.
 
 **WARNING: Using a remote source may facilitate remote code execution attacks, for instance when the remote source is compromised. Use at your own risk!**
 
+1. Open `spicecfg.exe`
+1. Go to `Patches` tab
+1. Click on `Import from URL`.
+1. Enter the base URL for the patcher.
+
 A remote source can be specified from which spice2x can fetch patches. The URL to be given is the base-URL of the patcher website. Spice2x then looks for either
 
 - `{baseUrl}/{peIdentifier}.json` (See [PE Identifier](#pe-identifier)), or
