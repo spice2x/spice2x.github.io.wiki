@@ -1,5 +1,3 @@
-# Patching DLLs (hex edits)
-
 ## External patcher websites
 
 Use [Bemani Patcher](https://mon.im/bemanipatcher/) or other similar sites.
