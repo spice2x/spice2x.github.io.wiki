@@ -1,3 +1,6 @@
+## What is this page?
+
+This page is for people writing / developing patches. If you just want to know how to patch your game, see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Patching-DLLs-(hex-edits)) instead.
 
 ## Format for JSON file
 
