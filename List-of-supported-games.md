@@ -93,7 +93,7 @@
 
 ### Scotto
 
-❓ Huh?
+✅
 
 ### DANCERUSH
 
