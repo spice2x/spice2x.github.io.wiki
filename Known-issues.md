@@ -131,7 +131,7 @@
 
 ### Scotto
 
- * Bad data is commonly distributed that causes boot failure. Double check contents of eacoin.xml `dev/nvram`.
+ * Bad data is commonly distributed that causes boot failure. Double check contents of eacoin.xml in `dev/nvram`.
  * Overlay doesn't work.
 
 ## Unity-based Games
