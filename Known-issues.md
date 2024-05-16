@@ -129,6 +129,11 @@
 
  * If you get a camera error, disable / unplug all webcams on your PC, including any VR headsets.
 
+### Scotto
+
+ * Bad data is commonly distributed that causes boot failure. Double check eacoin.xml is correct in dev/nvram.
+ * Overlay doesn't work.
+
 ## Unity-based Games
 
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
