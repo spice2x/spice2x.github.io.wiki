@@ -100,7 +100,7 @@ If you have no choice but to run on a laptop:
 
 ### SDVX
 * Frame drops from Live2D are often solved by turning on XMP in BIOS, if it isn't on already.
-* There are some EA server-side flags that can be toggled that may affect client-side graphics performance. See [SDVX known issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#sdvx).
+* There are some EA server-side flags that can be toggled that may affect client-side graphics performance (`SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER`). See [SDVX known issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#sdvx).
 
 ## Turning off optional Spice features
 
