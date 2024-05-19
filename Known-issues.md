@@ -54,6 +54,8 @@
  * VM mode may launch at 120Hz, but the notes scroll at 60Hz.
     * For NVIDIA GPUs, a fix is automatically applied starting with `spice2x-2023-12-23`. If you still run into issues, you can also try `NVAPI Block (-sp2x-nonvapi)` option, available in `spice2x-2023-12-30`, and apply the FPS hex edits as if you have an AMD GPU.
     * For AMD/Intel GPUs, you must apply `Notes FPS Target` hex edit in a patcher to match the refresh rate. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
+  * The PIN pad input (physical buttons, not touch screen) may not work in all menus. This is expected, as the real VM cab does not have a PIN pad, you're supposed to use the touch screen; it just happens to work in some places due to leftover code in the game DLLs.
+  * As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. Depending on your PC configuration, toggling these may result in vastly different performance characteristics (e.g., MEGAMIX running at snail speed). Generally, try to keep these on, and only turn them off if you observe graphical issues. These are server-side flags, it must be toggled on the EA server (commonly the "webui").
 
 #### Subscreen for VM
 
