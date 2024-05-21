@@ -8,8 +8,6 @@ Highest latency, but compatible with basically everything. Allows for multiple a
 
 ### WASAPI shared mode
 
-Used by some games.
-
 High latency, compatible with most devices. Allows for multiple streams. Audio can be captured.
 
 You may need to set "Default Format" to the correct sample rate in Windows audio settings before starting the game.
