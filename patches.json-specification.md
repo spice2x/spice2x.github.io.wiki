@@ -11,7 +11,8 @@ The JSON format is comprised of an array of patch objects, which are described a
 |Property|Type|Description|
 |:-|:-|:-|
 |`name`|String|Name of the patch.|
-|`description`|String|Patch description which appears in the tooltip.|
+|`description`|String|Patch description which appears in the tooltip. Required, but can be blank.|
+|`caution` \*\*|String|Warning about the patch which appears in a highlighted tooltip.|
 |`gameCode`|String|Gamecode. For instance; `ABC` in `ABC-001-2024042700`.|
 |`type`|String|See [Memory](#memory-patch-properties), [union](#union-patch-properties), and [Signature](#signature-patch-properties) patch properties.|
 |`peIdentifier`\*|String|Identifier for main game module. See the [PE Identifier](#pe-identifier) section.|
