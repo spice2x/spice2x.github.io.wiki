@@ -137,6 +137,10 @@
  * Bad data is commonly distributed that causes boot failure. Double check contents of eacoin.xml in `dev/nvram`.
  * Overlay doesn't work.
 
+### Museca
+
+ * Do not run the game in windowed mode. It'll freeze / hang / lock up at random times. Run the game in portrait orientation, 720x1280.
+
 ## Unity-based Games
 
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
