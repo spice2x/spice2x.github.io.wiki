@@ -139,7 +139,7 @@
 
 ### Museca
 
- * Do not run the game in windowed mode. It'll freeze / hang / lock up at random times. Run the game in portrait orientation, 720x1280.
+ * Do not run the game in windowed mode. It'll freeze / hang / lock up at random times. Run the game full screen in portrait orientation, 720x1280.
 
 ## Unity-based Games
 
