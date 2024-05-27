@@ -1,4 +1,4 @@
-## Notes before we begin
+## Important notes before we begin
 
 This page explains how to properly set up a touch screen for TDJ and VM.
 
@@ -6,7 +6,22 @@ Please note that a touch screen is not *required* to play, you can use the subsc
 
 For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen.
 
+### Can wireless work?
+
+This page is about physical touchscreen monitors connected over HDMI/DisplayPort. These will most likely **not** work:
+* Wireless display projection
+* Apps for using tablets as a second monitor for PC (SpaceDesk, Duet, etc)
+* Local streaming services like Moonlight
+
+... so please stop filing bugs or asking questions about them.
+
+Instead, please consider using SpiceCompanion; links to companion apps are provided on the main website.
+
+### Windows Touch
+
 It's helpful to understand that Windows doesn't know if your second display has touch capabilities. They are seen as two entirely different devices: a display, and a touch sensor. Normally, you would want the touch input to be tied to the screen it's on; however, for TDJ and VM, you want touch input to be on the primary monitor. **It's just the way the game is programmed, unrelated to spicetools**. Please stop filing bugs about it.
+
+### What resolution/refresh rate?
 
 > [!TIP]
 > As noted below, the secondary touch screen must support 1280x720@60Hz (TDJ) or 1920x1080@60Hz (VM).
@@ -43,16 +58,9 @@ TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your moni
 
 The secondary display does **NOT** need to support 120Hz.
 
-Displays using HDMI or DisplayPort are usually safe and preferred. Devices using USB Video (USB type A or type C) as the protocol may have issues - YMMV.
+Displays using HDMI or DisplayPort are usually safe and preferred. DisplayPort over USB-C should work as well. Devices using USB Video as the protocol may have issues - YMMV.
 
 Most displays that support the standard HID API for touch input - recognized by Windows and available to applications via Windows touch API - should work.
 
 You may need to tweak your GPU settings to stretch images (e.g., scaling options in NVIDIA Control Panel). You may also need to experiment with [CRU](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) - again, YMMV if it will help.
-
-These will most likely **not** work:
-* Wireless display projection
-* Apps for using tablets as a second monitor for PC (SpaceDesk, Duet, etc)
-* Local streaming services like Moonlight
-
-... so please stop filing bugs or asking questions about them.
 
