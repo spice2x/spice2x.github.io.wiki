@@ -58,7 +58,7 @@ TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your moni
 
 The secondary display does **NOT** need to support 120Hz.
 
-Displays using HDMI or DisplayPort are usually safe and preferred. DisplayPort over USB-C should work as well. Devices using USB Video as the protocol may have issues - YMMV.
+Displays using HDMI or DisplayPort are usually safe and preferred. DisplayPort protocol over USB-C should work as well. Devices using USB Video as the protocol may have issues - YMMV.
 
 Most displays that support the standard HID API for touch input - recognized by Windows and available to applications via Windows touch API - should work.
 
