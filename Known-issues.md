@@ -17,7 +17,7 @@
 
  * Almost all of the supported games are meant to run in exclusive full screen. Running in windowed mode is a hack done on per-game basis. Things may not work as expected in windowed mode. Namely:
     * Some multi-monitor games will fail to display more than one window.
-    * For most touch screen games, touch coordinates may not be aligned.
+    * For most touch screen games, game will launch as borderless window. Touch coordinates may not be aligned if resized or moved.
     * Games may launch in incorrect refresh rate.
  * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
    * As a workaround, use ctrl+mouse wheel to use the zoom function of ImGUI.
