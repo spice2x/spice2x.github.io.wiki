@@ -78,6 +78,7 @@
  * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`.
     * A second window will launch showing the subscreen. **Ignore this window, as it is not interactable.**. Instead, use the `Toggle Subscreen` button (`Page Up` by default) and click on the main window.
     * Main window will always launch borderless, this is required to make touch work properly.
+    * If your touch targets don't line up, press `F11` for window resize menu, and click on `Reset`.
     * Recall that the game is meant to run full screen on two monitors; lots of hacks are being applied to launch TDJ in windowed mode, so some UI oddities are inevitable.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
