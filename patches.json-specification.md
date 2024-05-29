@@ -42,7 +42,7 @@ For `"type": "union"`, the [patch object](#patch-object-properties) has an array
 |`name`|String|Name of the patch option.|
 |`patch`|Object|See below.|
 
-`patch` object properties:
+##### `patch` object properties:
 
 |Property|Type|Description|
 |:-|:-|:-|
@@ -71,6 +71,18 @@ For `"type": "signature"`, the [patch object](#patch-object-properties) has the 
 |`dllName`|String|Name of the module in which the patch is to be applied.|
 |`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
 |`data`|String|Patch data in hexadecimal.|
+
+#### Number Patch Properties
+
+For `"type": "number"`, the patch object has an object named `patch` with the following properties:
+
+|Property|Type|Description|
+|:-|:-|:-|
+|`dllName`|String|Name of the module in which the patch is to be applied.|
+|`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
+|`size`|Integer|Size of patch, in bytes (e.g., 4 for int32)|
+|`min`|Integer|Minimum allowed value for the patch(inclusive)|
+|`max`|Integer|Maximum allowed value for the patch(inclusive)|
 
 ### PE Identifier
 
