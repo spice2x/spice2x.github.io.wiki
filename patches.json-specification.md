@@ -64,6 +64,14 @@ For `"type": "signature"`, the [patch object](#patch-object-properties) has the 
 
 \*Optional.
 
+`patch` object properties:
+
+|Property|Type|Description|
+|:-|:-|:-|
+|`dllName`|String|Name of the module in which the patch is to be applied.|
+|`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
+|`data`|String|Patch data in hexadecimal.|
+
 ### PE Identifier
 
 By default, modules are identified by the following PE headers:
@@ -130,13 +138,26 @@ For instance, if `gameCode = LDJ`, `TimeDateStamp = 0x64EF0FF5`, and `AddressOfE
                 }
             }
         ]
+    },
+    {
+        "name" : "Monitor Adjust Offset",
+        "description": "Changes base timing offset value. va=0x181274D38",
+        "gameCode": "LDJ",
+        "dllName": "bm2dx.dll",
+        "offset" : 19347768,
+        "type" : "number",
+        "size": 4,
+        "numberMin" : -1000,
+        "numberMax" : 1000
     }
 ]
 ```
 
 #### Online example
 
-URL `https://spice2x.github.io/patches/` is available for `M32:J:B:A:2022102400` (Gitadora). Namely, at `https://spice2x.github.io/patches/M32-634910da_15daec.jso`.
+URL `https://spice2x.github.io/patches/` is available.
+ * `M32:J:B:A:2022102400` (Gitadora) `https://spice2x.github.io/patches/M32-634910da_15daec.json`.
+ * `LDJ:J:A:A:2023090500` (Gitadora) `https://spice2x.github.io/patches/LDJ-64ef0ff5_1037754.json`.
 
 ## Credits
 
