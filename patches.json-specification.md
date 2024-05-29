@@ -86,8 +86,9 @@ The `peIdentifier` is then produced by concatinating the 3-character `gameCode` 
 For instance, if `gameCode = LDJ`, `TimeDateStamp = 0x64EF0FF5`, and `AddressOfEntryPoint = 0x1037754`, then `peIdentifier = LDJ-64ef0ff5_1037754`.
 
 ### Example
-URL `https://spice2x.github.io/patches/` is available.
- * `M32:J:B:A:2022102400` (Gitadora) - see https://spice2x.github.io/patches/M32-634910da_15daec.json
+URL `https://spice2x.github.io/patches/` is available with:
+ * `M32:J:B:A:2022102400` - see https://spice2x.github.io/patches/M32-634910da_15daec.json
+ * `LDJ:J:A:A:2023090500` - see https://spice2x.github.io/patches/LDJ-64ef0ff5_1037754.json
 
 ## Credits
 
