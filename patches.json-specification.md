@@ -86,66 +86,8 @@ The `peIdentifier` is then produced by concatinating the 3-character `gameCode` 
 For instance, if `gameCode = LDJ`, `TimeDateStamp = 0x64EF0FF5`, and `AddressOfEntryPoint = 0x1037754`, then `peIdentifier = LDJ-64ef0ff5_1037754`.
 
 ### Example
-
-#### Example patches.json for LDJ
-
-```json
-[
-    {
-        "name": "Skip Decide Screen",
-        "description": "Immediately loads into chart after selection.",
-        "gameCode": "LDJ",
-        "peIdentifier": "LDJ-64ef0ff5_1037754",
-        "type": "memory",
-        "patches": [
-            {
-                "dllName": "bm2dx.dll",
-                "offset": 5593232,
-                "dataDisabled": "48894C24",
-                "dataEnabled": "488BC1C3"
-            }
-        ]
-    },
-    {
-        "name": "Reroute FREE PLAY Text",
-        "description": "",
-        "gameCode": "LDJ",
-        "peIdentifier": "LDJ-64ef0ff5_1037754",
-        "type": "union",
-        "patches": [
-            {
-                "name": "Default",
-                "patch": {
-                    "dllName": "bm2dx.dll",
-                    "offset": 5348187,
-                    "data": "F92CC700"
-                }
-            },
-            {
-                "name": "Song Title/Ticker information",
-                "patch": {
-                    "dllName": "bm2dx.dll",
-                    "offset": 5348187,
-                    "data": "DDBFCF06"
-                }
-            },
-            {
-                "name": "Hide",
-                "patch": {
-                    "dllName": "bm2dx.dll",
-                    "offset": 5348187,
-                    "data": "E512D600"
-                }
-            }
-        ]
-    }
-]
-```
-
-#### Online example
-
 URL `https://spice2x.github.io/patches/` is available.
- * `M32:J:B:A:2022102400` (Gitadora) `https://spice2x.github.io/patches/M32-634910da_15daec.json`.
+ * `M32:J:B:A:2022102400` (Gitadora) - see https://spice2x.github.io/patches/M32-634910da_15daec.json
 
 ## Credits
 
