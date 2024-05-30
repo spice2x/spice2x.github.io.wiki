@@ -50,6 +50,8 @@ For `"type": "union"`, the [patch object](#patch-object-properties) has an array
 |`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
 |`data`|String|Patch data in hexadecimal.|
 
+All patches in the patches array must have the same offset and length.
+
 #### Signature Patch Properties
 
 > [!WARNING]  
