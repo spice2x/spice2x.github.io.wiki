@@ -44,13 +44,14 @@ For `"type": "union"`, the [patch object](#patch-object-properties) has an array
 
 ##### `patch` object properties:
 
+> [!NOTE]  
+> For union type, all patches in the patches array must have the same offset and length.
+
 |Property|Type|Description|
 |:-|:-|:-|
 |`dllName`|String|Name of the module in which the patch is to be applied.|
 |`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
 |`data`|String|Patch data in hexadecimal.|
-
-All patches in the patches array must have the same offset and length.
 
 #### Signature Patch Properties
 
