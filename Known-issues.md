@@ -25,6 +25,7 @@
    * It's unlikely that these issues will be solved in the future.
  * DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU.
    * Generally, NVIDIA handles games in DX9 mode fairly well, while AMD suffers from lower framerate, and other GPUs like Intel may flat out not support DX9. With 9on12 enabled, NVIDIA might actually perform slightly worse, while AMD will tend to be better than DX9.
+ * Third party DX-reimplementations (e.g., dxvk, ForceD3D9On12) may occasionally cause crashes in the weirdest ways; if you encounter random crashes, please try running the game without them. No support will be provided for these.
 
 ## Game-specific
 
