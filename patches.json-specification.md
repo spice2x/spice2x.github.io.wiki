@@ -4,6 +4,10 @@ This page is for people writing / developing patches. If you just want to know h
 
 ## Format for JSON file
 
+The JSON file is an array of patch objects.
+
+## Patch object specificaiton
+
 |Property|Type|Description|
 |:-|:-|:-|
 |`name`|String|Name of the patch.|
