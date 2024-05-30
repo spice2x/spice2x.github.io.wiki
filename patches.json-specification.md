@@ -4,10 +4,6 @@ This page is for people writing / developing patches. If you just want to know h
 
 ## Format for JSON file
 
-The JSON format is comprised of an array of patch objects, which are described as follows:
-
-### Patch Object Properties
-
 |Property|Type|Description|
 |:-|:-|:-|
 |`name`|String|Name of the patch.|
@@ -22,7 +18,7 @@ The JSON format is comprised of an array of patch objects, which are described a
 
 \*\*Optional.
 
-#### Memory Patch Properties
+### Memory Patch Properties
 
 For `"type": "memory"`, the [patch object](#patch-object-properties) has an array `patches` of objects:
 
@@ -33,7 +29,7 @@ For `"type": "memory"`, the [patch object](#patch-object-properties) has an arra
 |`dataDisabled`|String|Original data in hex.|
 |`dataEnabled`|String|Patch data in hex.|
 
-#### Union Patch Properties
+### Union Patch Properties
 
 For `"type": "union"`, the [patch object](#patch-object-properties) has an array `patches` of objects:
 
@@ -42,7 +38,7 @@ For `"type": "union"`, the [patch object](#patch-object-properties) has an array
 |`name`|String|Name of the patch option.|
 |`patch`|Object|See below.|
 
-##### `patch` object properties:
+#### `patch` object properties:
 
 > [!NOTE]  
 > For union type, all patches in the patches array must have the same offset and length.
@@ -53,7 +49,7 @@ For `"type": "union"`, the [patch object](#patch-object-properties) has an array
 |`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
 |`data`|String|Patch data in hexadecimal.|
 
-#### Signature Patch Properties
+### Signature Patch Properties
 
 > [!WARNING]  
 > Since no one really wrote signature patches, it's not a well tested code path. Please avoid it if you can, it might be removed in the future.
@@ -78,7 +74,7 @@ For `"type": "signature"`, the [patch object](#patch-object-properties) has the 
 |`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
 |`data`|String|Patch data in hexadecimal.|
 
-#### Number Patch Properties
+### Number Patch Properties
 
 For `"type": "number"`, the patch object has an object named `patch` with the following properties:
 
@@ -90,7 +86,7 @@ For `"type": "number"`, the patch object has an object named `patch` with the fo
 |`min`|Integer|Minimum allowed value for the patch(inclusive)|
 |`max`|Integer|Maximum allowed value for the patch(inclusive)|
 
-### PE Identifier
+## PE Identifier
 
 By default, modules are identified by the following PE headers:
 
@@ -103,7 +99,7 @@ The `peIdentifier` is then produced by concatinating the 3-character `gameCode` 
 
 For instance, if `gameCode = LDJ`, `TimeDateStamp = 0x64EF0FF5`, and `AddressOfEntryPoint = 0x1037754`, then `peIdentifier = LDJ-64ef0ff5_1037754`.
 
-### Example
+## Example
 URL `https://spice2x.github.io/patches/` is available with:
  * `M32:J:B:A:2022102400` - see https://spice2x.github.io/patches/M32-634910da_15daec.json
  * `LDJ:J:A:A:2023090500` - see https://spice2x.github.io/patches/LDJ-64ef0ff5_1037754.json
