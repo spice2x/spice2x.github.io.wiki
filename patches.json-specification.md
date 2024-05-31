@@ -86,7 +86,7 @@ For `"type": "number"`, the patch object has an object named `patch` with the fo
 |:-|:-|:-|
 |`dllName`|String|Name of the module in which the patch is to be applied.|
 |`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
-|`size`|Integer|Size of patch, in bytes (e.g., 4 for int32)|
+|`size`|Integer|Size of patch, in bytes (e.g., 4 for int32). Must be 1, 2, 4, or 8. |
 |`min`|Integer|Minimum allowed value for the patch(inclusive)|
 |`max`|Integer|Maximum allowed value for the patch(inclusive)|
 
