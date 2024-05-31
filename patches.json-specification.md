@@ -16,7 +16,7 @@ The JSON file is an array of patch objects.
 |`gameCode`|String|Gamecode. For instance; `ABC` in `ABC-001-2024042700`.|
 |`type`|String|See [Memory](#memory-patch-properties), [union](#union-patch-properties), and [Signature](#signature-patch-properties) patch properties.|
 |`peIdentifier`\*|String|Identifier for main game module. See the [PE Identifier](#pe-identifier) section.|
-|`preset`\*\*|Bool|`false` by default.|
+|`preset`\*\*|Bool|Unused. Leave as `false` or omit.|
 
 \*Optional if the filename is `{peIdentifier}.json`.
 
