@@ -45,7 +45,7 @@ For `"type": "union"`, the [patch object](#patch-object-properties) has an array
 #### `patch` object properties:
 
 > [!NOTE]  
-> For union type, all patches in the patches array must have the same offset and length.
+> For union type, all patches in the patches array must have the same `dllName`, `offset`, and length of `data`.
 
 |Property|Type|Description|
 |:-|:-|:-|
