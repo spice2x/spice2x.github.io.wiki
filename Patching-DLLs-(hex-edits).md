@@ -24,9 +24,7 @@ and saves the patches to `patches/*.json`. Subsequently, the patches get loaded 
 
 ### Help! I'm having trouble importing patches from an URL
 
-99% of the time, it's because the patcher site you provided doesn't have patches for the game version.
-
-If you need more logs, run `spice.exe -cfg` in the command line to enable logging, instead of running `spicecfg.exe`.
+99% of the time, it's because the patcher site you provided doesn't have patches for the game version. Try another URL.
 
 ### Available URLs
 
