@@ -39,9 +39,9 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-s
 
 Spice2x looks for specific files to fetch the patches from. It looks for patches in the following files, in order:
 
-- `patches\{peIdentifier}.json` (See [PE Identifier](#pe-identifier))
+- `patches\{peIdentifier}.json` (See [PE Identifier](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-specification#pe-identifier))
 - `patches\patches.json`
-- `patches.json` (i.e., right next to spice.exe)
+- `patches.json` (i.e., right next to spicecfg.exe)
 - `{modulePath}\patches.json` (i.e., right next to DLLs in the modules directory)
 - `..\patches.json` (i.e., in the parent directory of spice.exe)
 
