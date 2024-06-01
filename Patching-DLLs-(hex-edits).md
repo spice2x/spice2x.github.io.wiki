@@ -2,18 +2,6 @@
 
 Spice2x can apply patches to the DLL using the Patches tab in the UI. Its built-in patches have not been updated since around 2021, and will not be updated in this fork. However, spice2x can use specific local files or remote sources to load patches from. This page serves as documentation for the format of these files.
 
-## Reading from JSON files on disk
-
-Spice2x looks for specific files to fetch the patches from. It looks for patches in the following files, in order:
-
-- `patches\{peIdentifier}.json` (See [PE Identifier](#pe-identifier))
-- `patches\patches.json`
-- `patches.json` (i.e., right next to spice.exe)
-- `{modulePath}\patches.json` (i.e., right next to DLLs in the modules directory)
-- `..\patches.json` (i.e., in the parent directory of spice.exe)
-
-The presence of any of these files supersedes the use of built-in patches.
-
 ## Importing patches from a URL
 
 **WARNING: Using a remote source may facilitate remote code execution attacks, for instance when the remote source is compromised. Use at your own risk!**
@@ -49,6 +37,18 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-s
 ### Hard Apply Patches
 
 While not required, patches may need to be written to the module in certain circumstances. With the `Hard Apply` option, spice2x writes the patches to the module after making a backup to `{module}.bak`. 
+
+## Reading from custom JSON files on disk
+
+Spice2x looks for specific files to fetch the patches from. It looks for patches in the following files, in order:
+
+- `patches\{peIdentifier}.json` (See [PE Identifier](#pe-identifier))
+- `patches\patches.json`
+- `patches.json` (i.e., right next to spice.exe)
+- `{modulePath}\patches.json` (i.e., right next to DLLs in the modules directory)
+- `..\patches.json` (i.e., in the parent directory of spice.exe)
+
+The presence of any of these files supersedes the use of built-in patches.
 
 ## External patcher websites
 
