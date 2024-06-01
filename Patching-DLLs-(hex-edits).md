@@ -1,7 +1,3 @@
-## External patcher websites
-
-Use [Bemani Patcher](https://mon.im/bemanipatcher/) or other similar sites.
-
 ## Using Built-in Patches
 
 Spice2x can apply patches to the DLL using the Patches tab in the UI. Its built-in patches have not been updated since around 2021, and will not be updated in this fork. However, spice2x can use specific local files or remote sources to load patches from. This page serves as documentation for the format of these files.
@@ -50,9 +46,13 @@ Enter `https://djtrackers.github.io/BemaniPatcher/` when importing from URL.
 
 See [this page](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-specification).
 
-## Hard Apply Patches
+### Hard Apply Patches
 
 While not required, patches may need to be written to the module in certain circumstances. With the `Hard Apply` option, spice2x writes the patches to the module after making a backup to `{module}.bak`. 
+
+## External patcher websites
+
+Use [Bemani Patcher](https://mon.im/bemanipatcher/) or other similar sites.
 
 ## Credits
 
