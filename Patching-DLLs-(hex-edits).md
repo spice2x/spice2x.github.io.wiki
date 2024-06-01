@@ -44,8 +44,9 @@ Spice2x looks for specific files to fetch the patches from. It looks for patches
 - `patches.json` (i.e., right next to spicecfg.exe)
 - `{modulePath}\patches.json` (i.e., right next to DLLs in the modules directory)
 - `..\patches.json` (i.e., in the parent directory of spice.exe)
+- built in patches.json embedded into the binary
 
-The presence of any of these files supersedes the use of built-in patches.
+First file found in the order above will be used, ignoring the rest.
 
 ## External patcher websites
 
