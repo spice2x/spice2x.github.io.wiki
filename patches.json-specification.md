@@ -108,6 +108,8 @@ URL `https://spice2x.github.io/patches/` is available with:
  * `M32:J:B:A:2022102400` - see https://spice2x.github.io/patches/M32-634910da_15daec.json
  * `LDJ:J:A:A:2023090500` - see https://spice2x.github.io/patches/LDJ-64ef0ff5_1037754.json
 
+These patches are shared as a reference for patch developers only. spice2x team will not be maintaining patches.
+
 ## Troubleshooting issues when developing patches
 If patches don't show up, run `spice.exe -cfg`, open the Patches tab, and check for any error messages in the console.
 
