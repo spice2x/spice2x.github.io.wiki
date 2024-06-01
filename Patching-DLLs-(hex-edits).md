@@ -15,12 +15,7 @@ However, as you can see below, you can use other sources online to obtain newer 
 1. Click on `Import from URL`.
 1. Enter the base URL for the patcher.
 
-A remote source can be specified from which spice2x can fetch patches. The URL to be given is the base-URL of the patcher website. Spice2x then looks for either
-
-- `{baseUrl}/{peIdentifier}.json` (See [PE Identifier](#pe-identifier)), or
-- `{baseUrl}/patches.json`
-
-and saves the patches to `patches/*.json`. Subsequently, the patches get loaded by spice2x from this local file.
+A remote source can be specified from which spice2x can fetch patches. The URL to be given is the base-URL of the patcher website. Given the URL, spice2x will automatically download patches and save them into the `patches` folder.
 
 ### Help! I'm having trouble importing patches from an URL
 
