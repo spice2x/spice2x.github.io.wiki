@@ -27,13 +27,13 @@ Enter `https://djtrackers.github.io/BemaniPatcher/` when importing from URL.
 
 (This is the only URL that will be shared here as it comes from a trusted community source. Please ask in your community if you are looking for newer patches.)
 
-## patches.json format specification
-
-See [this page](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-specification).
-
 ### Hard Apply Patches
 
 While not required, patches may need to be written to the module in certain circumstances. With the `Hard Apply` option, spice2x writes the patches to the module after making a backup to `{module}.bak`. 
+
+### patches.json format specification
+
+See [this page](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-specification).
 
 ## Reading from custom JSON files on disk
 
