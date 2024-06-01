@@ -1,6 +1,10 @@
 ## Using Built-in Patches
 
-Spice2x can apply patches to the DLL using the Patches tab in the UI. Its built-in patches have not been updated since around 2021, and will not be updated in this fork. However, spice2x can use specific local files or remote sources to load patches from. This page serves as documentation for the format of these files.
+Spice2x can apply patches to the DLL using the Patches tab in the UI.
+
+For a handful of old game versions, some useful patches are build into spice and will load automatically. These built-in patches have not been updated since around 2021, and will not be updated in this fork.
+
+However, as you can see below, you can use other sources online to obtain newer patches.
 
 ## Importing patches from a URL
 
