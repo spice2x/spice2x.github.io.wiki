@@ -78,6 +78,7 @@
  * Note that a touch screen is **not** required to play TDJ mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
  * TDJ mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
  * To play TDJ in windowed mode, use `-iidxtdj` and `-w` together (requires `spice2x-24-06-02` and up)
+    * Press `Page Up` (Toggle Sub Screen button) and use your mouse to use the sub screen.
     * Main window will always launch borderless in a fixed location (top left) - this is required to make touch work properly.
     * If your touch targets don't line up, press `F11` for window resize menu, and click on `Reset`.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `IIDX TDJ Subscreen Disable (-iidxnosub)` option. Subscreen overlay will continue to work.
