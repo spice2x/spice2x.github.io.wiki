@@ -52,7 +52,7 @@
 
  * VM mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
  * VM mode has odd quirks in windowed mode (`-w`). If you have one monitor connected, subscreen window will not show. If you have two monitors connected, the subscreen will show, and it can be interacted with using mouse / touch. Regardless, it's recommended that you stick to full screen for best performance.
- * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
+ * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `SDVX Subscreen Disable` option. Subscreen overlay will continue to work.
  * VM mode may launch at 120Hz, but the notes scroll at 60Hz.
     * For NVIDIA GPUs, a fix is automatically applied starting with `spice2x-2023-12-23`. If you still run into issues, you can also try `NVAPI Block (-sp2x-nonvapi)` option, available in `spice2x-2023-12-30`, and apply the FPS hex edits as if you have an AMD GPU.
     * For AMD/Intel GPUs, you must apply `Notes FPS Target` hex edit in a patcher to match the refresh rate. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
@@ -82,7 +82,7 @@
     * Main window will always launch borderless, this is required to make touch work properly.
     * If your touch targets don't line up, press `F11` for window resize menu, and click on `Reset`.
     * Recall that the game is meant to run full screen on two monitors; lots of hacks are being applied to launch TDJ in windowed mode, so some UI oddities are inevitable.
- * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `-graphics-force-single-adapter` option.
+ * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `IIDX TDJ Subscreen Disable (-iidxnosub)` option. Subscreen overlay will continue to work.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
  * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
  * Enabled TDJ but subscreen overlay is blank/transparent - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
