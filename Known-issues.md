@@ -40,7 +40,7 @@
 
 ### SDVX
  * On laptops - especially ones with hybrid iGPU+dGPU configuration - seem to have a **lot** of trouble correctly launching recent EG versions. This includes: window launching on the wrong monitor, failing to launch at correct resolution and/or refresh rate, or just failing to launch completely. The main issue seems to be that the game uses Windows and NVIDIA APIs to determine monitor state, but ends up with wrong information on hybrid GPU configurations. There is no fix or workaround at the moment, other than playing in windowed mode (YMMV), or just switching to a desktop PC. [Issue 117](https://github.com/spice2x/spice2x.github.io/issues/117)
- * EG may launch at wrong refresh rate when using the auto-rotate option. If that happens, try specifying `-graphics-force-refresh` - and if that still doesn't work, try setting `-sp2x-dx9on12` to DX12on9. Note that, depending on your GPU, 9on12 may result in poor performance - or maybe better performance, it depends.
+ * EG may launch at wrong refresh rate when using the auto-rotate option. If that happens, try specifying `-graphics-force-refresh` - and if that still doesn't work, try setting `-dx9on12` to DX12on9. Note that, depending on your GPU, 9on12 may result in poor performance - or maybe better performance, it depends.
  * For EG, running on AMD GPUs (to be precise, non-NVIDIA GPUs) will need a few workarounds, due to the game taking dependency on NVIDIA SDK:
     * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you can use the stub DLLs included in the release package, starting with version `2023-12-27` and up. Look in the /stubs/64 folder.
     * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU.
@@ -54,7 +54,7 @@
  * VM mode has odd quirks in windowed mode (`-w`). If you have one monitor connected, subscreen window will not show. If you have two monitors connected, the subscreen will show, and it can be interacted with using mouse / touch. Regardless, it's recommended that you stick to full screen for best performance.
  * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `SDVX Subscreen Disable` option. Subscreen overlay will continue to work.
  * VM mode may launch at 120Hz, but the notes scroll at 60Hz.
-    * For NVIDIA GPUs, a fix is automatically applied starting with `spice2x-2023-12-23`. If you still run into issues, you can also try `NVAPI Block (-sp2x-nonvapi)` option, available in `spice2x-2023-12-30`, and apply the FPS hex edits as if you have an AMD GPU.
+    * For NVIDIA GPUs, a fix is automatically applied starting with `spice2x-2023-12-23`. If you still run into issues, you can also try `NVAPI Block (-nonvapi)` option, available in `spice2x-2023-12-30`, and apply the FPS hex edits as if you have an AMD GPU.
     * For AMD/Intel GPUs, you must apply `Notes FPS Target` hex edit in a patcher to match the refresh rate. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
   * The PIN pad input (physical buttons, not touch screen) may not work in all menus. This is expected, as the real VM cab does not have a PIN pad, you're supposed to use the touch screen; it just happens to work in some places due to leftover code in the game DLLs.
   * As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. Depending on your PC configuration, toggling these may result in vastly different performance characteristics (e.g., MEGAMIX running at snail speed), although exactly *how* is yet unknown. Generally, try to keep these on, and only turn them off if you observe graphical issues.
@@ -64,7 +64,7 @@
 
  * Note that a touch screen is **not** required to play VM mode, you can press Page Up (Toggle Sub Screen button) and use your mouse.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for instructions on how to set up your touch screen.
- * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sp2x-sdvxsubredraw`. Don't enable it if there are no issues.
+ * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sdvxsubredraw`. Don't enable it if there are no issues.
 
 ### IIDX
 
@@ -77,11 +77,9 @@
 
  * Note that a touch screen is **not** required to play TDJ mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
  * TDJ mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
- * To play TDJ in windowed mode, use `-sp2x-iidxtdjw`, not `-w`.
-    * A second window will launch showing the subscreen. **Ignore this window, as it is not interactable.**. Instead, use the `Toggle Subscreen` button (`Page Up` by default) and click on the main window.
-    * Main window will always launch borderless, this is required to make touch work properly.
+ * To play TDJ in windowed mode, use `-iidxtdj` and `-w` together.
+    * Main window will always launch borderless in a fixed location (top left) - this is required to make touch work properly.
     * If your touch targets don't line up, press `F11` for window resize menu, and click on `Reset`.
-    * Recall that the game is meant to run full screen on two monitors; lots of hacks are being applied to launch TDJ in windowed mode, so some UI oddities are inevitable.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `IIDX TDJ Subscreen Disable (-iidxnosub)` option. Subscreen overlay will continue to work.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
  * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
