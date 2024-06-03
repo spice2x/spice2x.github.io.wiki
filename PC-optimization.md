@@ -26,9 +26,9 @@ To reduce desyncs, frame drops, and stuttering:
   * Arcade cabinets run with similar configurations where CPUs are held at maximum frequency; some of these games depend on this aspect to keep a steady framerate. IIDX, SDVX, and Nostalgia are known to be heavily affected by this.
   * Make sure you turn it back to normal profile when done playing.
   * Instead of setting an entire profile, you could also edit an existing profile and change `Minimum processor state` and `Maximum processor state` to 100%. Be aware that depending on your PC, your CPUs may hit a thermal or current limit by doing this.
-* If you have a hybrid processor (heterogeneous configuration with E-Cores and P-Cores) - use Process Affinity (`-sp2x-processaffinity`) to run the games on the P-cores.
+* If you have a hybrid processor (heterogeneous configuration with E-Cores and P-Cores) - use Process Affinity (`-processaffinity`) to run the games on the P-cores.
   * You can use [this tool](https://bitsum.com/tools/cpu-affinity-calculator/) to calculate the processor affinity mask if you are unsure what to do.
-* Process Priority (`-sp2x-processpriority`) can help but it's recommended that you just leave it to the default, which sets it to high priority.
+* Process Priority (`-processpriority`) can help but it's recommended that you just leave it to the default, which sets it to high priority.
 
 ### Turning off CPU idle states (micro-optimizations)
 
@@ -39,7 +39,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 
 ## GPU
 
-* For NVIDIA GPU, use `Add NVIDIA application profile` (`-sp2x-nvprofile`) option.
+* For NVIDIA GPU, use `Add NVIDIA application profile` (`-nvprofile`) option.
   * This will attempt to automatically disable G-SYNC and set power mode to `maximum performance`.
   * You can also manually turn off G-Sync and set power mode to `maximum performance` in NVIDIA settings.
   * This is especially helpful for high-end GPUs, because they will downclock aggressively for not-so-demanding games (like the games supported by spice) to reduce heat / power.
@@ -108,7 +108,7 @@ If you're on a low-end PC, you might want to try the following options:
 
 * `Disable Spice Overlay (-overlaydisable)`
 * `Disable All Spice Audio Hooks (-audiohookdisable)`
-* `Disable D3D9 Device Hook (-sp2x-nod3d9devhook)` (will also disable a bunch of useful features as a side-effect)
+* `Disable D3D9 Device Hook (-nod3d9devhook)` (will also disable a bunch of useful features as a side-effect)
 
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
