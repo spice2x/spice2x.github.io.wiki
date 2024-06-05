@@ -25,8 +25,8 @@ If you're NOT using a proper controller, but instead using a keyboard (or contro
 Additionally,
 
 * In IIDX, there is `TT+/- Alternate` which can be used as an alternative scratch button, which makes IIDX play more like BMS on keyboard.
-* You can use `IIDX Digital TT Sensitivity (-sp2x-iidxdigitalsens)` to adjust how much the turntable moves for each button press.
-* In SDVX, similarly, there is `SDVX Digital Knob Sensitivity (-sp2x-sdvxdigitalknobsens)` to adjust how much the knob turns for each button press.
+* You can use `IIDX Digital TT Sensitivity (-iidxdigitalsens)` to adjust how much the turntable moves for each button press.
+* In SDVX, similarly, there is `SDVX Digital Knob Sensitivity (-sdvxdigitalknobsens)` to adjust how much the knob turns for each button press.
 
 ### Keypad buttons
 
@@ -145,10 +145,10 @@ Check the Advanced options tab for ICCA reader (NFC readers used on real cabinet
 
 Most games can be run in `Windowed Mode (-w)`. But you can also specify the following:
 
-* `Window Border Style (-sp2x-windowborder)` - such as making a window borderless
-* `Window Size (-sp2x-windowsize)` - specify exact width/height in pixels
-* `Window Position (-sp2x-windowspos)` - specify exact x/y coordinates of the window
-* `Window Always On Top (-sp2x-windowalwasyontop)`
+* `Window Border Style (-windowborder)` - such as making a window borderless
+* `Window Size (-windowsize)` - specify exact width/height in pixels
+* `Window Position (-windowspos)` - specify exact x/y coordinates of the window
+* `Window Always On Top (-windowalwasyontop)`
 
 Can also be accessed by pressing Toggle Screen Resize overlay button (F11 by default).
 
@@ -188,7 +188,7 @@ Subscreens overlay will still work with this.
 
 Some games require your monitor to be in portrait mode.
 
-You can use `Auto-rotate Display (-sp2x-autoorientation)` option to automatically rotate the screen when the game launches. 
+You can use `Auto-rotate Display (-autoorientation)` option to automatically rotate the screen when the game launches. 
 
 It's not perfect, due to DirectX9 jank. Hover over the (?) marker next to this option to see more tips if it doesn't work properly.
 
@@ -197,7 +197,7 @@ It's not perfect, due to DirectX9 jank. Hover over the (?) marker next to this o
 > [!CAUTION]
 > Do not enable this unless you know exactly what you are doing. If things don't work after turning this on, turn it back off.
 
-`Disable D3D9 Device Hook (-sp2x-nod3d9devhook)` disables various DirectX9 hooks. It doesn't disable everything; e.g., force refresh rate option still works... but it does disable other key features like Spice Overlay (including subscreen overlay), screenshot feature, resize function, video streaming to SpiceCompanion, and so on.
+`Disable D3D9 Device Hook (-nod3d9devhook)` disables various DirectX9 hooks. It doesn't disable everything; e.g., force refresh rate option still works... but it does disable other key features like Spice Overlay (including subscreen overlay), screenshot feature, resize function, video streaming to SpiceCompanion, and so on.
 
 If you want to use the built-in gameplay recording function in IIDX28+, you need to turn this on. It's needed to make the video encoder not crash when the recording starts. Losing overlay features does mean you're going to need a secondary touch screen to card in.
 
