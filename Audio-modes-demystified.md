@@ -128,8 +128,9 @@ Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and 
 
 Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following:
 
-* `-audiobackend asio`
-* `-asiodriverid <index>` to change your ASIO output device used by the audio hook. For most people with just one ASIO device, index should be 0. If you have multiple ASIO devices, open up `log.txt` and look for a section that looks like the following
+1. Ensure the game is outputting to WASAPI Exclusive
+1. Set `-audiobackend asio`
+1. Set `-asiodriverid <index>` to change your ASIO output device used by the audio hook. For most people with just one ASIO device, index should be 0. If you have multiple ASIO devices, open up `log.txt` and look for a section that looks like the following
 
 ```
 audio::asio: initializing ASIO thread
