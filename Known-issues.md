@@ -103,7 +103,8 @@
     * You can try using `Force Touch Emulation (-touchemuforce)` option to work around touch screen issues (and make sure `Show Cursor (-c)` is off) - [Issue 100](https://github.com/spice2x/spice2x.github.io/issues/100)
  * In test menu, in touch screen test option where it shows the touch points, the lines may seem misaligned near the edges. This is actually normal and happens on the cab too for some reason.
     * It should be fine once you're in the game, check for touch "glow" animation that shows up in the menu. Do note that only one of these touch indicators show up in the menu, even when you're pressing with multiple fingers. This is normal.
- 
+ * When launched in windowed mode, the game must stay in borderless & fixed on top left corner of the primary monitor in order for touch emulation to work correctly. This is really only meant for debugging (with a mouse). For best experience, connect a touch screen and play in full screen mode.
+
 ### Jubeat
 
  * Jubeat is unique in that it's the only OpenGL game. Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
