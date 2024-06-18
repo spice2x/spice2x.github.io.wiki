@@ -169,7 +169,11 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
  * `Always Show Cursor (-s)` option force enables WinTouch hooks. This is usually **not** what you want if you're using a touch screen, so leave it off.
  * In some rare cases, the overlay may interfere with touch input. Toggle it off, or use `Disable Spice Overlay (-overlaydisable)`.
 
-## Card Readers
+## Virtual card insert
+
+`Auto Card Insert` option continuously insert card(s); equivalent to taping a card to the card reader on a cabinet. Some games - such as SDVX and pop'n - waits for you on the Game Over screen to remove the card, which may look like hang if you can't read Japanese. You can enter test menu and enter game mode again to card in again.
+
+## Physical NFC Card Readers
 
 Spice uses the standard Windows smartcard API, but many poor quality NFC card readers from China do not properly implement the needed protocol.
 
