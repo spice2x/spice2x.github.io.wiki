@@ -37,7 +37,11 @@
 ### DDR
 
  * DDR is known to crash when you change window decoration (borderless window) - option has been disabled in the UI.
- * **If your game crashes on boot, if videos don't play in the menu, or if some songs cause the game to freeze, make sure you registered the all codecs in the `com` folder with `regsvr32`. You must do this again for each game DLL type (001, 003).**
+ * **If your game crashes on boot, if videos don't play in the menu, or if some songs cause the game to freeze, make sure you registered the all codecs in the `com` folder. Run a command prompt window as admin, navigate to the `com` directory, and use `regsvr32` for each file:
+    * `regsvr32 xactengine2_10.dll`
+    * `regsvr32 k-clvsd.dll` (if the file exists)
+    * All calls must show a success dialog. If you see an error, ensure you're running the command prompt as admin.
+    * You must do this again for each game DLL type (001, 003).**
 
 ### SDVX
  * On laptops - especially ones with hybrid iGPU+dGPU configuration - seem to have a **lot** of trouble correctly launching recent EG versions. This includes: window launching on the wrong monitor, failing to launch at correct resolution and/or refresh rate, or just failing to launch completely. The main issue seems to be that the game uses Windows and NVIDIA APIs to determine monitor state, but ends up with wrong information on hybrid GPU configurations. There is no fix or workaround at the moment, other than playing in windowed mode (YMMV), or just switching to a desktop PC. [Issue 117](https://github.com/spice2x/spice2x.github.io/issues/117)
