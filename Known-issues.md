@@ -64,8 +64,9 @@
   * The PIN pad input (physical buttons, not touch screen) may not work in all menus. This is expected, as the real VM cab does not have a PIN pad, you're supposed to use the touch screen; it just happens to work in some places due to leftover code in the game DLLs.
   * As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. Depending on your PC configuration, toggling these may result in vastly different performance characteristics (e.g., MEGAMIX running at snail speed), although exactly *how* is yet unknown. Generally, try to keep these on, and only turn them off if you observe graphical issues.
     * These are server-side flags, so they must be toggled on the EA server (commonly the "webui").
+  * For some users, `-sdvxnosub` might not work, and still launch the subscreen on the second window. [Issue 180](https://github.com/spice2x/spice2x.github.io/issues/180)
 
-#### Subscreen for VM
+#### Physical touchscreen for subscreen
 
  * Note that a touch screen is **not** required to play VM mode, launch the game in full screen mode, then you can press Page Up (Toggle Sub Screen button) and use your mouse.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for instructions on how to set up your touch screen.
