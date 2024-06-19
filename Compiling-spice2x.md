@@ -23,3 +23,5 @@ Not supported; specifically, MSVC on Windows is not supported due to incompatibi
 Unfortunately, due to upstream toolchain changes, it has become extremely cumbersome to maintain a consistent compilation environment that can produce binaries for Windows XP. Additionally, the project has accumulated code over time that do not compile on XP.
 
 While we understand that many arcade cabs are still running Windows XP, it has become a lower priority requirement for spice2x due to additional cost. Please stick to bemanitools or older versions of spicetools.
+
+Details: this is due to MinGW dropping support for it. In theory, if you recompiled MinGW with the correct flags set for XP compatibility, remove some of the new code that fail to compile, it would work in theory. [Issue 109](https://github.com/spice2x/spice2x.github.io/issues/109)
