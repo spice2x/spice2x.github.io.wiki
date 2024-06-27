@@ -24,7 +24,7 @@ Audio cannot be directly captured by another application, so a workaround is nee
 
 ### ASIO
 
-Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB), as the game directly communicates with the audio card, skipping Windows audio layers.
+Lowest latency. Requires special audio device to support ASIO, at specific format (e.g., https://iidx.org/infinitas_asio for IIDX, which needs Int24LSB), as the game directly communicates with the audio card, skipping Windows audio layers. On most audio hardware, running ASIO will be an exclusive operation (mutes all other audio streams).
 
 Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
