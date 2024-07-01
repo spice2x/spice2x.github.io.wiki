@@ -115,5 +115,7 @@ If patches don't show up, run `spice.exe -cfg`, open the Patches tab, and check 
 
 If patches do show up but with an error, check the rightmost column for error message in the UI.
 
+Getting "config parse error" error code? Check rapidjson error codes [here](https://rapidjson.org/group___r_a_p_i_d_j_s_o_n___e_r_r_o_r_s.html#ga7d3acf640886b1f2552dc8c4cd6dea60).
+
 ## Credits
 Github user [KuuaDev](https://github.com/spice2x/spice2x.github.io/issues/161#issuecomment-2082645680) for contributing this documentation.
