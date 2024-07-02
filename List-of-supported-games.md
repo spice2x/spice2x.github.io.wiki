@@ -77,7 +77,8 @@
 
 ### Sound Voltex
 
-✅ All versions
+⚠️ 1 (BOOTH) - [audio issues](https://github.com/spice2x/spice2x.github.io/issues/186), minor graphical glitches
+✅ 2 (Infinite Infection) and above - well tested
 
 ### Mahjong Fight Club
 
