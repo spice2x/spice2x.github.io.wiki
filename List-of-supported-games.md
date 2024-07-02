@@ -77,7 +77,7 @@
 
 ### Sound Voltex
 
-⚠️ 1 (BOOTH) - [audio issues](https://github.com/spice2x/spice2x.github.io/issues/186), minor graphical glitches
+⚠️ 1 (BOOTH) - playable, but minor audio/graphical issues on Win10/11 - see Known Issues page
 
 ✅ 2 (Infinite Infection) and above - well tested
 
