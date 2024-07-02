@@ -54,7 +54,7 @@
     * For running in VM mode with AMD GPU, see below regarding notes scroll speed issue.
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
  * Some songs with heavy Live2D effects may result in lowered framerate. This is not a tools issue. Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
- * sdvx1 (BOOTH) has some audio issues (Issue 186) and very minor graphical glitches on Windows10/11.
+ * sdvx1 (BOOTH) has some audio issues (Issue 186) and very minor graphical glitches on Windows10/11. Try Win7, or just use btools for this.
 
 #### VM mode specific
 
