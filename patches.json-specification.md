@@ -93,7 +93,7 @@ For `"type": "number"`, the patch object has an object named `patch` with the fo
 ## Header / metadata
 Starting with version `24-07-03` -
 
-for the first JSON object in the array, if it does *not* follow the patch format (i.e., omit the `name` field), it will be printed in the log. In this object, you can put whatever you want, such as version, time created, date code for the game, etc.
+for the first JSON object in the array, if it does *not* follow the patch format (i.e., omit the `name` field), it will be printed in the log. In this object, you can put whatever you want, such as version, time created, date code for the game, etc. See the example JSON file below.
 
 ## PE Identifier
 
