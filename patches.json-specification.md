@@ -6,7 +6,7 @@ This page is for people writing / developing patches. If you just want to know h
 
 The JSON file is an array of patch objects.
 
-## Patch object specificaiton
+## Patch object specification
 
 |Property|Type|Description|
 |:-|:-|:-|
@@ -89,6 +89,11 @@ For `"type": "number"`, the patch object has an object named `patch` with the fo
 |`size`|Integer|Size of patch, in bytes (e.g., 4 for int32). Must be 1, 2, 4, or 8. |
 |`min`|Integer|Minimum allowed value for the patch(inclusive)|
 |`max`|Integer|Maximum allowed value for the patch(inclusive)|
+
+## Header / metadata
+Starting with version `24-07-03` -
+
+for the first JSON object in the array, if it does *not* follow the patch format (i.e., omit the `name` field), it will be printed in the log. In this object, you can put whatever you want, such as version, time created, date code for the game, etc.
 
 ## PE Identifier
 
