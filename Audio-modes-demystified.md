@@ -2,7 +2,7 @@
 
 ### DirectSound (DSound)
 
-DDR, popn, etc, including many older versions of games (IIDX24 and below).
+DDR, popn, etc, including many older versions of games (IIDX24 and below, gfdm XG3 and below).
 
 Highest latency, but compatible with basically everything. Allows for multiple audio streams. Audio can be captured.
 
