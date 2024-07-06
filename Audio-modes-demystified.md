@@ -78,7 +78,7 @@ Uses exclusive WASAPI. Patches exist to use shared mode WASAPI.
 ## Gitadora
 XG3 and below use DSound. GITADORA and above will use exclusive WASAPI.
 
-For Guitar, you'll probably want to use cab type 3 (white cab, single guitar) so that you get guitar sounds from both speakers. In other cab types, they have two guitars, so you only hear guitar sounds from one speaker.
+For Guitar, you'll probably want to use cab type 3 (white cab, single guitar) so that you get guitar sounds from both speakers. In other cab types, they have two guitars, so you only hear guitar sounds from one speaker. Unless you want to play two player guitar, of course.
 
 ## Popn
 
