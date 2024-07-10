@@ -34,6 +34,14 @@
 
  * Gitadora may seem like it's stuttering, notes not moving at a steady framerate - if you see this, turn off full screen optimizations for spice64.exe.
 
+#### XG2 / XG3
+
+ * If you get SECURITY ERROR during boot, make sure the game code is set correctly. Even if it's slightly off, the game will refuse to boot.
+    * XG2 Drum: K32 J:A:A
+    * XG2 Guitar: K33 J:A:A
+    * XG3 Drum: L32 J:A:A or J:B:A
+    * XG3 Guitar: L33 J:A:A or J:B:A
+
 ### DDR
 
  * DDR is known to crash when you change window decoration (borderless window) - option has been disabled in the UI.
