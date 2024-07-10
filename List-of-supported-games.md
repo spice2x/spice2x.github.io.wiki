@@ -23,9 +23,9 @@
 
 ### GITADORA
 
-❌ XG2 and below - not supported
+❌ XG and below - not supported
 
-⚠️ XG3: playable (as of 24-07-06)
+⚠️ XG2, XG3: playable (as of 24-07-10)
 
 ✅ GITADORA and up: all versions are well tested & should work.
 
