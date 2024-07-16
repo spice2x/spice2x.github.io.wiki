@@ -103,6 +103,7 @@
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `IIDX TDJ Subscreen Disable (-iidxnosub)` option. Subscreen overlay will continue to work.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
  * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
+ * USB I/O Error on boot - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
  * Enabled TDJ but subscreen overlay is blank/transparent - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
 
 ### Beatstream
