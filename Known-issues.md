@@ -108,6 +108,7 @@
 ### Beatstream
 
  * Beatstream uses native Windows Touch APIs, but makes a lot of assumption about how often touch events are sent. If your touch screen doesn't poll enough, it'll end up with holds not working in the game (instead it will be flickering on and off). You can try using `Force Touch Emulation (-touchemuforce)` option to work around it.
+ * Game crashes if it loses window focus during boot. Keep the window at the front while the game is booting.
 
 ### Nostalgia
 
