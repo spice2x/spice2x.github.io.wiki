@@ -107,6 +107,7 @@
  * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
  * USB I/O Error on boot - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
  * Enabled TDJ but subscreen overlay is blank/transparent - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
+ * Crash on `nvd3dumx` with `-iidxtdj` usually means you have the wrong DLL type (LDJ DLL trying to boot as TDJ) - patch the game first to enable TDJ properly.
 
 ### Beatstream
 
