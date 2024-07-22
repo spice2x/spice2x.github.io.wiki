@@ -99,15 +99,15 @@
 
  * Note that a touch screen is **not** required to play TDJ mode, you can press Page Up (Toggle Sub Screen button) and use your mouse. 
  * TDJ mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
- * To play TDJ in windowed mode, use `-iidxtdj` and `-w` together
-    * Press `Page Up` (Toggle Sub Screen button) and use your mouse to use the sub screen.
-    * If your touch targets don't line up, press `F11` for window resize menu, and click on `Reset`.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `IIDX TDJ Subscreen Disable (-iidxnosub)` option. Subscreen overlay will continue to work.
- * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens) for instructions on how to set up your touch screen.
- * Game shuts down immediately with no crashes in the log when TDJ is enabled - you might have the wrong DLL type.
- * USB I/O Error on boot - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
- * Enabled TDJ but subscreen overlay is blank/transparent - you have the wrong DLL type and/or you forgot to apply patches to enable TDJ properly.
- * Crash on `nvd3dumx` with `-iidxtdj` usually means you have the wrong DLL type (LDJ DLL trying to boot as TDJ) - patch the game first to enable TDJ properly.
+
+The following can happen if you have the wrong DLL type and you're using `-iidxtdj`:
+ * Game shuts down immediately with no obvious crashes in the log
+ * USB I/O Error on boot
+ * Enabled TDJ but subscreen overlay is blank/transparent
+ * Crash with `nvd3dumx` on the stack
+ * Game booting with 60Hz
+... to fix this, get the right DLL type for TDJ, or ensure your game is patched correctly to "force TDJ mode".
 
 ### Beatstream
 
