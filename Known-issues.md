@@ -104,8 +104,8 @@
 ##### The following can happen if you have the wrong DLL type and you're using `-iidxtdj`:
  * Game shuts down immediately with no obvious crashes in the log
  * USB I/O Error on boot
- * Enabled TDJ but subscreen overlay is blank/transparent
- * Crash with `nvd3dumx` on the stack
+ * Subscreen overlay is blank/transparent
+ * Crash with `nvd3dumx` on the stack shortly after `CreateWindowA`
  * Game booting with 60Hz
 
 ... to fix this, get the right DLL type for TDJ, or ensure your game is patched correctly to "force TDJ mode".
