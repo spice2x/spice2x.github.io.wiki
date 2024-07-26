@@ -88,7 +88,10 @@
 
 ### IIDX
 
- * Camera hook does not work for IIDX 26 and above. Use -iidxdisablecams option or look into https://github.com/aixxe/2dxcamhook
+ * For camera hook (enabling webcams in-game) you have a few options: 
+    * IIDX 25-26: leave `-iidxdisablecams` off and see if it works - YMMV.
+    * IIDX 28 and above, running TDJ mode with TDJ DLLs: enable `-iidxtdjcamhook` option, should work for most cams.
+    * Last resort - try https://github.com/aixxe/2dxcamhook
  * Depending on the data you have, it may be forcing the usage of WASAPI, or ASIO, which means `IIDX Sound Output Device -iidxsounddevice` option may not have any effect. Use a web-based patcher to apply hex edits in order to convince the game what sound engine should be used.
     * In log.txt, spice will detect this and log the following message: `This game does not accept SOUND_OUTPUT_DEVICE environment variable; it will be ignored. Make sure you applied appropriate patches to use the correct sound device (ASIO or WASAPI)`
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
