@@ -63,6 +63,8 @@
 
 ✅ All versions
 
+(Touchscreen supported)
+
 ### Tenkaichi Shogikai
 
 ✅
