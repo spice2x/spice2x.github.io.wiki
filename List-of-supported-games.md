@@ -37,6 +37,8 @@
 
 ✅ Knit and up
 
+(Touchscreen supported for buttons)
+
 ### Metal Gear Arcade
 
 ✅
@@ -98,6 +100,8 @@
 ### DANCERUSH
 
 ✅
+
+(Touchscreen supported for dance floor)
 
 ### Otoca D'or
 
