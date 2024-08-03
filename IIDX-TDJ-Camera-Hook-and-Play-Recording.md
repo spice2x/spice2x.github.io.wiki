@@ -63,7 +63,7 @@ One of the camera layout option in game is to only display the control deck. Thi
 This is by design. Use the camera control overlay instead.
 
 #### I have two cameras and they are in the wrong order (front and top cameras)
-Use FLIP option
+Use `IIDX Camera Order Flip (-iidxflipcams)` option.
 
 #### Image is low resolution / low FPS
 By default, spice2x will prefer 4:3 ratio. Most modern webcams offer much higher resolutions in 16:9, and lower resolutions in 4:3. 
