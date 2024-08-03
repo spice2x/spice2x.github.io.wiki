@@ -1,4 +1,4 @@
-## Play record
+## TDJ play recording
 
 Starting with IIDX28, TDJ cabinets can record your plays and upload videos to the server. This works with spice2x as well.
 
