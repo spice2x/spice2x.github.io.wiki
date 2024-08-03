@@ -52,8 +52,11 @@ If you know the offsets for your DLL, you can override them using `IIDX TDJ Cam 
 #### Camera is not detected in game or test menu
 Check the log for messages from `tdjcam`. Most likely, your DLL is not supported.
 
-### I'm trying to display only my controller but the top camera view is cut off
+#### I'm trying to display only my controller but the top camera view is cut off
 One of the camera layout option in game is to only display the control deck. This needs a manual "focus". Go to test menu, `I/O Check`, `Camera Check` and change the `TRIMMING` value until the red box is located where you desire.
+
+#### Camera options in test menu do not work
+This is by design. Use the camera control overlay instead.
 
 #### I have two cameras and they are in the wrong order (front and top cameras)
 Use FLIP option
