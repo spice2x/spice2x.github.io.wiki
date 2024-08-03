@@ -44,7 +44,7 @@ Requires compatible DLL, and you must boot into TDJ mode. spice2x should work wi
 
 For cameras:
 * Most USB webcams should work.
-* Software cameras currently do not work (e.g., OBS Virtual Cam). Look into `2dxcamhook` instead.
+* Software cameras currently do not work (e.g., OBS Virtual Cam). Look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead which will work with the Spout2 protocol.
 
 ### Camera options overlay
 To adjust camera parameters (brightness, exposure, focus, etc), go to the Overlay tab in spicecfg, and bind a key to `Toggle Camera Control`. Bring this up in-game and adjust your camera.
