@@ -61,7 +61,7 @@ This is by design. Use the camera control overlay instead.
 #### I have two cameras and they are in the wrong order (front and top cameras)
 Use FLIP option
 
-#### Image is low resolution
+#### Image is low resolution / low FPS
 By default, spice2x will prefer 4:3 ratio. Most modern webcams offer much higher resolutions in 16:9, and lower resolutions in 4:3. 
 
 You can use the camera overlay to change the resolution. You can also use `IIDX TDJ Cam Aspect Ratio` option to prefer 16:9 as well. It should be noted that 16:9 will result in a squished image, as the game engine displays them in 4:3 resolution.
