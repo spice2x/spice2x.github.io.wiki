@@ -97,10 +97,10 @@ See Image Resize section below.
 ## Overlay Toggle / FPS display (F12)
 Toggles all of Spice Overlay on/off. You can also see the FPS counter widget, which contains the current FPS, time, and uptime (session timer).
 
-## VR Control
+## VR Control (no default shortcut)
 This is for -vr option in DANCERUSH.
 
-## Camera Control
+## Camera Control (no default shortcut)
 This is for TDJ camera hook in IIDX. Adjust various knobs for your webcam (brightness, focus, exposure, pan/tilt, etc).
 
 ## Hotkeys
