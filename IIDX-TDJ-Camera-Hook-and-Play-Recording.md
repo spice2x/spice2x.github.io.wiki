@@ -19,7 +19,10 @@ There is also a patch that speeds up video uploads, but the server must also sup
 ### FAQ
 
 #### Some songs cannot be recorded?
-Find a patch for "blah blah" and apply it, this removes the restriction placed on licensed songs.
+
+Not all songs can be recorded due to licensing restrictions. Songs that can be recorded have a clapperboard ("movie") icon in song select.
+
+To enable recording for all songs, find and apply a patch named `Disable Recording Lock`.
 
 #### Someone told me I need a touch screen to enable recording? (What is -nod3d9devhook?)
 tl;dr - this used to be the case, but not anymore.
