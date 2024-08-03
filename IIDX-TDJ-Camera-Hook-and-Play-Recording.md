@@ -37,7 +37,7 @@ Try updating NVIDIA drivers, root cause is not identified yet.
 ## TDJ Camera Hook
 
 ### Requirements
-Requires compatible DLL. spice2x should work with most DLLs, with notable exceptions:
+Requires compatible DLL, and you must boot into TDJ mode. spice2x should work with most DLLs, with notable exceptions:
 
 * For IIDX 27, only the final datecode is supported out of the box.
 * IIDX 30 003 does not support camera at all.
