@@ -27,9 +27,9 @@ To enable recording for all songs, find and apply a patch named `Disable Recordi
 #### Someone told me I need a touch screen to enable recording? (What is -nod3d9devhook?)
 tl;dr - this used to be the case, but not anymore.
 
-Prior to spice2x-24-08-03, the game would crash when play record is enabled, unless `-nod3d9devhook` flag was enabled. The flag disables all Direct3D hooks, which also disabled a lot of features (like subscreen overlay, touch emulation, screenshot, etc) - which means a touch screen was required to enable play record.
+Prior to `spice2x-24-08-03`, the game would crash when play record is enabled, unless `-nod3d9devhook` flag was enabled. The flag disables all Direct3D hooks, which also disabled a lot of features (like subscreen overlay, touch emulation, screenshot, etc) - which means a touch screen was required to enable play record in the past.
 
-Starting with spice-24-08-03, this flag is no longer required; play record should "just work" without disabling graphics features. This means touch screens are no longer required.
+Starting with `spice2x-24-08-03`, this flag is no longer required; play record should "just work" without disabling graphics features. This means touch screens are no longer required.
 
 #### Game crashes when I start a song sometimes
 Try updating NVIDIA drivers, root cause is not identified yet.
