@@ -20,7 +20,7 @@ There is also a patch that speeds up video uploads, but the server must also sup
 
 #### Some songs cannot be recorded?
 
-Not all songs can be recorded due to licensing restrictions. Songs that can be recorded have a clapperboard ("movie") icon in song select.
+Not all songs can be recorded due to licensing restrictions built into the game. Songs that can be recorded have a clapperboard ("movie") icon in song select.
 
 To enable recording for all songs, find and apply a patch named `Disable Recording Lock`.
 
