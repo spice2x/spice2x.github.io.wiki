@@ -43,7 +43,7 @@ Requires compatible DLL, and you must boot into TDJ mode. spice2x should work wi
 * IIDX 30 003 does not support camera at all.
 
 For cameras:
-* Most USB cameras should work.
+* Most USB webcams should work.
 * Software cameras currently do not work (e.g., OBS Virtual Cam). Look into `2dxcamhook` instead.
 
 ### Camera options overlay
