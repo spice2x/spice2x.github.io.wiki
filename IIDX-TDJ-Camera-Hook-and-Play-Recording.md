@@ -1,0 +1,57 @@
+## Play record
+
+Starting with IIDX28, TDJ cabinets can record your plays and upload videos to the server. This works with spice2x as well.
+
+### Requirements 
+* Requires IIDX28+ and TDJ DLL (010 or 012), and game booted in TDJ mode. Other DLL types (e.g., 003) will not work as the DLLs are missing the ability to record.
+* Requires server side support - check with server operator on how to correctly configure your account and game install.
+* Requires NVENC compatible NVIDIA GPU. Make sure you're **not** using stub NVIDIA DLLs.
+
+### How to use
+Start the game and go into song select. Bring up the subscreen, and click on the Videos icon. Go through the menu, and enable the feature. You only have to do this once per account.
+
+Once the feature is enabled, play a song, and on the result screen, click on Videos icon again. It'll prompt you to pay extra for this, accept and a video will start uploading to the server.
+
+Uploading to the server can take a while. You can check on the progress by going to the test menu, `Lightning Model Settings`, `Play Video`, and then `Video Upload Progress`.
+
+There is also a patch that speeds up video uploads, but the server must also support it.
+
+### FAQ
+
+#### Some songs cannot be recorded?
+Find a patch for "blah blah" and apply it, this removes the restriction placed on licensed songs.
+
+#### Someone told me I need a touch screen to enable recording? (What is -nod3d9devhook?)
+tl;dr - this used to be the case, but not anymore.
+
+Prior to spice2x-24-08-03, the game would crash when play record is enabled & a song starts, unless this flag was enabled. The flag disables all Direct3D hooks, which also disabled a lot of features (like subscreen overlay, touch emulation, screenshot, etc) - which means a touch screen was required to enable play record.
+
+Starting with spice-24-08-03, this flag is no longer required; play record should "just work" without disabling graphics features. This means touch screens are no longer required.
+
+#### Game crashes when I start a song sometimes
+Try updating NVIDIA drivers, root cause is not identified yet.
+
+## TDJ Camera Hook
+
+### Requirements
+Requires compatible DLL. spice2x should work with most DLLs, with notable exceptions:
+
+* For IIDX 27, only the final datecode is supported (requires hardcoded offsetws)
+* IIDX 30 003 does not support camera at all.
+
+### Camera options overlay
+To adjust camera parameters (brightness, exposure, focus, etc), go to the Overlay tab in spicecfg, and bind a key to `Toggle Camera Control`. Bring this up in-game and adjust your camera.
+
+### My DLL is not supported?
+
+If you know the offsets for your DLL, you can override them using `IIDX TDJ Cam Hook Offset Override (-iidxtdjcamhookoffset)` option. Take a look at [this repo](https://github.com/aixxe/2dxcamhook/tree/master/versions) for examples. 
+
+### FAQ
+#### Camera is not detected
+Check the log for messages from `tdjcam`. 
+
+#### I have two cameras and they are in the wrong order (front and top cameras)
+Use FLIP option
+
+#### Can I combine this with play record feature?
+Yes!
