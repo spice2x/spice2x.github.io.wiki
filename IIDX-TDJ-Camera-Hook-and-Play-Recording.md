@@ -71,5 +71,5 @@ By default, spice2x will prefer 4:3 ratio. Most modern webcams offer much higher
 
 You can use the camera overlay to change the resolution. You can also use `IIDX TDJ Cam Aspect Ratio` option to prefer 16:9 as well. It should be noted that 16:9 will result in a squished image, as the game engine displays them in 4:3 resolution.
 
-#### Can I combine this with play record feature?
-Yes!
+#### Can I combine TDJ camera hook with play record feature?
+Yes! It'll work as you expect. Just be mindful of your privacy as the recorded video with your camera feed will be uploaded to your EA server.
