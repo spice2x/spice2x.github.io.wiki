@@ -101,7 +101,7 @@ Toggles all of Spice Overlay on/off. You can also see the FPS counter widget, wh
 This is for -vr option in DANCERUSH.
 
 ## Camera Control (no default shortcut)
-This is for TDJ camera hook in IIDX. Adjust various knobs for your webcam (brightness, focus, exposure, pan/tilt, etc).
+This is for TDJ camera hook in IIDX. Adjust various knobs for your webcam (brightness, focus, exposure, pan/tilt, etc). See [this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-TDJ-Camera-Hook-and-Play-Recording) for more details.
 
 ## Hotkeys
 
