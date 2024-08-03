@@ -42,6 +42,10 @@ Requires compatible DLL, and you must boot into TDJ mode. spice2x should work wi
 * For IIDX 27, only the final datecode is supported out of the box.
 * IIDX 30 003 does not support camera at all.
 
+For cameras:
+* Most USB cameras should work.
+* Software cameras currently do not work (e.g., OBS Virtual Cam). Look into `2dxcamhook` instead.
+
 ### Camera options overlay
 To adjust camera parameters (brightness, exposure, focus, etc), go to the Overlay tab in spicecfg, and bind a key to `Toggle Camera Control`. Bring this up in-game and adjust your camera.
 
