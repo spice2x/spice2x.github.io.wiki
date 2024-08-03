@@ -5,7 +5,8 @@ Starting with IIDX28, TDJ cabinets can record your plays and upload videos to th
 ### Requirements 
 * Requires IIDX28+ and TDJ DLL (010 or 012), and game booted in TDJ mode. Other DLL types (e.g., 003) will not work as the DLLs are missing the ability to record.
 * Requires server side support - check with server operator on how to correctly configure your account and game install.
-* Requires NVENC compatible NVIDIA GPU. Make sure you're **not** using stub NVIDIA DLLs.
+* Requires NVENC compatible NVIDIA GPU. If you have a NVIDIA GPU made after 2012, you should be OK.
+    * Make sure you're **not** using stub NVIDIA DLLs.
 
 ### How to use
 Start the game and go into song select. Bring up the subscreen, and click on the Videos icon. Go through the menu, and enable the feature. You only have to do this once per account.
