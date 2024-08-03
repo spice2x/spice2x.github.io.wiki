@@ -45,13 +45,12 @@ Requires compatible DLL. spice2x should work with most DLLs, with notable except
 ### Camera options overlay
 To adjust camera parameters (brightness, exposure, focus, etc), go to the Overlay tab in spicecfg, and bind a key to `Toggle Camera Control`. Bring this up in-game and adjust your camera.
 
+### FAQ
 ### My DLL is not supported?
-
 If you know the offsets for your DLL, you can override them using `IIDX TDJ Cam Hook Offset Override (-iidxtdjcamhookoffset)` option. Take a look at [this repo](https://github.com/aixxe/2dxcamhook/tree/master/versions) for examples. 
 
-### FAQ
-#### Camera is not detected
-Check the log for messages from `tdjcam`. 
+#### Camera is not detected in game or test menu
+Check the log for messages from `tdjcam`. Most likely, your DLL is not supported.
 
 #### I have two cameras and they are in the wrong order (front and top cameras)
 Use FLIP option
