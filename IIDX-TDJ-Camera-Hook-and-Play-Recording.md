@@ -48,7 +48,7 @@ Requires compatible DLL, and you must boot into TDJ mode. spice2x should work wi
 * IIDX 30 003 does not support camera at all.
 
 For cameras:
-* Most USB webcams should work.
+* Most modern USB webcams should work, as long as it supports *YUY2* or *NV12* format.
 * Software cameras currently do not work (e.g., OBS Virtual Cam). Look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead which will work with the Spout2 protocol.
 
 ### Camera options overlay
