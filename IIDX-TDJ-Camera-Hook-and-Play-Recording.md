@@ -3,8 +3,8 @@
 Starting with IIDX28, TDJ cabinets can record your plays and upload videos to the server. This works with spice2x as well.
 
 ### Requirements 
-* Requires IIDX28+ and **TDJ DLL (010 or 012)**, and game booted in **TDJ mode**.
-    * Other DLL types (e.g., 003) will not work as the DLLs are missing the ability to record, no matter how hard you try.
+* Requires IIDX28+ and **TDJ DLL (010)**, and game booted in **TDJ mode**.
+    * Other DLL types (e.g., 003, 012) will not work as the DLLs are missing the ability to record, no matter how hard you try.
 * **Requires server side support**
     * Check with server operator on how to correctly configure your account and game install.    
 * Requires NVENC compatible NVIDIA GPU.
