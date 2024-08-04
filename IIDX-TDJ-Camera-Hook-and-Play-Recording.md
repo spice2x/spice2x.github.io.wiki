@@ -18,8 +18,6 @@ Once the feature is enabled, play a song, and on the result screen, click on Vid
 
 Uploading to the server will automatically happen in the background while the game is running; it can take a while. You can check on the progress by going to the test menu, `Lightning Model Settings`, `Play Video`, and then `Video Upload Progress`.
 
-There is also a patch that speeds up video uploads, but the server must also support it.
-
 ### FAQ
 
 #### Some songs cannot be recorded?
