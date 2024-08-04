@@ -35,6 +35,9 @@ Starting with `spice2x-24-08-03`, this flag is no longer required; play record s
 #### Game crashes when I start a song sometimes
 Try updating NVIDIA drivers, root cause is not identified yet.
 
+#### Are videos stored locally?
+A mp4 file gets saved to `dev/vfs/drive_f/videos2` but it's not in a format that is playable. The file is automatically deleted once fully uploaded.
+
 ## TDJ Camera Hook
 
 ### Requirements
