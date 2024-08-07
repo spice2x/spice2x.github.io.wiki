@@ -35,9 +35,7 @@
 
 ### Jubeat
 
-✅ Knit and up
-
-(Touchscreen supported for buttons)
+✅ Knit and up (Touchscreen supported for buttons)
 
 ### Metal Gear Arcade
 
@@ -61,9 +59,7 @@
 
 ### Reflec Beat
 
-✅ All versions
-
-(Touchscreen supported)
+✅ All versions (Touchscreen supported)
 
 ### Tenkaichi Shogikai
 
@@ -101,9 +97,7 @@
 
 ### DANCERUSH
 
-✅
-
-(Touchscreen supported for dance floor)
+✅ (Touchscreen supported for dance floor)
 
 ### Otoca D'or
 
