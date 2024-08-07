@@ -200,12 +200,7 @@ It's not perfect, due to DirectX9 jank. Hover over the (?) marker next to this o
 
 ### Disable D3D9 device hooks
 
-> [!CAUTION]
-> Do not enable this unless you know exactly what you are doing. If things don't work after turning this on, turn it back off.
-
-`Disable D3D9 Device Hook (-nod3d9devhook)` disables various DirectX9 hooks. It doesn't disable everything; e.g., force refresh rate option still works... but it does disable other key features like Spice Overlay (including subscreen overlay), screenshot feature, resize function, video streaming to SpiceCompanion, and so on.
-
-If you want to use the built-in gameplay recording function in IIDX28+, you need to turn this on. It's needed to make the video encoder not crash when the recording starts. Losing overlay features does mean you're going to need a secondary touch screen to card in.
+This was originally intended for IIDX play record function to work, but it is no longer required. [See this page for more details](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-TDJ-Camera-Hook-and-Play-Recording).
 
 ### NVIDIA profile optimization
 
