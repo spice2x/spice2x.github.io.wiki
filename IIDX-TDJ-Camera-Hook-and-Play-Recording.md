@@ -63,7 +63,10 @@ Check the log for messages from `tdjcam`. Most likely, your DLL is not supported
 If you know the offsets for your DLL, you can override them using `IIDX TDJ Cam Hook Offset Override (-iidxtdjcamhookoffset)` option. Take a look at [this repo](https://github.com/aixxe/2dxcamhook/tree/master/versions) for examples. 
 
 #### My camera is cut off / squished / wrong aspect ratio
-Bind a key to camera options overlay window in the Overlay tab, press the key to bring up the menu, and change the draw settings.
+Bring up the camera control overlay and change the draw settings.
+
+#### Image is low resolution / low FPS
+Bring up the camera control overlay and change the resolution/framerate settings.
 
 #### I'm trying to display only my controller but the top camera view is cut off
 One of the camera layout option in game is to only display the control deck. This needs a manual "focus". Go to test menu, `I/O Check`, `Camera Check` and change the `TRIMMING` value until the red box is located where you desire.
@@ -73,11 +76,6 @@ This is by design. Use the camera control overlay instead.
 
 #### I have two cameras and they are in the wrong order (front and top cameras)
 Use `IIDX Camera Order Flip (-iidxflipcams)` option.
-
-#### Image is low resolution / low FPS
-By default, spice2x will prefer 4:3 ratio. Most modern webcams offer much higher resolutions in 16:9, and lower resolutions in 4:3. 
-
-You can use the camera overlay to change the resolution. You can also use `IIDX TDJ Cam Aspect Ratio` option to prefer 16:9 as well. It should be noted that 16:9 will result in a squished image, as the game engine displays them in 4:3 resolution.
 
 #### Can I combine TDJ camera hook with play record feature?
 Yes! It'll work as you expect. Just be mindful of your privacy as the recorded video with your camera feed will be uploaded to your EA server. spice2x has no control over where your videos are uploaded or how it's shared.
