@@ -77,5 +77,8 @@ This is by design. Use the camera control overlay instead.
 #### I have two cameras and they are in the wrong order (front and top cameras)
 Use `IIDX Camera Order Flip (-iidxflipcams)` option.
 
+#### I have three or more cameras and spice is picking up the wrong ones
+There currently isn't a way to fix this; unplug or disable devices in Device Manager.
+
 #### Can I combine TDJ camera hook with play record feature?
 Yes! It'll work as you expect. Just be mindful of your privacy as the recorded video with your camera feed will be uploaded to your EA server. spice2x has no control over where your videos are uploaded or how it's shared.
