@@ -44,7 +44,7 @@ You may also want to disable the little circles that Windows draws as touch indi
 
 Touch monitors are finicky things, and a lot of the times, devices do not properly implement the correct touch API needed, resulting in missed touches, duplicated touches, inability to use multi-touch, not recognizing taps, not recognizing swipes, etc. It's the wild wild west out there, but Spice has a few options to deal with them.
 
-For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-iidxnativetouch)` or `SDVX native touch handling (-sdvxnativetouch)` options.
+For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-iidxnativetouch)` or `SDVX native touch handling (-sdvxnativetouch)` options. As a side effect, mouse support will be disabled; i.e., clicking with your mouse will no longer register as touches.
 
 If your touch device has trouble with the default raw input API, you can try to use wintouch instead (native Windows API for touch, wider compatibility with more devices, but slower and not as responsive) - by enabling `Disable Raw Input Touch (-wintouch)` option.
 
