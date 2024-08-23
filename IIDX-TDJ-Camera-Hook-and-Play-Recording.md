@@ -33,10 +33,12 @@ Prior to `spice2x-24-08-03`, the game would crash when play record is enabled, u
 
 Starting with `spice2x-24-08-03`, this flag is no longer required; play record should "just work" without disabling graphics features. This means touch screens are no longer required.
 
-#### Game started to crash after I enable play recording feature
-If you're not using an NVENC-compatible NVIDIA GPU, then the game may crash in song select or when a song starts.
+#### Game started to crash after I enabled play recording feature
+First of all, you **need** an NVIDIA GPU that supports NVENC. If you don't have one, then it simply will not work; turn play record feature off.
 
-If you're using an NVENC-compatible NVIDIA GPU, try updating NVIDIA drivers, root cause is not identified yet.
+Second, if you're on a laptop with hybrid GPU (iGPU + dGPU setup), then things may not work correctly until you figure out how to run the game exclusively on the dGPU. Even then, things might be funky, so you are on your own.
+
+Finally, if you're on NVIDIA and the game still crashes when enabling the feature, try updating NVIDIA drivers, root cause is not identified yet.
 
 #### Are videos stored locally?
 An mp4 file gets saved to `dev/vfs/drive_f/videos2` but it's not in a format that is playable. The file is automatically deleted once fully uploaded.
