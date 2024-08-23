@@ -43,6 +43,10 @@ Finally, if you're on NVIDIA and the game still crashes when enabling the featur
 #### Are videos stored locally?
 An mp4 file gets saved to `dev/vfs/drive_f/videos2` but it's not in a format that is playable. The file is automatically deleted once fully uploaded.
 
+#### Camera shows as blank in play recording video
+
+See the last section on this page about using `top` camera instead `front` camera.
+
 ## TDJ Camera Hook
 
 ### Requirements
