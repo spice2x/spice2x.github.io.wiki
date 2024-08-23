@@ -81,4 +81,8 @@ Use `IIDX Camera Order Flip (-iidxflipcams)` option.
 There currently isn't a way to fix this; unplug or disable devices in Device Manager.
 
 #### Can I combine TDJ camera hook with play record feature?
-Yes! It'll work as you expect. Just be mindful of your privacy as the recorded video with your camera feed will be uploaded to your EA server. spice2x has no control over where your videos are uploaded or how it's shared.
+Yes! It'll work as you expect.
+
+Make sure your webcam is bound to the `top` camera and not the `front` camera. The game will intentionally blank out the front face camera in recordings, so you **must** use the top camera for play record feature.
+
+Just be mindful of your privacy as the recorded video with your camera feed will be uploaded to your EA server. spice2x has no control over where your videos are uploaded or how it's shared.
