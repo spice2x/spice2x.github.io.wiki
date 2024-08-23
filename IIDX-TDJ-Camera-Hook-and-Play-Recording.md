@@ -33,7 +33,7 @@ Prior to `spice2x-24-08-03`, the game would crash when play record is enabled, u
 
 Starting with `spice2x-24-08-03`, this flag is no longer required; play record should "just work" without disabling graphics features. This means touch screens are no longer required.
 
-#### Game crashes when I start a song sometimes
+#### Game started to crash after I enable play recording feature
 If you're not using an NVENC-compatible NVIDIA GPU, then the game may crash in song select or when a song starts.
 
 If you're using an NVENC-compatible NVIDIA GPU, try updating NVIDIA drivers, root cause is not identified yet.
