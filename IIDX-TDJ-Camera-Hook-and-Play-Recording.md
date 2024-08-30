@@ -73,6 +73,11 @@ If you know the offsets for your DLL, you can override them using `IIDX TDJ Cam 
 #### My camera is cut off / squished / wrong aspect ratio
 Bring up the camera control overlay and change the draw settings.
 
+#### I want to flip / rotate / mirror my camera image
+This is not possible yet.
+
+Note: `IIDX Camera Order Flip (-iidxflipcams)` does not "flip" your camera image, it's for changing which of your cameras is used for FRONT vs. TOP camera.
+
 #### Image is low resolution / low FPS
 Bring up the camera control overlay and change the resolution/framerate settings.
 
