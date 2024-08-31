@@ -76,7 +76,7 @@ Bring up the camera control overlay and change the draw settings.
 #### I want to flip / rotate / mirror my camera image
 This is not yet possible inside spice, however:
 
-* On Windows 11, you may be able to go to `Settings > Bluetooth & Devices > Cameras > {your camera}` and adjust video rotation there.
+* On Windows 11, you may be able to use the following to adjust video rotation: `Settings > Bluetooth & Devices > Cameras > {your camera}`. YMMV on if it works / how well it works with spice.
 * Your webcam vendor may provide a tool to flip or rotate the image in their proprietary configuration app.
 
 Note: `IIDX Camera Order Flip (-iidxflipcams)` does not "flip" your camera image, it's for changing which of your cameras is used for FRONT vs. TOP camera.
