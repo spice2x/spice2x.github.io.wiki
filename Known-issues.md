@@ -86,7 +86,7 @@
 
  * For camera hook (enabling webcams in-game) you have a few options: 
     * IIDX 25-26: leave `-iidxdisablecams` off and see if it works - YMMV.
-    * IIDX 28 and above, running TDJ mode with TDJ DLLs: enable `-iidxtdjcamhook` option, should work for most cams.
+    * IIDX 27 and above, running TDJ mode with TDJ DLLs: enable `-iidxtdjcamhook` option, should work for most cams.
     * IIDX 30 with 003 DLL - camera is disabled in this version of the game, even in the arcade, so they won't work. Use a different DLL type.
     * Last resort - try https://github.com/aixxe/2dxcamhook
  * Depending on the data you have, it may be forcing the usage of WASAPI, or ASIO, which means `IIDX Sound Output Device -iidxsounddevice` option may not have any effect. Use a web-based patcher to apply hex edits in order to convince the game what sound engine should be used.
