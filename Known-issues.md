@@ -75,7 +75,7 @@
     * These are server-side flags, so they must be toggled on the EA server (commonly the "webui").
     * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE` on the server side. If you don't know how to do this, ask your server operator.
         *  `... (nvd3dumx): (unknown): QueryOglResource`
-        * If dx9on12 is active, it may crash on top of `... (d3d9on12)` instead.
+        * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
 
 #### Physical touchscreen for subscreen
 
