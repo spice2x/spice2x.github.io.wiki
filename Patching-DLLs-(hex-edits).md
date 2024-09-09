@@ -23,7 +23,7 @@ A remote source can be specified from which spice2x can fetch patches. The URL t
 
 ### Available patch sources
 
-Visit the following pages for instructions:
+Visit the following pages for instructions. Don't copy/paste the URLs below into spice, instead click on them and follow the URL they provide on the website.
 
 * https://djtrackers.github.io/BemaniPatcher (for n-1)
 * https://github.com/two-torial/sp2xpatcher (for more recent versions)
