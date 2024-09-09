@@ -21,9 +21,9 @@ A remote source can be specified from which spice2x can fetch patches. The URL t
 
 99% of the time, it's because the patcher site you provided doesn't have patches for the game version. Try another URL.
 
-### Available URLs
+### Available patch sources
 
-Visit the following pages:
+Visit the following pages for instructions:
 
 * https://djtrackers.github.io/BemaniPatcher (for n-1)
 * https://github.com/two-torial/sp2xpatcher (for more recent versions)
