@@ -74,10 +74,7 @@ If you know the offsets for your DLL, you can override them using `IIDX TDJ Cam 
 Bring up the camera control overlay and change the draw settings.
 
 #### I want to flip / rotate / mirror my camera image
-This is not yet possible inside spice, however:
-
-* On Windows 11, you may be able to use the following to adjust video rotation: `Settings > Bluetooth & Devices > Cameras > {your camera}`. YMMV on if it works / how well it works with spice.
-* Your webcam vendor may provide a tool to flip or rotate the image in their proprietary configuration app.
+As of version `24-09-14` this is possible to do in the Camera Control overlay.
 
 Note: `IIDX Camera Order Flip (-iidxflipcams)` does not "flip" your camera image, it's for changing which of your cameras is used for FRONT vs. TOP camera.
 
