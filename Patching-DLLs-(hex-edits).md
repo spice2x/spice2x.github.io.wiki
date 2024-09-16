@@ -51,6 +51,10 @@ Spice2x looks for specific files to fetch the patches from. It looks for patches
 
 First file found in the order above will be used, ignoring the rest.
 
+## Using patch "profiles"
+
+As of version 24-09-14 you can use `-patchcfgpath` option in the command line to specify the path to patch config JSON file. You need to specify this option in the command line for both `spicecfg.exe` and `spice(64).exe`, as usual. This way, you can have multiple "profiles" for auto-apply patches; e.g., if you want different set of patches automatically applied for online matching config vs. local play.
+
 ## External patcher websites
 
 Use [Bemani Patcher](https://mon.im/bemanipatcher/) or other similar sites.
