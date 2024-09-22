@@ -21,6 +21,12 @@ A remote source can be specified from which spice2x can fetch patches. The URL t
 
 99% of the time, it's because the patcher site you provided doesn't have patches for the game version. Try another URL.
 
+### Help! My patches aren't being applied
+
+Launch `spicecfg.exe`. Open the patches tab. Make sure that the datecode and modules path are identical to what you see in `log.txt` when you launch the game. If these are mismatched, then patches won't be applied.
+
+If you are using batch scripts to launch games, make sure you are using the same `-modules` parameter when you launch `spicecfg.exe` as you would for `spice.exe` or `spice64.exe`.
+
 ### Available patch sources
 
 Visit the following pages for instructions. Don't copy/paste the URLs below into spice, instead click on them and follow the URL they provide on the website.
