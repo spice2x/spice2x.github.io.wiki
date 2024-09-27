@@ -32,7 +32,7 @@ Additionally,
 
 By default, they are bound to the numpad. You can rebind them to top row number keys if you wish.
 
-Note that IIDX in TDJ mode is an exception and does **not** accept any keypad input, and requires you to use the touch screen (or subscreen overlay in spice, using your mouse). Insert Card will still work though.
+Note that IIDX in TDJ mode is an exception and does **not** accept any keypad input, and requires you to use the touch screen (or subscreen overlay in spice, using your mouse). Insert Card will still work though. Alternatively, you can use `IIDX TDJ Subscreen Keypad Touch Emulation (-iidxsubpoke)` option to emulate touches on the subscreen when keypad button is pressed. This requires `Unscramble Touch Screen Keypad in TDJ` patch to be applied for obvious reasons.
 
 ## Analog
 
