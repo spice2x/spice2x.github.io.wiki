@@ -92,7 +92,9 @@ If you have no choice but to run on a laptop:
 ## Game-specific
 
 ### IIDX
-* If you have an underpowered PC & experience stutters while playing, you could try disabling the video. You can accomplish this by going to the blue menu in song select and changing Camera Display Position to show the camera instead of the BGAs. If you don't have a camera, it'll just show a black box, saving you from a lot of CPU cycles.
+* If you have an underpowered PC & experience stutters while playing, you could try disabling the video.
+  * You can accomplish this by going to the blue menu in song select and changing Camera Display Position to show the camera instead of the BGAs. If you don't have a camera, it'll just show a black box, saving you from a lot of CPU cycles.
+  * You may also be able to find patches (hex edits) that disable video entirely.
 * LDJ patched to run at 120Hz tends to use less resources than TDJ.
 
 ### Gitadora
