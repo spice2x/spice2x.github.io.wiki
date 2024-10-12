@@ -116,14 +116,14 @@
 
  * Beatstream uses native Windows Touch APIs, but makes a lot of assumption about how often touch events are sent. If your touch screen doesn't poll enough, it'll end up with holds not working in the game (instead it will be flickering on and off). You can try using `Force Touch Emulation (-touchemuforce)` option to work around it.
  * Game crashes if it loses window focus during boot. Keep the window at the front while the game is booting.
- * You may need to press Insert Card a few times for the card to be recognized (#219).
+ * You may need to press Insert Card a few times for the card to be recognized ([Issue #219](https://github.com/spice2x/spice2x.github.io/issues/219)).
 
 ### Nostalgia
 
  * Same touch polling issue may be present in Nostalgia - see Beatstream section for a workaround. Fortunately, since you only need to navigate menus with the touch screen, you can just use a mouse instead.
  * Nostalgia is picky about audio. If you see the boot screen trying to initialize audio & eventually the window automatically closing, try a different audio device. Onboard Realtek device usually works.
  * If you want to use a mouse to navigate menus, enable `Show Cursor & Touch Emulation (-c)`. If you want to use a touch screen, leave it off.
- * You may need to press Insert Card a few times for the card to be recognized (#219).
+ * You may need to press Insert Card a few times for the card to be recognized ([Issue #219](https://github.com/spice2x/spice2x.github.io/issues/219)).
 
 ### Reflec Beat
 
