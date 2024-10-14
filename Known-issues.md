@@ -139,7 +139,7 @@
 ### Jubeat
 
  * Jubeat is unique in that it's the only OpenGL game. Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
- * The game always launches in windowed mode. For best experience, rotate your desktop to portrait before launching the game, and consider setting the task bar to auto-hide.
+ * The game **always** launches in windowed mode. For best experience, rotate your desktop to portrait before launching the game, set to the correct desired resolution, and consider setting the task bar to auto-hide.
  * If you put the game in a top-level directory (e.g., `c:\jubeat\`) then the game crashes with EXCEPTION_STACK_OVERFLOW. To fix this, move the game folder one level deeper (e.g., `c:\foobar\jubeat\`)
 
 ### Popn
