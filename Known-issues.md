@@ -9,6 +9,7 @@
 ## Configurator (spicecfg)
 
  * If `spicecfg.exe` fails to launch or crashes, try running `spice.exe -cfg` or `spice64.exe -cfg`  in the command line instead of spicecfg, which launches the configurator but with logging enabled.
+ * spicecfg may fail to launch or be super slow in opening when OBS is running. This is due to a bug in OBS that locks the Windows HID APIs. Try turning off OBS temporarily.
 
 ## Graphics
 
