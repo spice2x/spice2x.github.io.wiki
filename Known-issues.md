@@ -77,6 +77,7 @@
     * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE` on the server side. If you don't know how to do this, ask your server operator.
         *  `... (nvd3dumx): (unknown): QueryOglResource`
         * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
+  * Searching on the subscreen may result in fewer results when searching by Japanese (Hiragana) keyboard. Fix is to change the `Language for non-Unicode programs` in Windows settings to Japanese (note: this is not the same as Windows language or regional setting, this is a very specific legacy setting that is buried)
 
 #### Physical touchscreen for subscreen
 
