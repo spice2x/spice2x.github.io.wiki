@@ -81,7 +81,7 @@
 
 #### Physical touchscreen for subscreen
 
- * Note that a touch screen is **not** required to play VM mode, launch the game in full screen mode, then you can press Page Up (Toggle Sub Screen button) and use your mouse. Or you can play in windowed mode, in which two windows will launch, one for the main, and another for sub, and you can use your mouse.
+ * Note that a touch screen is **not** required to play VM mode. In full screen mode, you can press Page Up (`Toggle Sub Screen` button) and use your mouse to click. Or you can play in windowed mode which will launch two windows.
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for instructions on how to set up your touch screen.
  * If the secondary monitor doesn't refresh (if graphics seem "stuck"), enable `-sdvxsubredraw`. Don't enable it if there are no issues.
 
