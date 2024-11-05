@@ -60,7 +60,9 @@
     * If you get graphical glitches, such as missing textures, enable `DirectX 9 on 12 (-9on12)` option, but performance may vary depending on your GPU.
     * For running in VM mode with AMD GPU, see below regarding notes scroll speed issue.
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
- * Some songs with heavy Live2D effects may result in lowered framerate. Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
+ * Some songs with heavy Live2D effects may result in lowered framerate.
+    * Currently, it is recommended that you disable graphics scaling (F11 menu in overlay) and enable XMP in BIOS.
+    * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
  * sdvx1 (BOOTH) has some audio issues (Issue 186) and very minor graphical glitches on Windows10/11. Try Win7, or just use btools for this.
 
 #### VM mode specific
