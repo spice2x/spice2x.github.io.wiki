@@ -184,6 +184,11 @@
 
  * Do not run the game in windowed mode. It'll freeze / hang / lock up at random times. Run the game full screen in portrait orientation, 720x1280. If it persists, try disabling Full Screen Optimizations for it as well, so that you use Full Screen Exclusive.
 
+### FutureTomTom
+
+ * You need a Kinect v1 (Xbox 360 Kinect or Kinect for Windows, not Xbox One camera, not Azure Kinect) for the game to boot.
+ * You also need to install Kinect v1.x SDK, Kinect Developer Tools, and DirectX SDK, otherwise the game will fail to launch.
+
 ## Unity-based Games
 
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
