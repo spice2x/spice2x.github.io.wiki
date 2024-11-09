@@ -102,7 +102,19 @@
  * iidx24 and below (ezusb I/O) does not accept Insert Coin due to incomplete I/O emulation. Use the Service button instead. (Not an issue on iidx25+).
  * DX9on12 may crash iidx31+. Your log will be spammed with `afputils: CTexture::set_texture_image テクスチャの取得に失敗` or `W:CTexture: no such texture: id` and the game will eventually crash.
 
+#### LDJ specific
+
+This section only applies to LDJ mode, and not to TDJ mode.
+
+ * If you can't change VEFX mode using `VEFX Change` button, check the following:
+    * Make sure you're running the right mode (LDJ vs. TDJ) with the correct DLL or patched DLL.
+    * If you start the game without carding in, it cannot be changed.
+    * If you enabled `VEFX Lock` option on the server side on your profile, it cannot be changed.
+    * (IIDX31+) If you are in song select, it cannot be changed. It can only be changed during the song.
+
 #### TDJ specific
+
+This section only applies to TDJ mode, and not to LDJ mode.
 
  * Note that a touch screen is **not** required to play TDJ mode. In windowed mode, two windows will launch. In full screen, press Page Up (`Toggle Sub Screen` button) and use your mouse to click.
  * TDJ mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
