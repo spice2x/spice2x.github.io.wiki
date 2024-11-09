@@ -108,7 +108,7 @@ This section only applies to LDJ mode, and not to TDJ mode.
 
  * If you can't change VEFX mode using `VEFX Change` button, check the following:
     * Make sure you're running the right mode (LDJ vs. TDJ) with the correct DLL or patched DLL.
-    * If you start the game without carding in, it cannot be changed.
+    * If you start the game without carding in, it cannot be changed. (Only applies to recent versions - not sure exactly which)
     * If you enabled `VEFX Lock` option on the server side on your profile, it cannot be changed.
     * (IIDX31+) If you are in song select, it cannot be changed. It can only be changed during the song.
 
