@@ -40,7 +40,7 @@ It's helpful to understand that Windows doesn't know if your second display has 
 1. Follow instructions on the screen. "Lie" so that Windows thinks the primary screen is a touch screen.
 1. To confirm that things were set up correctly, try touching again. The selection lasso should now appear on your primary screen.
 
-You may also want to disable the little circles that Windows draws as touch indicators. In Windows 11, this is in `Settings app > Accessibility > Mouse pointer and touch > Touch indicator`. In Windows 10, this is in `Settings app > Ease of Access > Cursor & pointer size > Change touch feedback`.
+You may also want to disable the little circles that Windows draws as touch indicators. Spice should be disabling them automatically, but in case it doesn't, follow these instructions: in Windows 11, this is in `Settings app > Accessibility > Mouse pointer and touch > Touch indicator`. In Windows 10, this is in `Settings app > Ease of Access > Cursor & pointer size > Change touch feedback`.
 
 ## Troubleshooting
 
