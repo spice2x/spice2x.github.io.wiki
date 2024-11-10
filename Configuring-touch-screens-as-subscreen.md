@@ -17,7 +17,7 @@ This page is about physical touchscreen monitors connected over HDMI/DisplayPort
 
 ... so please stop filing bugs or asking questions about them.
 
-Instead, please consider using SpiceCompanion, available for Windows, Android, and iOS; links to companion apps are provided on the main website.
+Instead, please consider using SpiceCompanion; links to companion apps are provided on the main website.
 
 ### Windows Touch
 
