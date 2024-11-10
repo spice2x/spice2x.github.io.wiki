@@ -6,7 +6,9 @@ Please note that a touch screen is not *required* to play, you can use the subsc
 
 For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen.
 
-### Can wireless work?
+### Can wireless display / projection work?
+
+**No.**
 
 This page is about physical touchscreen monitors connected over HDMI/DisplayPort. These will most likely **not** work:
 * Wireless display projection
