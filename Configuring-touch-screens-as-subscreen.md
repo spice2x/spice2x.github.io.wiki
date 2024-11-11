@@ -8,7 +8,7 @@ For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as
 
 ### Can wireless display / projection work?
 
-**No.**
+**No.** IIDX/SDVX will refuse to work with them in most cases.
 
 This page is about physical touchscreen monitors connected over HDMI/DisplayPort. These will most likely **not** work:
 * Wireless display projection
