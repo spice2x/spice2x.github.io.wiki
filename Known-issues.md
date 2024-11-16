@@ -58,6 +58,10 @@
 #### Booth
  * sdvx1 (BOOTH) has some audio issues (Issue 186) and very minor graphical glitches on Windows10/11. Try Win7, or just use btools for this.
 
+#### II
+
+* If you see `F:afpu-heap: malloc failed size=428088.` then try increasing heap size with `-h 201326592`.
+
 #### HH
  * If your game crashes with something like this:
 ```
