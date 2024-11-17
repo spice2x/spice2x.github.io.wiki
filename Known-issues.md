@@ -126,6 +126,7 @@ This section only applies to LDJ mode, and not to TDJ mode.
     * If you start the game without carding in, it cannot be changed. (Only applies to recent versions - not sure exactly which)
     * If you enabled `VEFX Lock` option on the server side on your profile, it cannot be changed.
     * (IIDX31+) If you are in song select, it cannot be changed. It can only be changed during the song.
+ * LDJ is meant to be run at 60Hz. While you *can* patch the game to run at 120Hz you *will* see minor issues like default offset being "incorrect".
 
 #### TDJ specific
 
