@@ -82,7 +82,6 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Currently, it is recommended that you disable graphics scaling (F11 menu in overlay) and enable XMP in BIOS.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
- * AMD GPUs may see a crash after certain battle modes, such as Single Battle (crash on top of d3d9on12 module).
 
 #### VM mode specific
 
@@ -99,6 +98,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
         *  `... (nvd3dumx): (unknown): QueryOglResource`
         * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
   * Searching on the subscreen may result in fewer results when searching by Japanese (Hiragana) keyboard. Fix is in version `24-10-29`. Alternatively, change the `Language for non-Unicode programs` in Windows settings to Japanese (note: this is not the same as Windows language or regional setting, this is a very specific legacy setting that is buried).
+ * AMD GPUs may see a crash after certain battle modes, such as Single Battle (crash on top of d3d9on12 module).
 
 #### Physical touchscreen for subscreen
 
