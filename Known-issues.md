@@ -82,6 +82,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Currently, it is recommended that you disable graphics scaling (F11 menu in overlay) and enable XMP in BIOS.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
+ * AMD GPUs may see a crash after certain battle modes, such as Single Battle (crash on top of d3d9on12 module).
 
 #### VM mode specific
 
