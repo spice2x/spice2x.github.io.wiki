@@ -48,6 +48,8 @@ Touch monitors are finicky things, and a lot of the times, devices do not proper
 
 For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-iidxnativetouch)` or `SDVX native touch handling (-sdvxnativetouch)` options. As a side effect, mouse support will be disabled; i.e., clicking with your mouse will no longer register as touches.
 
+If your game fails to boot, you may need to ensure only two monitors are connected, and disconnect all other monitors, including VR headsets and capture cards.
+
 If your touch device has trouble with the default raw input API, you can try to use wintouch instead (native Windows API for touch, wider compatibility with more devices, but slower and not as responsive) - by enabling `Disable Raw Input Touch (-wintouch)` option.
 
 Assuming you have a 120Hz monitor as the primary monitor and 60Hz monitor as the sub screen, if you forcibly enable V-Sync, the game may incorrectly launch at 60Hz on both screens. To fix this, make sure to use default V-Sync settings. For example, in NVIDIA Control Panel, you want to set V-Sync settings to `Use the 3D application setting`.
