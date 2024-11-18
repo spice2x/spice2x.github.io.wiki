@@ -81,7 +81,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * Some songs with heavy Live2D effects may result in lowered framerate.
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
-      * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, disable logging, and disable VBS and the hypervisor.
+      * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, setting `loglevel` to `fatal`, and disable VBS and the hypervisor.
 
 #### VM mode specific
 
