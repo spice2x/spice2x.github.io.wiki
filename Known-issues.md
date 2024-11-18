@@ -80,7 +80,6 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
  * Some songs with heavy Live2D effects may result in lowered framerate.
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
-    * 
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
       * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, and disable VBS and the hypervisor.
 
