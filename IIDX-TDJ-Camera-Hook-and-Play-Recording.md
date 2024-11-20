@@ -78,8 +78,9 @@ Requires compatible DLL, and you must boot into TDJ mode. spice2x should work wi
 
 For cameras:
 * Most modern USB webcams should work, as long as it supports `YUY2` or `NV12` format.
-* If you want to use your phone, try something like *Camo Studio*.
-* Not all software cameras will work (e.g., OBS Virtual Cam). Look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead which will work with the Spout2 protocol.
+* Some software camera emulators will work, while others will not. They need to implement the Media Foundation protocol.
+    * If you want to use your phone, try something like *Camo Studio*.
+    * Notably, *OBS Virtual Cam* doesn't work. Look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead.
 
 ### Camera options overlay
 To adjust camera parameters (brightness, exposure, focus, etc), go to the Overlay tab in spicecfg, and bind a key to `Toggle Camera Control`. Bring this up in-game and adjust your camera.
