@@ -79,7 +79,7 @@ Requires compatible DLL, and you must boot into TDJ mode. spice2x should work wi
 For cameras:
 * Most modern USB webcams should work, as long as it supports `YUY2` or `NV12` format.
 * Some software camera emulators will work, while others will not. Devices must show up in Windows Media Foundation in order for Spice to access them.
-    * If you want to use your phone, try something like *Camo Studio*.
+    * If you want to use your smartphone, try something like [Camo Studio](https://reincubate.com/camo/).
     * Notably, *OBS Virtual Cam* doesn't work. Look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead.
 
 ### Camera options overlay
