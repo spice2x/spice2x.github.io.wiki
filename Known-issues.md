@@ -116,6 +116,8 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
  * If you try to run older games (iidx26 and below) with `-iidxtdj` the game will fail to boot with USB I/O error, because TDJ didn't exist then. Simply omit the flag when running older games.
  * iidx24 and below (ezusb I/O) does not accept Insert Coin due to incomplete I/O emulation. Use the Service button instead. (Not an issue on iidx25+).
+ * iidx25 and above requires SSE4.2 instruction set. If your CPU is too old, you will not be able to run the game. Patches exist that may help you boot the game without some features.
+ * iidx31 and above requires AVX2 instruction set. If your CPU is too old, you will not be able to run the game.
  * DX9on12 may crash iidx31+. Your log will be spammed with `afputils: CTexture::set_texture_image テクスチャの取得に失敗` or `W:CTexture: no such texture: id` and the game will eventually crash.
 
 #### LDJ specific
