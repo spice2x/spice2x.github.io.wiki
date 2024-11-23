@@ -118,6 +118,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * iidx24 and below (ezusb I/O) does not accept Insert Coin due to incomplete I/O emulation. Use the Service button instead. (Not an issue on iidx25+).
  * iidx25 and above requires SSE4.2 instruction set. If your CPU is too old, you will not be able to run the game, it will crash with `EXCEPTION_ILLEGAL_INSTRUCTION`. Patches exist that may help you boot the game without some features.
  * iidx31 and above requires AVX2 instruction set. If your CPU is too old, you will not be able to run the game, it will crash with `EXCEPTION_ILLEGAL_INSTRUCTION`.
+ * iidx31+ will most likely not run on integrated GPU (Intel or AMD), resulting in a crash when entering song select screen.
  * On some GPUs, DX9on12 may crash iidx31+. Turn off `DX9on12` / `9on12` options on these versions of iidx. Your log will be spammed with `afputils: CTexture::set_texture_image テクスチャの取得に失敗` or `W:CTexture: no such texture: id` and the game will eventually crash.
 
 #### LDJ specific
