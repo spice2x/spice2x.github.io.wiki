@@ -44,7 +44,7 @@ These are maintained by separate entities and **not** associated with spice2x de
 
 While not required, patches may need to be written to the module in certain circumstances. With the `Hard Apply` option, spice2x writes the patches to the module after making a backup to `{module}.bak`. 
 
-### patches.json format specification
+### I'm a developer and need to know the format for patches.json
 
 See [this page](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-specification).
 
