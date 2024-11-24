@@ -21,7 +21,7 @@ A remote source can be specified from which spice2x can fetch patches. The URL t
 
 99% of the time, it's because the patcher site you provided doesn't have patches for the game version. Try another URL.
 
-If you need to debug mysterious failures, launch with `spice.exe -cfg` in the command line and check the log messages for error codes.
+If you need to debug mysterious failures, launch with `spice.exe -cfg` in the command line and check the log messages for error codes from the winhttp library.
 
 ### Help! My patches aren't being applied
 
