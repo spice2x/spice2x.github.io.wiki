@@ -33,10 +33,10 @@ If you are using batch scripts to launch games, make sure you are using the same
 
 ### Available patch sources
 
-Visit the following pages for instructions. Don't copy/paste the URLs below into spice, instead click on them and follow the URL they provide on the website.
+Visit the following pages for instructions.
 
-* https://djtrackers.github.io/BemaniPatcher (for n-1)
-* https://github.com/two-torial/sp2xpatcher (for more recent versions)
+* [BemaniPatcher for spice2x](https://djtrackers.github.io/BemaniPatcher) - for n-1
+* [two-torial patcher](https://github.com/two-torial/sp2xpatcher) - for more recent versions
 
 These are maintained by separate entities and **not** associated with spice2x developers.
 
