@@ -88,6 +88,9 @@ Bring up the camera control overlay and change the resolution/framerate settings
 #### I'm trying to display only my controller but the top camera view is cut off
 One of the camera layout option in game is to only display the control deck. This needs a manual "focus". Go to test menu, `I/O Check`, `Camera Check` and change the `TRIMMING` value until the red box is located where you desire.
 
+#### What I see in Test Menu and in-game are completely different
+It's to be expected, the game just does that. Adjust aspect ratio and cropping options during the song in the camera overlay menu.
+
 #### Camera options in test menu do not work
 This is by design. Use the camera control overlay instead.
 
