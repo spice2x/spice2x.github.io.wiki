@@ -1,13 +1,20 @@
 ## Requirements
 
-IIDX27+, and a requires compatible DLL. Most DLLs should work, although with notable exceptions:
+### Version requirements
+
+IIDX27 and up. 
+
+Both LDJ and TDJ modes will work. The feature was called "TDJ Camera Hook" but it will work in LDJ as well; text will be fixed in a future release.
+
+### DLL requirements
+
+Most DLLs should work, although with notable exceptions:
 
 * IIDX 30 003 does not support camera at all as the cameras are disabled on cabs. Get another DLL.
 * For IIDX 27, only the final datecode is supported out of the box, you'll need to find offsets on your own for older versions.
 
-Both LDJ and TDJ modes will work. The feature was called "TDJ Camera Hook" but it will work in LDJ as well; text will be fixed in a future release.
+### Camera (webcam) requirements
 
-For cameras:
 * Most modern USB webcams should work, as long as it supports `YUY2` or `NV12` format.
 * Some software camera emulators will work, while others will not. Devices must show up in Windows Media Foundation in order for Spice to access them.
     * If you want to use your smartphone, try something like [Camo Studio](https://reincubate.com/camo/).
