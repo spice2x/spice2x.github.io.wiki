@@ -1,8 +1,8 @@
 ## Requirements
 Requires compatible DLL; spice2x should work with most DLLs, with notable exceptions:
 
-* For IIDX 27, only the final datecode is supported out of the box.
-* IIDX 30 003 does not support camera at all.
+* IIDX 30 003 does not support camera at all, there is no way to make this work, please get another DLL.
+* For IIDX 27, only the final datecode is supported out of the box, you'll need to find offsets on your own for older versions.
 
 For cameras:
 * Most modern USB webcams should work, as long as it supports `YUY2` or `NV12` format.
