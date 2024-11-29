@@ -45,5 +45,5 @@ For a local implementation of the server try this project: https://github.com/bo
 
 ### Camera shows as blank in play recording video
 
-See the last section on this page about using `top` camera instead `front` camera.
+See the last section on [this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook) about using `top` camera instead `front` camera.
 
