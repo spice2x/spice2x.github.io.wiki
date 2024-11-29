@@ -1,4 +1,7 @@
 ## Requirements
+
+Both LDJ and TDJ modes will work. The feature was called "TDJ Camera Hook" but it will work in LDJ as well; text will be fixed in a future release.
+
 Requires compatible DLL; spice2x should work with most DLLs, with notable exceptions:
 
 * IIDX 30 003 does not support camera at all as the cameras are disabled on cabs. Get another DLL.
