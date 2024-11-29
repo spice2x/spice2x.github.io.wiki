@@ -33,7 +33,7 @@ Note: `IIDX Camera Order Flip (-iidxflipcams)` does not "flip" your camera image
 ### Image is low resolution / low FPS
 Bring up the camera control overlay and change the resolution/framerate settings.
 
-#### I'm trying to display only my controller but the top camera view is cut off
+### I'm trying to display only my controller but the top camera view is cut off
 One of the camera layout option in game is to only display the control deck. This needs a manual "focus". Go to test menu, `I/O Check`, `Camera Check` and change the `TRIMMING` value until the red box is located where you desire.
 
 ### What I see in Test Menu and in-game are completely different
