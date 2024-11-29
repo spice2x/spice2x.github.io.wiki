@@ -8,7 +8,7 @@ Both LDJ and TDJ modes will work. The feature is currently named "TDJ Camera Hoo
 
 ### DLL requirements
 
-Most DLLs should work, although with notable exceptions:
+spice2x will attempt to automatically patch the game, so most DLLs should work, although with notable exceptions:
 
 * IIDX 30 003 does not support camera at all as the cameras are disabled on cabs. Get another DLL.
 * For IIDX 27, only the final datecode is supported out of the box, you'll need to find offsets on your own for older versions.
