@@ -4,7 +4,7 @@
 
 IIDX27 and up. 
 
-Both LDJ and TDJ modes will work. The feature was called "TDJ Camera Hook" but it will work in LDJ as well; text will be fixed in a future release.
+Both LDJ and TDJ modes will work. The feature is currently named "TDJ Camera Hook" but it will work in LDJ as well; text will be fixed in a future release.
 
 ### DLL requirements
 
