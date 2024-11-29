@@ -48,7 +48,7 @@ Use `IIDX Camera Order Flip (-iidxflipcams)` option.
 ### I have three or more cameras and spice is picking up the wrong ones
 Update to `spice2x-24-11-20` and use `-iidxtdjcamhooktop` and `-iidxtdjcamhookfront` options.
 
-### Can I combine TDJ camera hook with play record feature?
+### Can I combine camera hook with TDJ play record feature?
 Yes! It'll work as you expect, **but**:
 
 Make sure your webcam is bound to the `top` camera and not the `front` camera. The game will intentionally blank out the front face camera in recordings, so you **must** use the top camera for play record feature. Check or uncheck `IIDX Camera Order Flip` option to switch the ordering.
