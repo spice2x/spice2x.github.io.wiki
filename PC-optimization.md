@@ -102,7 +102,7 @@ If you have no choice but to run on a laptop:
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
 
 ### SDVX
-* Frame drops from Live2D are often solved by turning on XMP in BIOS, if it isn't on already.
+* Frame drops from Live2D are often solved by turning on XMP in BIOS, if it isn't on already. Turning off VBS helps a lot as well, just make sure it's *actually* disabled and not just setting some registry keys someone on reddit told you to do.
 * There are some EA server-side flags that can be toggled that may affect client-side graphics performance (`SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER`). See [SDVX known issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#sdvx).
 
 ## Turning off optional Spice features
