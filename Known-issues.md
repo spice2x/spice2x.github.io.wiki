@@ -247,7 +247,7 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
 
 `HID Smartcard` option is intended for NFC readers with ACR112U chipset; it's coded to their specifications.
 
-The official ACR112U product line from ACS has been discontinued years ago. Most of them being sold today online are poor knock-offs of ACS ACR122U. Unfortunately, many of these knock-offs are unable to properly read FeliCa cards. It should be mentioned that even the official ACR122U cannot read the old grey cards (E004 cards). Please only purchase from well known resellers.
+The official ACR112U product line from ACS has been discontinued years ago. Most of them being sold today online are poor knock-offs of ACS ACR122U. Unfortunately, many of these knock-offs are unable to properly read FeliCa cards. Please only purchase from well known resellers.
 
 You may instead want to look into DIY solutions based on cardIO HID protocol: https://rhythm-cons.wiki/other-hardware/card-readers/
 
