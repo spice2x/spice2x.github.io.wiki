@@ -245,7 +245,7 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
 
 ## Physical NFC Card Readers
 
-`HID Smartcard` option is intended for NFC readers with ACR112U chipset; it's coded to their specifications.
+`HID Smartcard` option is intended for NFC readers with ACR112U chipset; it's coded to [their specifications](https://www.acs.com.hk/en/download-manual/419/API-ACR122U-2.04.pdf).
 
 The official ACR112U product line from ACS has been discontinued years ago. Most of them being sold today online are poor knock-offs of ACS ACR122U. Unfortunately, many of these knock-offs are unable to properly read FeliCa cards. Please only purchase from well known resellers.
 
