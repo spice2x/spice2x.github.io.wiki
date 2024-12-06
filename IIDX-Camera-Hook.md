@@ -58,7 +58,7 @@ This is by design. Use the camera control overlay instead.
 Use `IIDX Camera Order Flip (-iidxflipcams)` option.
 
 ### I have three or more cameras and spice is picking up the wrong ones
-Update to `spice2x-24-11-20` and use `-iidxtdjcamhooktop` and `-iidxtdjcamhookfront` options.
+Update to `spice2x-24-12-06` and use `-iidxcamhooktop` and `-iidxcamhookfront` options.
 
 ### Can I combine camera hook with TDJ play record feature?
 Yes! It'll work as you expect, **but**:
