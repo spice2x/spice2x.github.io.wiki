@@ -251,6 +251,8 @@ The official ACR112U product line from ACS has been discontinued years ago. Most
 
 You may instead want to look into DIY solutions based on cardIO HID protocol: https://rhythm-cons.wiki/other-hardware/card-readers/
 
+There is also a known bug in ACR122U logic (`scard.cpp`) when reading UID values from cards. It interprets the "success" header `90 00` as part of the UID. If your card has UID of `12 34 56 78 ab` then it's read as `12 34 56 78 ab 90 00`. This is not an issue for FeliCa as they already have full 8 bytes of UID, it's only a problem for cards with UID < 8 bytes.
+
 ## Other issues
 
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
