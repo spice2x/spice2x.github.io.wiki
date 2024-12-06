@@ -4,7 +4,9 @@
 
 IIDX27 and up. 
 
-Both LDJ and TDJ modes will work. The feature is currently named "TDJ Camera Hook" but it will work in LDJ as well; text will be fixed in a future release.
+Both LDJ and TDJ modes will work.
+
+The feature is currently named "TDJ Camera Hook" but it will work in LDJ as well; text is fixed starting in version `24-12-06`.
 
 ### DLL requirements
 
@@ -27,10 +29,10 @@ To adjust camera parameters (brightness, exposure, focus, etc), go to the Overla
 ## FAQ
 
 ### Camera is not detected in game or test menu
-Check the log for messages from `tdjcam`. Most likely, your DLL is not supported.
+Check the log for messages from `camhook` or `tdjcam`. Most likely, your DLL is not supported.
 
 ### My DLL is not supported?
-If you know the offsets for your DLL, you can override them using `IIDX TDJ Cam Hook Offset Override (-iidxtdjcamhookoffset)` option. Take a look at [this repo](https://github.com/aixxe/2dxcamhook/tree/master/versions) for examples. 
+If you know the offsets for your DLL, you can override them using `IIDX Cam Hook Offset Override (-iidxcamhookoffset)` option. Take a look at [this repo](https://github.com/aixxe/2dxcamhook/tree/master/versions) for examples. 
 
 ### My camera is cut off / squished / wrong aspect ratio
 Bring up the camera control overlay and change the draw settings.
