@@ -29,7 +29,7 @@ Lowest latency. Requires special audio device to support ASIO, at specific forma
 Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
 > [!WARNING]  
-> Software ASIO drivers, such as ASIO4ALL, ASIO4ALL v2, FlexASIO are **not** going to provide you with better latency in 99% of cases. If your hardware does not natively support ASIO, stick to WASAPI Exclusive.
+> Software ASIO drivers, such as ASIO4ALL, ASIO4ALL v2, FlexASIO are **not** going to provide you with better latency in 99% of cases. Since these drivers rely on your CPU to manager buffers, you may actually end up with worse overall performance (lower framerate, audio glitches, etc). If your hardware does not natively support ASIO, stick to WASAPI Exclusive.
 
 There are also software ASIO endpoints (e.g., FlexASIO) that will receive ASIO streams and convert them to other modes, such as exclusive or shared WASAPI. Keep in mind that this is just a software conversion, so you pay latency cost, which is not desirable.
 
