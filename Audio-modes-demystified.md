@@ -46,20 +46,14 @@ So far, only IIDX and SDVX support ASIO. The games look for a specific sound car
 
 ### IIDX 27-30
 * By default, Spice will tell the game to use exclusive WASAPI.
-  * This is done by Spice automatically setting `SOUND_OUTPUT_DEVICE` environment variable to `wasapi`.
-* Patches exist to use shared mode WASAPI.
+* Patches exist to change from exclusive mode WASAPI to shared mode WASAPI.
 * To use native ASIO, use `IIDX Sound Output Device (-iidxsounddevice)` and `IIDX ASIO Driver (-iidxasio)`.
 
-### IIDX 31
-* All DLL types use ASIO.
-* Patches exist to use exclusive WASAPI or shared WASAPI.
-* `IIDX ASIO Driver (-iidxasio)` option no longer works, due to the game ignoring `SOUND_OUTPUT_DEVICE` environment variable 
-  * (note: very early versions of 31 are special and `-iidxasio` may continue to work)
-  * You will see this message in the log:
-```
-W:iidx: This game does not accept SOUND_OUTPUT_DEVICE environment variable; it will be ignored
-W:iidx: Make sure you applied appropriate patches to use the correct sound device (ASIO or WASAPI)
-```
+### IIDX 31+
+* All DLL types use ASIO, but spice will automatically apply a patch to use exclusive WASAPI.
+  * This patch is signature based and therefore not perfect - future DLLs may fail to get patched.
+* Patches exist to change from exclusive mode WASAPI to shared mode WASAPI.
+* To use native ASIO, use `IIDX ASIO Driver (-iidxasio)`.
 
 ## SDVX
 
