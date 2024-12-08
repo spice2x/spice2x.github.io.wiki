@@ -2,11 +2,7 @@
 
 ### Version requirements
 
-IIDX27 and up. 
-
-Both LDJ and TDJ modes will work.
-
-The feature is currently named "TDJ Camera Hook" but it will work in LDJ as well; text is fixed starting in version `24-12-06`.
+IIDX27 and up. Both LDJ and TDJ modes will work.
 
 ### DLL requirements
 
