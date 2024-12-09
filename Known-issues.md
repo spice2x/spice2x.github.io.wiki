@@ -254,4 +254,5 @@ There is also a known bug in ACR122U logic (`scard.cpp`) when reading UID values
 ## Other issues
 
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
- * Spice ships with ifs_layeredfs built in, but it's an old and slightly broken version. Download a newer version from [ifs_layeredfs](https://github.com/mon/ifs_layeredfs) and add it as a DLL hook.
+ * Builds of spice2x `24-11-20` and older ship with ifs_layeredfs built in, but it's an old and slightly broken version. As of `24-12-06`, the build-in plugin is completely removed.
+  * In either case, download a newer version from [ifs_layeredfs](https://github.com/mon/ifs_layeredfs) and add it as a DLL hook (`-k`).
