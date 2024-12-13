@@ -7,12 +7,11 @@
  * No support will be provided for Linux users running with WINE / proton; you're on your own.
 
 ## Configurator (spicecfg)
- * Spice will always process keyboard / mouse / gamepad / touch input even if the game does not have focus, as it uses Windows raw input API to directly communicate with input devices for lowest latency.
  * If `spicecfg.exe` fails to launch or crashes, try running `spice.exe -cfg` or `spice64.exe -cfg`  in the command line instead of spicecfg, which launches the configurator but with logging enabled.
  * `spicecfg.exe` may fail to launch or be super slow to open while OBS is running. This is due to a bug in OBS that locks the Windows HID APIs. Try turning off OBS temporarily.
 
 ## Input
-
+ * Spice will always process keyboard / mouse / gamepad / touch input even if the game does not have focus, as it uses Windows raw input API to directly communicate with input devices for lowest latency.
  * If your keyboard has trouble with NKRO in spice (i.e., if you press too many buttons, some keys do not respond):
     * Try binding keys using the `Naive` button (do it for all keys)
     * If you were already using `Naive` button, try `Bind` button instead.
