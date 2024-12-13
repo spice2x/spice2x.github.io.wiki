@@ -117,7 +117,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 
  * For camera hook (enabling webcams in-game) you have a few options: 
     * IIDX 25-26: leave `-iidxdisablecams` off and see if it works - YMMV.
-    * IIDX 27 and above, running TDJ mode: enable `-iidxtdjcamhook` option, should work for most cams.
+    * IIDX 27 and above: use `-iidxcamhook` option, should work for most webcams
     * IIDX 30 with 003 DLL - camera is disabled in this version of the game, even in the arcade, so they won't work. Use a different DLL type.
     * Last resort - try https://github.com/aixxe/2dxcamhook
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
