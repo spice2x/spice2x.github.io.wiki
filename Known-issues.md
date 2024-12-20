@@ -116,7 +116,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 ### IIDX
 
  * For camera hook (enabling webcams in-game) you have a few options: 
-    * IIDX 25-26: leave `-iidxdisablecams` off and see if it works - YMMV.
+    * IIDX 25-26: leave `-iidxdisablecams` off and see if it works - YMMV, unless you're using official cams you will likely have poor experience.
     * IIDX 27 and above: use `-iidxcamhook` option, should work for most webcams
     * IIDX 30 with 003 DLL - camera is disabled in this version of the game, even in the arcade, so they won't work. Use a different DLL type.
     * Last resort - try https://github.com/aixxe/2dxcamhook
