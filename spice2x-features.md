@@ -264,5 +264,5 @@ These stubs will be updated over time, so if a newer version of a game fails to 
 A few things to note when using spice-provided stubs:
 
 * **DO NOT** use the `-stubs` option for this. That option is completely unrelated to this and practically never needed.
-* **DO NOT** use `Inject DLL Hooks (-k)` either.
+* **DO NOT** use `Inject DLL Hooks (-k)` for these DLLs either.
 * **DO NOT** place the stubs in your `system32`, because they will affect other games on your PC.
