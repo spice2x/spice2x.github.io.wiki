@@ -261,4 +261,4 @@ Stub implementation of `nvcuda.dll`, `nvcuvid.dll`, `nvEncodeAPI64.dll` are dist
 
 These stubs will be updated over time, so if a newer version of a game fails to launch due to missing dependencies, please file a bug in the issue tracker.
 
-**DO NOT** use the `-stubs` option for this. That option is completely unrelated to this and practically never needed. **DO NOT** use `Inject DLL Hooks (-k)` either. Just copy and paste the DLLs next to your game DLLs; you don't need to set any options.
+**DO NOT** use the `-stubs` option for this. That option is completely unrelated to this and practically never needed. **DO NOT** use `Inject DLL Hooks (-k)` either. Just copy and paste the DLLs next to your game DLLs; you don't need to set any options. **Do NOT** place the stubs in your `system32`.
