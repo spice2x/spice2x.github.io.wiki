@@ -260,3 +260,7 @@ Stub implementation of `nvcuda.dll`, `nvcuvid.dll`, `nvEncodeAPI64.dll` are dist
 * If you have NVIDIA GPU with drivers installed, you should **not** use these stubs, as your system already has proper implementations (most likely in system32).
 
 These stubs will be updated over time, so if a newer version of a game fails to launch due to missing dependencies, please file a bug in the issue tracker.
+
+**DO NOT** use the `-stubs` option for this. That option is completely unrelated to this and practically never needed. Just copy and paste the DLLs next to your game DLLs.
+
+
