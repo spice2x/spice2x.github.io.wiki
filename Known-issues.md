@@ -117,9 +117,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 
  * For camera hook (enabling webcams in-game) you have a few options: 
     * IIDX 25-26: leave `-iidxdisablecams` off and see if it works - YMMV, unless you're using official cams you will likely have poor experience.
-    * IIDX 27 and above: use `-iidxcamhook` option, should work for most webcams
-    * IIDX 30 with 003 DLL - camera is disabled in this version of the game, even in the arcade, so they won't work. Use a different DLL type.
-    * Last resort - try https://github.com/aixxe/2dxcamhook
+    * IIDX 27 and above: use `-iidxcamhook` option [described on this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook), should work for most webcams
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
  * If you try to run older games (iidx26 and below) with `-iidxtdj` the game will fail to boot with USB I/O error, because TDJ didn't exist then. Simply omit the flag when running older games.
  * iidx24 and below (ezusb I/O) does not accept Insert Coin due to incomplete I/O emulation. Use the Service button instead. (Not an issue on iidx25+).
