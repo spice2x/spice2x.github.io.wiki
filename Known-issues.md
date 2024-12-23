@@ -41,6 +41,7 @@
 ### Gitadora
 
  * Gitadora may seem like it's stuttering, notes not moving at a steady framerate - if you see this, turn off full screen optimizations for spice64.exe.
+ * If your MIDI drums don't work, please see the section on this page under Input about compatibility.
 
 #### XG2 / XG3
 
@@ -197,7 +198,6 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * Game may crash if it loses focus during initialization. Let the game fully initialize and don't click away to another window.
  * Hello! pop'n music may boot into a cyan boot screen with white text (instead of black background with white text). Normally, this should only happen on boot screen, and should go back to normal colors when the game boots to the title screen. 
  * Hello! pop'n music may completely freeze during boot up sequence on AMD Ryzen processors. Root cause is unknown and it has not been debugged yet. [#87](https://github.com/spice2x/spice2x.github.io/issues/87)
-
 
 ### Silent Scope: Bone Eater 
 
