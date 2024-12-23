@@ -17,6 +17,8 @@
     * If you were already using `Naive` button, try `Bind` button instead.
     * (`Bind` uses HID APIs and `Naive` uses `GetAsyncKeyState` - one may work better than the other depending on your keyboard)
  * If you're using input remapper like AutoHotKey, slidershim, UCR, glovePIE, joytokey, etc - make sure you're running them as admin in order to be bound in spice. Also, try both the `Bind` and `Naive` buttons when binding if one or the other doesn't register your remapped input.
+ * While spice supports MIDI input, there have been many reported cases of things not working as expected. Most likely the raw input MIDI handling code in spice has some bugs causing incompatibility.
+    * To debug, try pressing F9 menu in-game for Controls overlay, expand `RawInput`, and click on `MIDI-Control`.
 
 ## Graphics
 
