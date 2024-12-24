@@ -109,7 +109,7 @@ Check in-game headphone volume settings. Volume settings can be saved on server 
 
 ## Game is too quiet
 
-In IIDX you can use the volume patch, but you will lose the ability to adjust headphone volume via the subscreen.
+In IIDX you can use the volume patch, but you will lose the ability to adjust headphone volume via the subscreen. There is also VEFX sliders you can adjust in an attempt to make the game louder.
 
 In SDVX access the test menu and increase the volume from 20 to 30.
 
