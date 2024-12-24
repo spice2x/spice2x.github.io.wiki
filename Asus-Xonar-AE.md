@@ -79,7 +79,7 @@ Old LDJ cabs do not have a headphone jack, so the game doesn't have native volum
 In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
 
 > [!CAUTION]
-> Plugging into the `Headphones` jack will not work! ASIO will fail to initialize (due to insufficient number of audio channels), causing the game to switch over to WASAPI Exclusive, which results in distorted audio.
+> Plugging into the `Headphones` jack will not work! ASIO will fail to initialize (due to insufficient number of audio channels), causing the game to switch over to WASAPI Exclusive, which results in distorted audio. So make sure you plug into the Front port.
 
 ### Standard PC setup (both KFC/nemsys and UFC/VM modes)
 
