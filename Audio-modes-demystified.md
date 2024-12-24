@@ -35,6 +35,8 @@ So far, only IIDX and SDVX support ASIO. The games look for a specific sound car
 
 # What should I use then?
 
+## Optimizing for latency
+
 For lowest latency, in order of preference:
 
 1. (IIDX/SDVX only) use native ASIO via `-iidxasio` or `-sdvxasio`
@@ -44,7 +46,7 @@ For lowest latency, in order of preference:
 
 Try the above in the priority order, moving onto the next option if things don't work out.
 
-Backend conversion is not in the list above as results may vary.
+Backend conversion is not in the list above as results may vary. If you need to screenshare or record, some of the options above may not be applicable to you.
 
 # Game-specific information
 
