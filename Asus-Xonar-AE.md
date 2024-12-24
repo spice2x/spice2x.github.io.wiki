@@ -16,7 +16,7 @@ The main purpose of this sound card is to use its ASIO capabilities in 7.1 chann
 
 As described [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified), it will work great with games that officially use this card, which is just IIDX and SDVX for now.
 
-It also seems to work well with PC rhythm games with ASIO support, such as Infinitas, DJMAX, and EZ2ON.
+It also seems to work well with PC rhythm games with ASIO support, such as [Infinitas](https://iidx.org/infinitas_asio), DJMAX, and EZ2ON.
 
 While the card works great for ASIO, it's actually **not** good for other games that use WASAPI, especially in exclusive mode. For example, Gitadora will result in completely garbled or distorted audio. YMMV how other games will work, but assume the worst (near unplayable)
 
