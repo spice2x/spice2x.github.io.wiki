@@ -79,7 +79,7 @@ Old LDJ cabs do not have a headphone jack, so the game doesn't have native volum
 In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
 
 > [!CAUTION]
-> Plugging into the `Headphones` jack will not work! ASIO will fail to initialize (due to insufficient number of audio channels), causing the game to switch over to WASAPI Exclusive, which results in distorted audio. So make sure you plug into the Front port.
+> Plugging into the `Headphones` jack will not work! ASIO will fail to initialize (due to insufficient number of audio channels), causing the game to switch over to WASAPI Exclusive, which results in distorted audio. So make sure you plug into the Front or Rear port.
 
 ### Standard PC setup (both KFC/nemsys and UFC/VM modes)
 
@@ -100,3 +100,19 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 
 > [!NOTE]  
 > Yes, it's true that real VM cabinets use more than just front two channels for speakers (side, center channels). Feel free to experiment with other output jacks.
+
+# Troubleshooting
+
+## Headphones muted when I card in
+
+Check in-game headphone volume settings. Volume settings can be saved on server side and loaded when you sign in.
+
+## Game is too quiet
+
+In IIDX you can use the volume patch, but you will lose the ability to adjust headphone volume via the subscreen.
+
+In SDVX access the test menu and increase the volume from 20 to 30.
+
+Other than that, when in ASIO mode, it can be a quiet for both. Use a powered amp.
+
+
