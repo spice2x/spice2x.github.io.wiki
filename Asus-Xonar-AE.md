@@ -113,6 +113,8 @@ In IIDX you can use the volume patch, but you will lose the ability to adjust he
 
 In SDVX access the test menu and increase the volume from 20 to 30.
 
+You can also try to adjust the headphone impedance settings and the equalizer in Sonic Studio.
+
 Other than that, when in ASIO mode, it can be a quiet for both. Use a powered (analog) amplifier - that's what Konami uses on cabs.
 
 
