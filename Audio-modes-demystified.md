@@ -104,6 +104,8 @@ I:audio::lowlatency: ... default buffer size : 480 samples (10 ms)
 I:audio::lowlatency: ... Windows will use minimum buffer size (instead of default) for shared mode audio clients from now on
 ```
 
+In the above example, the `min buffer size` is lower than `default buffer size`, so you end up with lower latency.
+
 **Bad scenario (no reduction, stays at 10ms) - using Realtek drivers on the same device as above**
 
 ```
@@ -115,6 +117,8 @@ I:audio::lowlatency: ... max buffer size     : 480 samples (10 ms)
 I:audio::lowlatency: ... default buffer size : 480 samples (10 ms)
 I:audio::lowlatency: ... Windows will use minimum buffer size (instead of default) for shared mode audio clients from now on
 ```
+
+In the above example, the `min buffer size` is the same as `default buffer size`, so the latency will not go any lower.
 
 For best results, use [Windows inbox audio driver](https://matthewvaneerde.wordpress.com/2010/08/23/troubleshooting-how-to-install-the-microsoft-hd-audio-class-driver/). You may lose some features with this, however; e.g., Stereo Mix, multiple audio channel support, audio effects and filters, etc.
 
