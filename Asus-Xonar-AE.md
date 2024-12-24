@@ -117,4 +117,17 @@ You can also try to adjust the headphone impedance settings and the equalizer in
 
 Other than that, when in ASIO mode, it can be a quiet for both. Use a powered (analog) amplifier - that's what Konami uses on cabs.
 
+## Some games (like Hearthstone) refuse to play sounds
+
+Sonic Studio makes some games really unhappy and will refuse to play any sound. Blizzard games are known to do this, along with other games with anti-cheat.
+
+Try completely closing Sonic Studio from the tray icon and launch the game again - this resolves it for most of them.
+
+## Sound is garbled in spice-supported games
+
+For native ASIO supported games (newer IIDX and SDVX) this shouldn't happen - make sure you carefully follow the steps above, as they have been thoroughly tested by the community. Check the logs - if you see WASAPI initialization messages, then you did something wrong (possibly dirty DLL that is patched to use WASAPI and not ASIO).
+
+For other games, like Gitadora, etc - this is normal, this card is not good for exclusive / shared WASAPI. Use another card for them.
+
+
 
