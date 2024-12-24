@@ -116,7 +116,7 @@ I:audio::lowlatency: ... default buffer size : 480 samples (10 ms)
 I:audio::lowlatency: ... Windows will use minimum buffer size (instead of default) for shared mode audio clients from now on
 ```
 
-For best results, use [Windows inbox audio driver](https://matthewvaneerde.wordpress.com/2010/08/23/troubleshooting-how-to-install-the-microsoft-hd-audio-class-driver/).
+For best results, use [Windows inbox audio driver](https://matthewvaneerde.wordpress.com/2010/08/23/troubleshooting-how-to-install-the-microsoft-hd-audio-class-driver/). You may lose some features this way, however; e.g., Stereo Mix, multiple audio channel support, audio effects and filters, etc.
 
 Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL), using [Windows audio APIs](https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio#span-idfaqspanspan-idfaqspanfaq) to accomplish the same thing.
 
