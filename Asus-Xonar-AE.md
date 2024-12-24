@@ -57,10 +57,6 @@ Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` a
 
 Plugging into the Headphones jack and putting Sonic Studio Headphones mode will work fine. Plugging speakers (or headphones) into Front jack will also work with Sonic Studio in Speakers mode.
 
-### LDJ?
-
-Old LDJ cabs do not have a headphone jack, so the game doesn't have native volume controls. If you saw old cabs with headphone jacks, those are after market modifications with an audio splitter.
-
 ### Arcade-like experience with speakers + headphones and volume control (TDJ only)
 
 1. Put Sonic Studio into Speakers mode.
@@ -74,6 +70,10 @@ Old LDJ cabs do not have a headphone jack, so the game doesn't have native volum
 
 > [!TIP]
 > For the headphone volume controls to work, make sure you do not enable the `Increase Game Volume` patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work! The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones. You may need to mess with impedance settings in Sonic Studio for headphones, or get an additional  amplifier. 
+
+### LDJ with headphone out?
+
+Old LDJ cabs do not have a headphone jack, so the game doesn't have native volume controls. If you saw old cabs with headphone jacks, those are after market modifications with an audio splitter.
 
 ## In SDVX
 In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
