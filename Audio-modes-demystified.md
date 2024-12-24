@@ -37,7 +37,7 @@ So far, only IIDX and SDVX support ASIO. The games look for a specific sound car
 
 ## Optimizing for latency
 
-For lowest latency, in order of preference:
+In order of preference:
 
 1. (IIDX/SDVX only) use native ASIO via `-iidxasio` or `-sdvxasio`
 1. Exclusive WASAPI
