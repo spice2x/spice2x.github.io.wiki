@@ -55,9 +55,6 @@ For `"type": "union"`, the [patch object](#patch-object-properties) has an array
 
 ### Signature Patch Properties
 
-> [!WARNING]  
-> Since no one really wrote signature patches, it's not a well tested code path. Please avoid it if you can, it might be removed in the future.
-
 For `"type": "signature"`, the [patch object](#patch-object-properties) has the following *extra* properties:
 
 |Property|Type|Description|
