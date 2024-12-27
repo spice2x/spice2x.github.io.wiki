@@ -22,7 +22,7 @@ Uploading to the server will automatically happen in the background while the ga
 
 This is like this at the arcades as well. Not all songs can be recorded due to licensing restrictions built into the game. Songs that can be recorded have a movie icon in song select.
 
-To enable recording for all songs, find and apply a patch named `Disable Recording Lock`.
+Forcibly enable recording for all songs, find and apply a patch named `Disable Recording Lock`.
 
 ### Someone told me I need a touch screen to enable recording? (What is -nod3d9devhook?)
 tl;dr - this used to be the case, but not anymore.
