@@ -49,3 +49,8 @@ Make sure you are using `top` camera and not the `front` camera.
 
 See the section on [this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook#can-i-combine-camera-hook-with-tdj-play-record-feature) for details. 
 
+### Adjusting video output
+
+You can adjust the video quality (compression level), framerate, and audio bitrate using patches, although their availability is limited to a handful of versions.
+
+In a future update, spice2x will let you adjust the video quality in the options. Framerate and audio bitrate will still need to be done via patches.
