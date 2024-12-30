@@ -2,6 +2,8 @@ These are prerequisites for most games supported by spice2x.
 
 Make sure you **reboot** after installing them, even if you're not prompted to do so. And yes, you don't just extract them, you have to actually install them.
 
+## Windows dependencies
+
 ### DirectX End-User Runtime
  * https://www.microsoft.com/en-us/download/details.aspx?id=35
 
@@ -16,3 +18,22 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
 #### Windows 7 (archived):
  * x86: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x86-RefreshPkg.msu 
  * x64: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x64-RefreshPkg.msu 
+
+## NVIDIA dependencies
+
+Some games rely on DLLs provided by NVIDIA drivers. To name a few:
+
+* nvcuda.dll
+* nvcuvid.dll
+* nvEncodeAPI64.dll
+
+If you have an NVIDIA GPU, install the latest NVIDIA drivers and you will automatically have these files in system32, no further action is needed.
+
+If you have non-NVIDIA GPU (like Intel or AMD GPU), then:
+
+1. Do NOT install NVIDIA drivers. (If you previously had NVIDIA drivers, you might want to uninstall them)
+1. Do NOT manually copy these DLLs from NVIDIA driver package or some unknown "DLL Download" websites.
+1. Instead, extract the latest spice release (`spice2x-xx-xx-xx.zip`), then navigate to `spice2x\stubs\64`. Copy the DLLs in there so that they are placed next to your game DLLs - typically in the `modules` directory.
+
+These stubs are specifically provided by spice2x team so that you can run NVIDIA-based games on non-NVIDIA GPUs.
+
