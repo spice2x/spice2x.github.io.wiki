@@ -37,3 +37,5 @@ If you have non-NVIDIA GPU (like Intel or AMD GPU), then:
 
 These stubs are specifically provided by spice2x team so that you can run NVIDIA-based games on non-NVIDIA GPUs.
 
+Do not use these stubs if you have an NVIDIA GPU!
+
