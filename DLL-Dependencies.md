@@ -37,5 +37,10 @@ If you have non-NVIDIA GPU (like Intel or AMD GPU), then:
 
 These stubs are specifically provided by spice2x team so that you can run NVIDIA-based games on non-NVIDIA GPUs.
 
-Do not use these stubs if you have an NVIDIA GPU!
+A few things to note when using spice-provided stubs:
+
+* **DO NOT** use the `-stubs` option for this. That option is completely unrelated to this and practically never needed.
+* **DO NOT** use `Inject DLL Hooks (-k)` for these DLLs either.
+* **DO NOT** place the stubs in your `system32`, because they will affect other games on your PC.
+* **DO NOT** use these stubs if you have an NVIDIA GPU!
 
