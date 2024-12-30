@@ -7,6 +7,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
 
 ### Microsoft Visual C++ Redistributable Runtimes (*all* versions, x86 *AND* x64)
  * https://github.com/abbodi1406/vcredist (recommended All-In-One installer)
+    * In some rare cases, some of the runtimes may fail to install. If that happens, try running the AIO installer multiple times, rebooting after each attempt.
 
 ### "N" and "KN" editions of Windows without Media Feature Pack
 #### Windows 8/10/11:
