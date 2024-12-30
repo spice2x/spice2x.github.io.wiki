@@ -53,6 +53,6 @@ See the section on [this page](https://github.com/spice2x/spice2x.github.io/wiki
 
 You can adjust the video quality (compression level), framerate, and audio bitrate using patches, although their availability is limited to a handful of versions.
 
-In a future update, spice2x will let you adjust the video quality in the options. Framerate and audio bitrate will still need to be done via patches.
+As of version `24-12-30`, spice2x will let you adjust the video quality using `IIDX NVENC Quality (-iidxreccqp)` option. Framerate and audio bitrate will still need to be done via patches.
 
 Make sure your server operator allows for these modifications.
