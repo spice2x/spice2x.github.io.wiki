@@ -1,0 +1,16 @@
+
+These are prerequisites for most games:
+
+### DirectX End-User Runtime\n"
+ * https://www.microsoft.com/en-us/download/details.aspx?id=35 \n"
+
+### Microsoft Visual C++ Redistributable Runtimes (*all* versions, x86 *AND* x64)\n"
+ * https://github.com/abbodi1406/vcredist (recommended All-In-One installer)\n"
+
+### "N" and "KN" editions of Windows without Media Feature Pack
+Windows 8/10/11:
+ * https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a \n"
+
+Windows 7 (archived):
+ * x86: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x86-RefreshPkg.msu \n"
+ * x64: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x64-RefreshPkg.msu \n"
