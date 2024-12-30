@@ -208,6 +208,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 ### Busou Shinki: Armored Princess Battle Conductor
 
  * Busou Shinki is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
+ * If you get a camera error, either plug in three compatible webcams, or get patched DLLs.
 
 ### Chase Chase Jokers
 
