@@ -27,9 +27,9 @@ Some games rely on DLLs provided by NVIDIA drivers. To name a few:
 * nvcuvid.dll
 * nvEncodeAPI64.dll
 
-If you have an NVIDIA GPU, install the latest NVIDIA drivers and you will automatically have these files in system32, no further action is needed.
+**If you have an NVIDIA GPU**, install the latest NVIDIA drivers and you will automatically have these files in system32, no further action is needed.
 
-If you have non-NVIDIA GPU (like Intel or AMD GPU), then extract the latest spice release (`spice2x-xx-xx-xx.zip`), then navigate to `spice2x\stubs\64`. Copy the DLLs in there so that they are placed next to your game DLLs - typically in the `modules` directory.
+**If you have Intel or AMD GPU**, then extract the latest spice release (`spice2x-xx-xx-xx.zip`), then navigate to `spice2x\stubs\64`. Copy the DLLs in there so that they are placed next to your game DLLs - typically in the `modules` directory.
 
 These stubs are specifically provided by spice2x team so that you can run NVIDIA-based games on non-NVIDIA GPUs.
 
