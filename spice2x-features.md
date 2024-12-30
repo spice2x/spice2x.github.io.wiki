@@ -253,16 +253,3 @@ The config files for Spice are stored in `%appdata%`:
 * `%appdata%\spicetools_card_manager.json`
 * `%appdata%\spicetools_screen_resize.json.json`
 * `%appdata%\spicetools_patch_manager.json.json`
-
-## NVIDIA SDK stubs for AMD GPU / Intel GPU users
-Stub implementation of `nvcuda.dll`, `nvcuvid.dll`, `nvEncodeAPI64.dll` are distributed with each release, starting with 23-12-27 (check inside /stubs/64 directory).
-* If you have a non-NVIDIA GPU, you can use these files for IIDX and SDVX - place next to other DLL files (usually in modules directory).
-* If you have NVIDIA GPU with drivers installed, you should **not** use these stubs, as your system already has proper implementations (most likely in system32).
-
-These stubs will be updated over time, so if a newer version of a game fails to launch due to missing dependencies, please file a bug in the issue tracker. You'll probably see a Windows popup window saying the DLL failed to load due to a missing export.
-
-A few things to note when using spice-provided stubs:
-
-* **DO NOT** use the `-stubs` option for this. That option is completely unrelated to this and practically never needed.
-* **DO NOT** use `Inject DLL Hooks (-k)` for these DLLs either.
-* **DO NOT** place the stubs in your `system32`, because they will affect other games on your PC.
