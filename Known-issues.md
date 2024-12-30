@@ -209,7 +209,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
  * Busou Shinki is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
  * If you get a camera error, either plug in three compatible webcams, or get patched DLLs.
- * Mouse cursor disappears after boot screen. To fix this, update to spice2x `24-12-30` or newer, and enable Show Cursor option.
+ * Mouse cursor disappears after boot screen. To fix this, update to spice2x `24-12-30` or newer. Mouse cursor should show by default after the update; if it still doesn't show, use `Show Cursor` option.
 
 ### Chase Chase Jokers
 
@@ -243,6 +243,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
  * Graphics: no hooks are performed. This means: no windowed mode, no Spice overlay, no screenshots, and so on.
  * They seem to have a set of default debug key binds that always work; e.g., WASD for directional input. You'll need to map keys through spice that do not conflict with these, or use a controller.
+ * Game hides the mouse cursor by default. Spice will override this to show the cursor if no touch screen is connected. If you want to forcibly show the cursor, use `Show Cursor (-s)` option.
 
 ## SpiceCompanion
 
