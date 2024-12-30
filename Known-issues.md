@@ -243,7 +243,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
  * Graphics: no hooks are performed. This means: no windowed mode, no Spice overlay, no screenshots, and so on.
  * They seem to have a set of default debug key binds that always work; e.g., WASD for directional input. You'll need to map keys through spice that do not conflict with these, or use a controller.
- * Games hide the mouse cursor by default. Spice will override this to show the cursor if no touch screen is connected. If you want to forcibly show the cursor, use `Show Cursor (-s)` option.
+ * These games will try to hide the cursor by default, but spice will override this to show the cursor if no touch screen is connected. If you want to forcibly show the cursor, use `Show Cursor (-s)` option.
  * If you get an error like `"Initializing Microsoft Media Foundation failed."` install [Windows Media Feature Pack](https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a) and **reboot**.
 
 ## SpiceCompanion
