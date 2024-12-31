@@ -215,6 +215,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
  * Local EA server does not work for CCJ; it has been explicitly disabled.
  * CCJ is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
+ * Pressing Delete key occasionally breaks the game and causes I/O to stop working (seems to be a debug option). Recommended that you bind test button to some other key, or use a controller.
 
 ### Ongaku Paradise
 
