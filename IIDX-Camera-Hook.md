@@ -16,7 +16,7 @@ spice2x will attempt to automatically patch the game, so most DLLs should work, 
 * Most modern USB webcams should work, as long as it supports `YUY2` or `NV12` format.
 * Some software camera emulators will work, while others will not. Devices must show up in Windows Media Foundation in order for Spice to access them.
     * If you want to use your smartphone, try something like [Camo Studio](https://reincubate.com/camo/).
-    * [OBS Virtual Camera](https://obsproject.com/kb/virtual-camera-guide) can be hit or miss. See OBS Virtual Camera section below for details.
+    * [OBS Virtual Camera](https://obsproject.com/kb/virtual-camera-guide) can be hit or miss. See [OBS Virtual Camera section](#Getting OBS Virtual Camera to work) below for details.
 
 If your real / fake camera is not supported, look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead which uses another protocol (Spout).
 
