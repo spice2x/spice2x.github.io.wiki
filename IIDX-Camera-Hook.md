@@ -80,7 +80,7 @@ I:iidx:camhook: Camera 9   ID: \\?\swd#vcamdevapi#..........#{40568484-56a9-4865
 I:iidx:camhook: --------    End of cameras from MFEnumDeviceSources   --------
 ```
 
-if you don't see it, try restarting OBS as admin and click the `Start Virtual Camera` button. You may also need to follow their [troubleshooting guide](https://obsproject.com/kb/virtual-camera-troubleshooting) to register OBS DLLS again.
+if you don't see it, try restarting OBS as admin and click the `Start Virtual Camera` button. You may also need to follow their [troubleshooting guide](https://obsproject.com/kb/virtual-camera-troubleshooting) to register OBS DLLs again.
 
 If you still don't see it, try running the following in PowerShell:
 
