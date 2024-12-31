@@ -74,10 +74,10 @@ If you have Windows 11 version 22000 or higher, and the latest OBS version, OBS 
 
 ```
 I:iidx:camhook: MFEnumDeviceSources returned 1 device(s)
-[2024/12/31 01:35:42] I:iidx:camhook: -------- Listing all cameras from MFEnumDeviceSources --------
-[2024/12/31 01:35:42] I:iidx:camhook: Camera 0 Name: OBS Virtual Camera (Windows Virtual Camera)
-[2024/12/31 01:35:42] I:iidx:camhook: Camera 9   ID: \\?\swd#vcamdevapi#..........#{40568484-56a9-4865-b6cc-7a39f7d02837}\{fcebba03-9d13-4c13-9940-cc84fcd132d1}
-[2024/12/31 01:35:42] I:iidx:camhook: --------    End of cameras from MFEnumDeviceSources   --------
+I:iidx:camhook: -------- Listing all cameras from MFEnumDeviceSources --------
+I:iidx:camhook: Camera 0 Name: OBS Virtual Camera (Windows Virtual Camera)
+I:iidx:camhook: Camera 9   ID: \\?\swd#vcamdevapi#..........#{40568484-56a9-4865-b6cc-7a39f7d02837}\{fcebba03-9d13-4c13-9940-cc84fcd132d1}
+I:iidx:camhook: --------    End of cameras from MFEnumDeviceSources   --------
 ```
 
 if you don't see it, try restarting OBS as admin and click the `Start Virtual Camera` button. You may also need to follow their [troubleshooting guide](https://obsproject.com/kb/virtual-camera-troubleshooting).
