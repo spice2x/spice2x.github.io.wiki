@@ -210,6 +210,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * Busou Shinki is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
  * If you get a camera error, either plug in three compatible webcams, or get patched DLLs.
  * Mouse cursor disappears after boot screen. To fix this, update to spice2x `24-12-30` or newer. Mouse cursor should show by default after the update; if it still doesn't show, use `Show Cursor` option.
+ * Insert key is a hardcoded debug key bound to Test button - bind a different key to insert coins.
 
 ### Chase Chase Jokers
 
