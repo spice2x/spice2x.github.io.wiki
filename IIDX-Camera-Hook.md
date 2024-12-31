@@ -90,4 +90,7 @@ Get-CimInstance -Namespace root\cimv2 -ClassName Win32_PnPEntity | Where-Object 
 
 This should result in Windows Virtual Camera Device showing up, which is the device that OBS and spice will use. If it doesn't show up (and you're on Windows 11 version 22000+) then, well, we're not quite sure, since this doesn't seem to be documented anywhere by Microsoft or OBS...
 
+#### Developer details
+
+spice2x cam hook uses Windows MF (Media Foundation) API for enumerating and capturing webcams. OBS Virtual Camera uses the legacy DirectShow APIs, which is not compatible. It seems that the new Windows 11 virtual camera stack serves as a compatibility layer, but very little documentation exists.
 
