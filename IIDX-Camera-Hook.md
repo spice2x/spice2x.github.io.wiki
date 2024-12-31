@@ -84,7 +84,9 @@ if you don't see it, try restarting OBS as admin and click the `Start Virtual Ca
 
 If you still don't see it, try running the following in PowerShell:
 
-`Get-CimInstance -Namespace root\cimv2 -ClassName Win32_PnPEntity | Where-Object { $_.PNPDeviceID -match 'VCAMDEVAPI' } | Select-Object Name, Manufacturer, PNPDeviceID, Present`
+```powershell
+Get-CimInstance -Namespace root\cimv2 -ClassName Win32_PnPEntity | Where-Object { $_.PNPDeviceID -match 'VCAMDEVAPI' } | Select-Object Name, Manufacturer, PNPDeviceID, Present
+```
 
 This should result in Windows Virtual Camera Device showing up, which is the device that OBS and spice will use. If it doesn't show up (and you're on Windows 11 version 22000+) then it's probably a bug in Windows...
 
