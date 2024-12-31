@@ -16,7 +16,7 @@ spice2x will attempt to automatically patch the game, so most DLLs should work, 
 * Most modern USB webcams should work, as long as it supports `YUY2` or `NV12` format.
 * Some software camera emulators will work, while others will not. Devices must show up in Windows Media Foundation in order for Spice to access them.
     * If you want to use your smartphone, try something like [Camo Studio](https://reincubate.com/camo/).
-    * [OBS Virtual Camera](https://obsproject.com/kb/virtual-camera-guide) should also work, update to the latest OBS version (as of December 2024), though we have seen it work for some but not for others.
+    * [OBS Virtual Camera](https://obsproject.com/kb/virtual-camera-guide) can be hit or miss. See OBS Virtual Camera section below for details.
 
 If your real / fake camera is not supported, look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead which uses another protocol (Spout).
 
@@ -67,3 +67,25 @@ Also, be mindful of your privacy as the recorded video with your camera feed wil
 ### Turning on camera hook causes unstable monitor check / high CPU usage
 
 Cameras are always on while the game is running. Lower the resolution and refresh rate for your camera using the camera overlay. You really don't need anything higher than 720p.
+
+### Getting OBS Virtual Camera to work
+
+If you have Windows 11 version 22000 or higher, and the latest OBS version, OBS *should* show up as a device in spice. Check for messages like this in the log:
+
+```
+I:iidx:camhook: MFEnumDeviceSources returned 1 device(s)
+[2024/12/31 01:35:42] I:iidx:camhook: -------- Listing all cameras from MFEnumDeviceSources --------
+[2024/12/31 01:35:42] I:iidx:camhook: Camera 0 Name: OBS Virtual Camera (Windows Virtual Camera)
+[2024/12/31 01:35:42] I:iidx:camhook: Camera 9   ID: \\?\swd#vcamdevapi#..........#{40568484-56a9-4865-b6cc-7a39f7d02837}\{fcebba03-9d13-4c13-9940-cc84fcd132d1}
+[2024/12/31 01:35:42] I:iidx:camhook: --------    End of cameras from MFEnumDeviceSources   --------
+```
+
+if you don't see it, try restarting OBS as admin and click the `Start Virtual Camera` button. You may also need to follow their [troubleshooting guide](https://obsproject.com/kb/virtual-camera-troubleshooting).
+
+If you still don't see it, try running the following in PowerShell:
+
+`Get-CimInstance -Namespace root\cimv2 -ClassName Win32_PnPEntity | Where-Object { $_.PNPDeviceID -match 'VCAMDEVAPI' } | Select-Object Name, Manufacturer, PNPDeviceID, Present`
+
+This should result in Windows Virtual Camera Device showing up, which is the device that OBS and spice will use. If it doesn't show up (and you're on Windows 11 version 22000+) then it's probably a bug in Windows...
+
+
