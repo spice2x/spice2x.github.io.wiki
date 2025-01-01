@@ -18,9 +18,7 @@
     * If you were already using `Naive` button, try `Bind` button instead.
     * (`Bind` uses HID APIs and `Naive` uses `GetAsyncKeyState` - one may work better than the other depending on your keyboard)
  * If you're using input remapper like AutoHotKey, slidershim, UCR, glovePIE, joytokey, etc - make sure you're running them as admin in order to be bound in spice. Also, try both the `Bind` and `Naive` buttons when binding if one or the other doesn't register your remapped input.
- * While spice supports MIDI input, there have been many reported cases of things not working as expected (especially some e-drum kits). Most likely the raw input MIDI handling code in spice has some bugs causing incompatibility.
-    * As a result, at the moment, it is not recommended that you go out and buy an e-kit just to use with spice. Check with the community for known compatible MIDI devices or look into alternative tools.
-    * If you want to help us debug this, please see [Issue 252](https://github.com/spice2x/spice2x.github.io/issues/252)
+ * MIDI support seems to be almost completely broken. This is an issue in the original spicetools releases as well.
 
 ## Graphics
 
