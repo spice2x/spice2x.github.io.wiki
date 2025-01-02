@@ -105,6 +105,8 @@ The `peIdentifier` is then produced by concatinating the 3-character `gameCode` 
 
 For instance, if `gameCode = LDJ`, `TimeDateStamp = 0x64EF0FF5`, and `AddressOfEntryPoint = 0x1037754`, then `peIdentifier = LDJ-64ef0ff5_1037754`.
 
+We use the timestamp and the entry point offset as opposed to a file hash, since files can be pre-patched by other tools, and can have additional sections added (e.g., for translations).
+
 ## Example
 URL `https://spice2x.github.io/patches/` is available with:
  * `M32:J:B:A:2022102400` - see https://spice2x.github.io/patches/M32-634910da_15daec.json
