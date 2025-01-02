@@ -38,5 +38,6 @@ A few things to note when using spice-provided stubs:
 * **DO NOT** use the `-stubs` option for this. That option is completely unrelated to this and practically never needed.
 * **DO NOT** use `Inject DLL Hooks (-k)` for these DLLs either.
 * **DO NOT** place the stubs in your `system32`, because they will affect other games on your PC.
-* **DO NOT** use these stubs if you have an NVIDIA GPU!
+
+After you copy the stubs over and launch the game, if you get a popup dialog saying something could not be loaded, please file a bug so that the stubs can be updated.
 
