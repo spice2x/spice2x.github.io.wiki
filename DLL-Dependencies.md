@@ -3,7 +3,7 @@ These are prerequisites for most games supported by spice2x.
 ## Before you troubleshoot..
 
 > [!WARNING]  
-> **Please update to the latest spice2x beta version and try again.**
+> Please update to the latest spice2x beta version and try again.
 
 ## Windows dependencies
 
