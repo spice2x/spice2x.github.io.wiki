@@ -1,5 +1,9 @@
 These are prerequisites for most games supported by spice2x.
 
+## Before you troubleshoot..
+
+**Please update to the latest spice2x beta version and try again.**
+
 ## Windows dependencies
 
 Make sure you **reboot** after installing them, even if you're not prompted to do so. And yes, you don't just extract them, you have to actually install them.
