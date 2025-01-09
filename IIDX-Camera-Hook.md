@@ -48,7 +48,7 @@ One of the camera layout option in game is to only display the control deck. Thi
 ### What I see in Test Menu and in-game are completely different
 It's to be expected, the game just does that - namely, the displayed aspect ratio is different. Adjust aspect ratio and cropping options during the song in the camera overlay menu.
 
-### Camera options in test menu do not work
+### Camera options in test menu (green sliders) do not work
 This is by design. Use the camera control overlay instead.
 
 ### I have two cameras and they are in the wrong order (front and top cameras)
