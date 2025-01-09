@@ -246,8 +246,8 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
 ### FutureTomTom
 
- * You need a Kinect v1 hardware (Xbox 360 Kinect or Kinect for Windows, not Xbox One Kinect, not Azure Kinect) for the game to boot.
- * You also need to install Kinect v1.x SDK, Kinect Developer Tools, and DirectX SDK, otherwise the game will fail to launch.
+ * You need to install Kinect v1.x SDK, Kinect Developer Tools, and DirectX SDK, otherwise the game will fail to launch with DLL load error.
+ * Kinect v1 hardware (Xbox 360 Kinect or Kinect for Windows, not Xbox One Kinect, not Azure Kinect) for the game to be fully playable with video feed and motion sensing; however, it is not required.
 
 ## Unity-based Games
 
