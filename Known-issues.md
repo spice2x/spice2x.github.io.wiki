@@ -98,7 +98,7 @@ As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `
 
 Depending on your PC configuration, toggling these may result in vastly different performance characteristics. Generally, try to keep both of these on, and only turn them off if you observe graphical issues as described below:
 
-  * If you notice same game modes running at the wrong speed (e.g., MEGAMIX running at snail speed), try toggling them on/off. Exact combination depends on your setup.
+  * If you notice certain game modes running at the wrong speed (e.g., MEGAMIX running at snail speed), try toggling them on/off. Exact combination depends on your setup.
   * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE`.
         *  `... (nvd3dumx): (unknown): QueryOglResource`
         * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
