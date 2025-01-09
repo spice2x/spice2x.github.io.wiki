@@ -102,7 +102,7 @@ Generally, try to keep both of these on; turning them off may cause some modes t
 
 When you would need to turn the flag(s) off:
 
-  * If windowed mode crashes with the following signature when carding in, disable `SUBMONITOR_VSYNC_ENABLE`.
+  * If windowed mode crashes with the following signature when carding in, turn `SUBMONITOR_VSYNC_ENABLE` **off**.
       *  `... (nvd3dumx): (unknown): QueryOglResource`
       * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
   * If videos show up as black (menu themes or subscreen background videos) - try turning `USE_CUDA_VIDEO_PRESENTER` **off**. This is only a problem on AMD/Intel GPU; no issue with NVIDIA.  
