@@ -132,7 +132,7 @@ If you're on a low-end PC, you might want to try the following options:
 
 * `Disable Spice Overlay (-overlaydisable)`
 * `Disable All Spice Audio Hooks (-audiohookdisable)`
-* `Disable D3D9 Device Hook (-nod3d9devhook)` (will also disable a bunch of useful features as a side-effect, so don't do this except as last resort)
+* `Disable D3D9 Device Hook (-nod3d9devhook)` (will also disable a bunch of useful features as a side-effect, including at not limited to: overlays, subscreen overlay, touch screen emulation with mouse, screenshots; so don't do this except as last resort)
 
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
