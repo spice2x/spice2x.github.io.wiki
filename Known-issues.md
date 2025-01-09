@@ -96,13 +96,16 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 
 As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. They get loaded when you card into the game. Since they are sent by the server to your game, they must be toggled on the EA server; ask your server operator about how to change them.
 
-Depending on your PC configuration, toggling these may result in vastly different performance characteristics. Generally, try to keep both of these on, and only turn them off if you observe graphical issues as described below:
+Depending on your PC configuration, toggling these may result in vastly different performance characteristics.
 
-  * If you notice certain game modes running at the wrong speed (e.g., MEGAMIX running at snail speed), try toggling them on/off. Exact combination depends on your setup.
-  * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE`.
+Generally, try to keep both of these on; turning them off may cause some modes to run poorly (e.g., MEGAMIX mode may run super slow). O
+
+When you would need to turn the flag(s) off:
+
+  * If windowed mode crashes with the following signature when carding in, disable `SUBMONITOR_VSYNC_ENABLE`.
         *  `... (nvd3dumx): (unknown): QueryOglResource`
         * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
-  * If videos show up as black (menu themes or subscreen background videos) - try turning `USE_CUDA_VIDEO_PRESENTER` **off**. Only seems to affect Intel/AMD GPUs.
+  * If videos show up as black (menu themes or subscreen background videos) - try turning `USE_CUDA_VIDEO_PRESENTER` **off**. This is only a problem on AMD/Intel GPU; no issue with NVIDIA.  
 
 #### VM mode specific
 
