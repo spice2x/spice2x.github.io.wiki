@@ -92,7 +92,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
       * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, setting `loglevel` to `fatal`, and disable VBS and the hypervisor.
 
-#### Server-side, graphics settings
+#### Server-side graphics settings (SUBMONITOR_VSYNC_ENABLE and USE_CUDA_VIDEO_PRESENTER)
 
 As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. They get loaded when you card into the game. Since they are sent by the server to your game, they must be toggled on the EA server; ask your server operator about how to change them.
 
