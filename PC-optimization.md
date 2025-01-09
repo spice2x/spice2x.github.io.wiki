@@ -66,10 +66,10 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
   * Remember to set it back to the default if you want to share `log.txt` with others for troubleshooting.
 
 ## Windows
-* Add an exception to Windows Defender to avoid scanning the game files.
 * Disable [the hypervisor](https://learn.microsoft.com/en-us/troubleshoot/windows-client/application-management/virtualization-apps-not-work-with-hyper-v) and [VBS (Virtualization-Based Security)](https://www.tomshardware.com/how-to/disable-vbs-windows-11).
 * If you're looking for a good clean OS image - the same used on arcade cabinets - `Windows 10 IoT Enterprise LTSC` is recommended. Just be mindful, it's not Windows 10 IoT, it's not Windows 10 Enterprise, it's Windows 10 IoT Enterprise LTSC.
   * Contrary to popular belief, `IoT Enterprise` is a general-purpose OS with a full desktop environment, and is not too different from full version of Windows. (the non-Enterprise `IoT` SKU is different, however, as it lacks the desktop UI by default).
+* Also see *Background services* section below.
 
 ## On gaming laptops...
 
@@ -89,6 +89,23 @@ If you have no choice but to run on a laptop:
 * Try to run on an external monitor.
   * Display built into laptops tend to be more restrictive about what resolution and refresh rate combinations are supported, so connecting to an external monitor alleviates that.
   * Just make sure the right GPU is being used. Some laptops have weird restrictions on which GPU gets used for each HDMI/DisplayPort.
+
+## Background services
+
+If you are failing to keep a steady framerate, check for background services, especially ones that inhibit bursts of CPU usage.
+
+### Common offenders
+
+* Razer Synapse ([though Razer claims it's fixed in recent versions](https://insider.razer.com/razer-synapse-3-29/synapse-3-high-cpu-wmi-provider-service-43747)). Can also cause issues with audio.
+* Windows Defender (add directory exceptions to avoid scanning game data)
+* Windows Update (set quiet hours or temporarily turn on Do Not Disturb)
+* Various file-sharing software like OneDrive, Google Drive, DropBox
+* Oculus app / Meta Quest Link (including the background services that cannot be disabled except to uninstall)
+* In-game overlay: Discord, NVIDIA, Xbox GameDVR / Game Bar, etc
+
+### Uncommon offenders
+* OBS - usually doesn't affect game performance, but may cause spicecfg to launch very slowly
+* Other games that install kernel-level anti-cheat
 
 ## Game-specific
 
@@ -115,23 +132,6 @@ If you're on a low-end PC, you might want to try the following options:
 * `Disable Spice Overlay (-overlaydisable)`
 * `Disable All Spice Audio Hooks (-audiohookdisable)`
 * `Disable D3D9 Device Hook (-nod3d9devhook)` (will also disable a bunch of useful features as a side-effect, so don't do this except as last resort)
-
-## Background services
-
-If you are failing to keep a steady framerate, check for background services, especially ones that inhibit bursts of CPU usage.
-
-### Common offenders
-
-* Razer Synapse ([though Razer claims it's fixed in recent versions](https://insider.razer.com/razer-synapse-3-29/synapse-3-high-cpu-wmi-provider-service-43747)). Can also cause issues with audio.
-* Windows Defender (add directory exceptions to avoid scanning game data)
-* Windows Update (set quiet hours or temporarily turn on Do Not Disturb)
-* Various file-sharing software like OneDrive, Google Drive, DropBox
-* Oculus app / Meta Quest Link (including the background services that cannot be disabled except to uninstall)
-* In-game overlay: Discord, NVIDIA, Xbox GameDVR / Game Bar, etc
-
-### Uncommon offenders
-* OBS - usually doesn't affect game performance, but may cause spicecfg to launch very slowly
-* Other games that install kernel-level anti-cheat
 
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
