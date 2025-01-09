@@ -6,7 +6,7 @@ IIDX27 and up. Both LDJ and TDJ modes will work.
 
 ### DLL requirements
 
-Camera hook works differently from other I/O emulation - spice has to hijack frames and inject camera video into it, which requires patching the game. spice2x will attempt to automatically patch the game, so most DLLs should work, although with notable exceptions:
+Camera hook works differently from other I/O emulation - spice has to hijack frames and inject the webcam video feed into it, which requires patching the game. spice2x will attempt to automatically patch the game, so most DLLs should work, although with notable exceptions:
 
 * IIDX 30 003 does not support camera at all as the cameras are disabled on cabs. Get another DLL.
 * For IIDX 27, only the final datecode is supported out of the box, you'll need to find offsets on your own for older versions.
