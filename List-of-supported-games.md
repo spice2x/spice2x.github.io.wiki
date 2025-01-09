@@ -85,7 +85,7 @@
 
 ### Future Tom Tom
 
-✅
+✅ (Uses Kinect v1 camera for motion and video but playable without it)
 
 ### Love Plus
 
@@ -97,7 +97,7 @@
 
 ### DANCERUSH
 
-✅ (Touchscreen supported for dance floor)
+✅ (Touchscreen supported for dance floor, RealSense camera needed for DOWN movement, otherwise playable)
 
 ### Otoca D'or
 
