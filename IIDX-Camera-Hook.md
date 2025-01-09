@@ -94,3 +94,6 @@ This should result in Windows Virtual Camera Device showing up, which is the dev
 
 spice2x cam hook uses Windows MF (Media Foundation) API for enumerating and capturing webcams. OBS Virtual Camera uses the legacy DirectShow APIs, which is not compatible. It seems that the new Windows 11 virtual camera stack serves as a compatibility layer, but very little documentation exists.
 
+### Camera stuttering for no apparent reason
+
+Check for [TikTok Studio](https://www.hanselman.com/blog/webcam-randomly-pausing-in-obs-discord-and-websites-lsvcam-and-tiktok-studio) and uninstall it.
