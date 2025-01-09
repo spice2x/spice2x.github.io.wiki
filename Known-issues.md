@@ -19,7 +19,6 @@
     * If you were already using `Naive` button, try `Bind` button instead.
     * (`Bind` uses HID APIs and `Naive` uses `GetAsyncKeyState` - one may work better than the other depending on your keyboard)
  * If you're using input remapper like AutoHotKey, slidershim, joytokey, etc - make sure you're running them as admin in order to be bound in spice. Also, try both the `Bind` and `Naive` buttons when binding if one or the other doesn't register your remapped input.
- * MIDI drums - if you have issues with your drums dropping fast rolls, try changing `MIDI Note Input Algorithm (-midialgo)` to `v2_drum`, which disables note "holds" sent by your drum brain.
 
 ## Graphics
 
@@ -41,7 +40,7 @@
 ### Gitadora
 
  * Gitadora may seem like it's stuttering, notes not moving at a steady framerate - if you see this, turn off full screen optimizations for spice64.exe.
- * If your MIDI drums don't work, please see the section on this page under Input about compatibility.
+ * MIDI drums - if you have issues with your drums dropping fast rolls, try changing `MIDI Note Input Algorithm (-midialgo)` to `v2_drum`, which disables note "holds" sent by your drum brain.
 
 #### XG2 / XG3
 
