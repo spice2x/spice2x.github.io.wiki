@@ -96,4 +96,4 @@ spice2x cam hook uses Windows MF (Media Foundation) API for enumerating and capt
 
 ### Camera stuttering for no apparent reason
 
-Check for [TikTok Studio](https://www.hanselman.com/blog/webcam-randomly-pausing-in-obs-discord-and-websites-lsvcam-and-tiktok-studio) and uninstall it.
+Check for [TikTok LIVE Studio](https://www.hanselman.com/blog/webcam-randomly-pausing-in-obs-discord-and-websites-lsvcam-and-tiktok-studio) (LSVCam) and uninstall it.
