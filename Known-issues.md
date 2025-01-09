@@ -263,6 +263,7 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
  
  * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side.
  * On Windows and Android apps, multi-touch does not seem to work properly.
+ * As of 2025, the iOS app has been delisted from the App Store.
 
 ## Touch
 
