@@ -46,3 +46,6 @@ A few things to note when using spice-provided stubs:
 
 After you copy the stubs over and launch the game, if you get a popup dialog saying something could not be loaded, please file a bug so that the stubs can be updated.
 
+## Other dependencies
+
+FutureTomTom requires Kinect v1.0 SDK, Kinect v1.0 Developer Tools, and DirectX SDK. v2.0 will not work. v1.8 might work.
