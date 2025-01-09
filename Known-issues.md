@@ -91,7 +91,12 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
       * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, setting `loglevel` to `fatal`, and disable VBS and the hypervisor.
-
+  * As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. Depending on your PC configuration, toggling these may result in vastly different performance characteristics (e.g., MEGAMIX running at snail speed), although exactly *how* is yet unknown. Generally, try to keep these on, and only turn them off if you observe graphical issues.
+    * These are **server-side** flags, so they must be toggled on the EA server (commonly the "webui"). Ask your server operator about them.
+    * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE` on the server side. If you don't know how to do this, ask your server operator.
+        *  `... (nvd3dumx): (unknown): QueryOglResource`
+        * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
+    * If `USE_CUDA_VIDEO_PRESENTER` is on, and you're non-NVIDIA GPU, then background videos may not play (for themes or subscreen background) and instead show as black. Turn `USE_CUDA_VIDEO_PRESENTER` off.
 #### VM mode specific
 
  * VM mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
@@ -101,12 +106,6 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * For AMD/Intel GPUs, you must apply `Notes FPS Target` hex edit in a patcher to match the refresh rate. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
   * The PIN pad input (physical buttons, not touch screen) may not work in all menus. This is expected, as the real VM cab does not have a PIN pad, you're supposed to use the touch screen; it just happens to work in some places due to leftover code in the game DLLs.
   * For some users, `-sdvxnosub` might not work, and still launch the subscreen on the second window. [Issue 180](https://github.com/spice2x/spice2x.github.io/issues/180). As a workaround, apply "disable subscreen" hex edit from a patcher.
-  * As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. Depending on your PC configuration, toggling these may result in vastly different performance characteristics (e.g., MEGAMIX running at snail speed), although exactly *how* is yet unknown. Generally, try to keep these on, and only turn them off if you observe graphical issues.
-    * These are server-side flags, so they must be toggled on the EA server (commonly the "webui"). Ask your server operator about them.
-    * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE` on the server side. If you don't know how to do this, ask your server operator.
-        *  `... (nvd3dumx): (unknown): QueryOglResource`
-        * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
-    * If `USE_CUDA_VIDEO_PRESENTER` is on, and you're non-NVIDIA GPU, then background videos may not play (for themes or subscreen background) and instead show as black. Turn `USE_CUDA_VIDEO_PRESENTER` off.
   * Searching on the subscreen may result in fewer results when searching by Japanese (Hiragana) keyboard. Fix is in version `24-10-29`. Alternatively, change the `Language for non-Unicode programs` in Windows settings to Japanese (note: this is not the same as Windows language or regional setting, this is a very specific legacy setting that is buried).
  * AMD GPUs may see a crash after certain battle modes, such as Single Battle (crash on top of d3d9on12 module). Not enough data to determine exact configuration that causes this issue.
 
