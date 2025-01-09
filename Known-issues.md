@@ -91,13 +91,19 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
       * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, setting `loglevel` to `fatal`, and disable VBS and the hypervisor.
-  * As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. Depending on your PC configuration, toggling these may result in vastly different performance characteristics (e.g., MEGAMIX running at snail speed), although exactly *how* is yet unknown.
-    * Generally, try to keep both of these on, and only turn them off if you observe graphical issues as described below.
-    * These are **server-side** flags, so they must be toggled on the EA server (commonly the "webui"). Ask your server operator about them.
-    * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE`.
+
+#### Server-side, graphics settings
+
+As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER` **server-side** flags. They get loaded when you card into the game. Since they are sent by the server to your game, they must be toggled on the EA server; ask your server operator about how to change them.
+
+Depending on your PC configuration, toggling these may result in vastly different performance characteristics. Generally, try to keep both of these on, and only turn them off if you observe graphical issues as described below:
+
+  * If you notice same game modes running at the wrong speed (e.g., MEGAMIX running at snail speed), try toggling them on/off. Exact combination depends on your setup.
+  * If windowed mode crashes with the following signature when carding in, try disabling `SUBMONITOR_VSYNC_ENABLE`.
         *  `... (nvd3dumx): (unknown): QueryOglResource`
         * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
-    * If `USE_CUDA_VIDEO_PRESENTER` is on, and you're non-NVIDIA GPU, then background videos may not play (for themes or subscreen background) and instead show as black. Turn `USE_CUDA_VIDEO_PRESENTER` off.
+  * If videos show up as black (menu themes or subscreen background videos) - try turning `USE_CUDA_VIDEO_PRESENTER` **off**. Only seems to affect Intel/AMD GPUs.
+
 #### VM mode specific
 
  * VM mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
