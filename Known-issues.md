@@ -98,7 +98,7 @@ As of early 2024, game DLLs started to check for `SUBMONITOR_VSYNC_ENABLE` and `
 
 Depending on your PC configuration, toggling these may result in vastly different performance characteristics.
 
-Generally, try to keep both of these on; turning them off may cause some modes to run poorly (e.g., MEGAMIX mode may run super slow). O
+Generally, try to keep both of these on; turning them off may cause some modes to run poorly (e.g., MEGAMIX mode may run super slow).
 
 When you would need to turn the flag(s) off:
 
