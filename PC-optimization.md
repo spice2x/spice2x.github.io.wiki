@@ -114,6 +114,7 @@ If you are failing to keep a steady framerate, check for background services, es
   * You can accomplish this by going to the blue menu in song select and changing Camera Display Position to show the camera instead of the BGAs. If you don't have a camera, it'll just show a black box, saving you from a lot of CPU cycles.
   * You may also be able to find patches (hex edits) that disable video entirely.
 * LDJ patched to run at 120Hz tends to use less resources than TDJ.
+* If you get bad monitor check or unsteady framerate after enabling Cam Hook feature, turn down the camera resolution and framerate. See [the wiki page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook) for more details.
 
 ### Gitadora
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
