@@ -114,7 +114,24 @@ If you're on a low-end PC, you might want to try the following options:
 
 * `Disable Spice Overlay (-overlaydisable)`
 * `Disable All Spice Audio Hooks (-audiohookdisable)`
-* `Disable D3D9 Device Hook (-nod3d9devhook)` (will also disable a bunch of useful features as a side-effect)
+* `Disable D3D9 Device Hook (-nod3d9devhook)` (will also disable a bunch of useful features as a side-effect, so don't do this except as last resort)
+
+## Background services
+
+If you are failing to keep a steady framerate, check for background services, especially ones that inhibit bursts of CPU usage.
+
+### Common offenders
+
+* Razer Synapse ([though Razer claims it's fixed in recent versions](https://insider.razer.com/razer-synapse-3-29/synapse-3-high-cpu-wmi-provider-service-43747)). Can also cause issues with audio.
+* Windows Defender (add directory exceptions to avoid scanning game data)
+* Windows Update (set quiet hours or temporarily turn on Do Not Disturb)
+* Various file-sharing software like OneDrive, Google Drive, DropBox
+* Oculus app / Meta Quest Link (including the background services that cannot be disabled except to uninstall)
+* In-game overlay: Discord, NVIDIA, Xbox GameDVR / Game Bar, etc
+
+### Uncommon offenders
+* OBS - usually doesn't affect game performance, but may cause spicecfg to launch very slowly
+* Other games that install kernel-level anti-cheat
 
 ## Further reading / Reference
 This page is loosely based on https://iidx.org/infinitas_pc.
