@@ -273,11 +273,9 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
 
 ## Physical NFC Card Readers
 
-`HID Smartcard` option is intended for NFC readers with ACR112U chipset; it's coded to [their specifications](https://www.acs.com.hk/en/download-manual/419/API-ACR122U-2.04.pdf).
+`HID Smartcard` option is intended for NFC readers with ACR112U chipset; it's coded to [their specifications](https://www.acs.com.hk/en/download-manual/419/API-ACR122U-2.04.pdf). Official driver is [here](https://www.acs.com.hk/en/driver/3/acr122u-usb-nfc-reader/); however, Windows default driver is usually sufficient.
 
 The official ACR112U product line from ACS has been discontinued years ago. Most of them being sold today online are poor knock-offs of ACS ACR122U. Unfortunately, some of these knock-offs are unable to properly read FeliCa cards. Please only purchase from well known resellers.
-
-Official driver is [here](https://www.acs.com.hk/en/driver/3/acr122u-usb-nfc-reader/); however, Windows default driver is usually sufficient.
 
 If you have trouble finding a good ACR112U unit, you may instead want to look into DIY solutions based on cardIO HID protocol: https://rhythm-cons.wiki/other-hardware/card-readers/
 
