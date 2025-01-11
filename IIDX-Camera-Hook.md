@@ -13,7 +13,7 @@ Camera hook works differently from other I/O emulation - spice has to hijack fra
 
 ### Camera (webcam) requirements
 
-* Most modern USB webcams made in the last 15 years should work, as long as it supports `YUY2` or `NV12` format.
+* Most modern USB webcams made in the last 10 years should work, as long as it supports `YUY2` or `NV12` format.
 * Some software camera emulators will work, while others will not. Devices must show up in Windows Media Foundation in order for Spice to access them.
     * If you want to use your smartphone, try something like [Camo Studio](https://reincubate.com/camo/).
     * [OBS Virtual Camera](https://obsproject.com/kb/virtual-camera-guide) can be hit or miss. See [OBS Virtual Camera section](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook#getting-obs-virtual-camera-to-work) below for details.
