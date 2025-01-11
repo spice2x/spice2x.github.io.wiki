@@ -250,6 +250,10 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * You need to install Kinect v1.x SDK, Kinect Developer Tools, and DirectX SDK, otherwise the game will fail to launch with DLL load error.
  * Kinect v1 hardware (Xbox 360 Kinect or Kinect for Windows, not Xbox One Kinect, not Azure Kinect) is needed for the game to be fully playable with video feed and motion sensing; however, it is not required.
 
+### Winning Eleven 2012
+
+ * Path to the game must contain `KCK-001`; keep the folder name as-is (e.g., `KCK-001-2013040101`).
+
 ## Unity-based Games
 
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
