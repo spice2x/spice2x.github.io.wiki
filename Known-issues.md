@@ -19,6 +19,7 @@
     * If you were already using `Naive` button, try `Bind` button instead.
     * (`Bind` uses HID APIs and `Naive` uses `GetAsyncKeyState` - one may work better than the other depending on your keyboard)
  * If you're using input remapper like AutoHotKey, slidershim, joytokey, etc - make sure you're running them as admin in order to be bound in spice. Also, try both the `Bind` and `Naive` buttons when binding if one or the other doesn't register your remapped input.
+    * Some input remappers will not work, depending on what method they use (which Windows API they use). In order for injected input to be recognized by spice, it must flow through Raw Input API. Some applications are unable to do that.
 
 ## Graphics
 
