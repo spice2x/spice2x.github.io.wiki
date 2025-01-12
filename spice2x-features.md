@@ -98,7 +98,7 @@ See Image Resize section below.
 Toggles all of Spice Overlay on/off. You can also see the FPS counter widget, which contains the current FPS, time, and uptime (session timer).
 
 ## VR Control (no default shortcut)
-This is for -vr option in DANCERUSH.
+Removed in spice2x.
 
 ## Camera Control (no default shortcut)
 This is for TDJ camera hook in IIDX. Adjust various knobs for your webcam (brightness, focus, exposure, pan/tilt, etc). See [this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-TDJ-Camera-Hook-and-Play-Recording) for more details.
