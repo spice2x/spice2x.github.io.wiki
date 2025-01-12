@@ -121,15 +121,15 @@
 
 ### Busou Shinki: Armored Princess Battle Conductor
 
-✅
+⚠️ Unity game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues).
 
 ### Chase Chase Jokers
 
-✅
+⚠️ Unity game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues).
 
 ### QuizKnock STADIUM
 
-✅
+⚠️ Unity game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues).
 
 
 
