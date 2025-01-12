@@ -107,6 +107,10 @@
 
 ✅
 
+### Winning Eleven Arcade Championship 2012
+
+❓ (Some code exists but does not seem to be working)
+
 ### Silent Scope: Bone Eater
 
 ❌ [Doesn't work](https://github.com/spice2x/spice2x.github.io/issues/114)
