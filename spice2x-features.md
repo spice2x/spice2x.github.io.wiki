@@ -139,6 +139,10 @@ If you plug in a storage device (such as a thumb drive), spice will read the roo
 You can also use `Player 1 Card (-card0)` or `Player 2 Card (-card1)` options to set the card number.
 
 ## More card reader support
+
+> [!WARNING]  
+> ACR112U card readers are no longer recommended to purchase. Official product was discontinued years ago, and many cheap Chinese clones on Amazon and Alibaba are unable to properly read FeliCa cards. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#hid-smartcard-acr122u) for more details.
+
 Check the Advanced options tab for ICCA reader (NFC readers used on real cabinets connected over serial), CardIO (community HID standard), and HID Smartcard reader (ACR122U chipset only). There is support for BemaniTools5 API as well for card readers, as well as SpiceAPI-over-serial.
 
 # Options tab / Advanced options tab
