@@ -138,7 +138,7 @@ If you plug in a storage device (such as a thumb drive), spice will read the roo
 ## Overriding cards as command line parameters
 You can also use `Player 1 Card (-card0)` or `Player 2 Card (-card1)` options to set the card number.
 
-## More card reader support
+## NFC card readers
 
 > [!WARNING]  
 > ACR112U card readers are no longer recommended to purchase. Official product was discontinued years ago, and many cheap Chinese clones on Amazon and Alibaba are unable to properly read FeliCa cards. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#hid-smartcard-acr122u) for more details.
