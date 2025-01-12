@@ -258,7 +258,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
 ## Unity-based Games
 
-Spicetools was not initially designed to provide support for games based on the Unity engine. While few games are supported, many basic functionalities may be missing compared to support for other games.
+Spicetools was never designed to provide support for games based on the Unity engine. While few games are supported, many basic functionalities may be missing compared to support for other games.
 
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
  * Graphics: no hooks are performed. This means: no windowed mode, no Spice overlay, no screenshots, and so on.
