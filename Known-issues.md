@@ -184,6 +184,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * Nostalgia is picky about audio. If you see the boot screen trying to initialize audio & eventually the window automatically closing, try a different audio device. Onboard Realtek device usually works.
  * If you want to use a mouse to navigate menus, enable `Show Cursor & Touch Emulation (-c)`. If you want to use a touch screen, leave it off.
  * You may need to press Insert Card a few times for the card to be recognized ([Issue #219](https://github.com/spice2x/spice2x.github.io/issues/219)).
+ * If album jacket images don't show up, there is an issue with your EA server.
 
 ### Reflec Beat
 
