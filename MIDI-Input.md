@@ -18,6 +18,12 @@ Spice will also display the equivalent note names as well - Note #0 is C-1, note
 
 Things like piano keys and drum pads would typically have a corresponding note number. If you are unsure, consult the manual of your instrument.
 
+Each note has an on/off state (digital button state) and associated note velocity. Velocity will vary but only if your instrument is velocity-sensitive.
+
+#### CC
+
+CC stands for Continuous Control. These 
+
 ## MIDI in `Analog` tab
 
 CC and pitch bend up/down are supported for analog binding.
