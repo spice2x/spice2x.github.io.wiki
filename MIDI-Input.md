@@ -3,6 +3,14 @@
 
 ## MIDI concepts
 
+### MIDI channels
+MIDI is transmitted over a single channel. There are channels 1 through 16.
+
+When you plug in a MIDI instrument to your PC (through an adapter or over USB), typically, it will use **Channel 1**. For drum kits, it's very common for them to use **Channel 10**.
+
+## MIDI Notes
+
+
 ## MIDI in `Analog` tab
 
 CC and pitch bend up/down are supported for analog binding.
