@@ -100,7 +100,7 @@ For reference, 1/16th note at 200bpm is 75ms.
 If you want to test your MIDI device, bind them in spicecfg, and then go into the game's test menu and perform an I/O test. spicecfg doesn't poll your instrument the same way a real game engine does, so you'll see different behavior when doing things like fast rolls, velocity sensitive presses, etc.
 
 #### Velocity sensitivity
-Depending on how hard you press on a piano key, or how hard you press on a drum pad - velocity information can be sent over MIDI protocol.
+Depending on how hard you press on a piano key, or how hard you strike a drum pad - velocity information can be sent over MIDI protocol.
 
 There are some important things to note:
 
