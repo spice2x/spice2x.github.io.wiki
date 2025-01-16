@@ -93,7 +93,20 @@ If this value is smaller than the poll period (for 60Hz poll rate game, if this 
 
 For reference, 1/16th note at 200bpm is 75ms.
 
-## My MIDI device doesn't work properly
+### FAQ
+
+#### Edit dialog won't show any input
+Make sure the correct device and **MIDI channel** are selected - especially the channel number which can be reset.
+
+Double check the velocity threshold / threshold as well; the safe value to test is zero. The velocity value received is entirely dependent on your device.
+
+#### Velocity not high enough
+
+For example - no matter how hard you press, you can't get `Elegant` judge in the yellow zones in Nostalgia
+
+Spice currently doesn't have any way to adjust the velocity curve.... so you'll need to adjust the velocity setting in your equipment.
+
+#### My MIDI device doesn't work properly - how do I troubleshoot and report a bug?
 
 To view raw stream of MIDI data,
 
