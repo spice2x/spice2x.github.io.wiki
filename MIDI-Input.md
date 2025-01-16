@@ -148,3 +148,6 @@ So far it seems that both of these tools cannot properly inject keystrokes into 
 
 If you do find a tool that works, do share.
 
+#### Can I use software MIDI emulation?
+
+Yes! Try loopMIDI + VMPK on Windows, or rtpMIDI + various MIDI apps on iOS (Midi Wrench is a good one, MIDI Drum by InstaChord for sequencer)
