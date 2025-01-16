@@ -115,7 +115,7 @@ Nostalgia expects each key to have velocity value associated when pressed, rangi
 
 If you have velocity-sensitive keys, bind them to `Key 1` `Key 2` etc; spice will transmit velocity information when the game polls for input. With this, you need to press lightly in blue zones and harder in blue zones when playing recital mode to get *Elegant* judge.
 
-If you don't have velocity-sensitive keys, bind all of them to `Key 1 Medium`, `Key 2 Medium`, etc. This makes the I/O emulation to ignore the actual velocity and instead insert "medium" presses all the time, which satisfies both blue and yellow zones in recital mode.
+If you don't have velocity-sensitive keys, bind all of them to `Key 1 Medium`, `Key 2 Medium`, etc. This causes spice's I/O emulation to ignore the actual velocity and instead insert "medium" presses all the time, which satisfies both blue and yellow zones in recital mode.
 
 #### Edit dialog won't show any input
 Make sure the correct device and **MIDI channel** are selected - especially the channel number which can be reset.
