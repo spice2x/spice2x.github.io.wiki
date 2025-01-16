@@ -144,6 +144,9 @@ To view raw stream of MIDI data,
 
 If you want to report a bug, please attach the screenshot of the above, and explain which data corresponds to which action.
 
+#### Nothing shows up when I try to bind in `Analogs` tab
+After selecting the device, make sure you use your control (press on pedal, twist a knob, etc). **After** some data is received by spice, the controls will show up in the drop down.
+
 #### Your code sucks, can I use third party tools like Midikey2key or CoyoteMIDI?
 
 So far it seems that both of these tools cannot properly inject keystrokes into Windows raw input API, which spice uses.
