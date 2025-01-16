@@ -130,6 +130,8 @@ Spice currently doesn't have any way to adjust the velocity curve.... so you'll 
 
 #### My MIDI device doesn't work properly - how do I troubleshoot and report a bug?
 
+We hope that the latest series of updates in January of 2025 addresses most of the MIDI drum issues, but if you still have trouble, let us know.
+
 To view raw stream of MIDI data,
 
 1. open spicecfg.
