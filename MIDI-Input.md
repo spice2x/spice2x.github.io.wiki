@@ -91,7 +91,7 @@ v2 and v2_drum algorithms will hold every MIDI note for 20ms. This is intended t
 
 If this value is smaller than the poll period (for 60Hz poll rate game, if this is set to 16ms or less) then some input may straight up ignored by the game engine, because your input went ON and then OFF between the polls. If this value is too high, then multiple presses may coalesce (merge) into one long input, which means the game will pick up your first press but treat the rest as a *hold*.
 
-For reference, 1/16th note at 200bpm is 75ms.
+For reference, 1/16th notes at 200bpm are 75ms apart.
 
 ### FAQ
 
