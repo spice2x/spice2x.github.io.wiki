@@ -141,3 +141,10 @@ To view raw stream of MIDI data,
 7. bang on your MIDI drums
 
 If you want to report a bug, please attach the screenshot of the above, and explain which data corresponds to which action.
+
+#### Your code sucks, can I use third party tools like Midikey2key or CoyoteMIDI?
+
+So far it seems that both of these tools cannot properly inject keystrokes into Windows raw input API, which spice uses.
+
+If you do find a tool that works, do share.
+
