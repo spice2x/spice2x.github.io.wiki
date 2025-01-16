@@ -6,10 +6,17 @@
 ### MIDI channels
 MIDI is transmitted over a single channel. There are channels 1 through 16.
 
-When you plug in a MIDI instrument to your PC (through an adapter or over USB), typically, it will use **Channel 1**. For drum kits, it's very common for them to use **Channel 10**.
+When you plug in a MIDI instrument to your PC (through an adapter or over USB), typically, it will use **Channel 1**. For drum kits, it's very common for them to use **Channel 10**. However, it can vary; check the manual of your MIDI equipment.
 
-## MIDI Notes
+### Notes, CC, and Pitch Bend
+There are three types of controls that can be used as input:
 
+#### Notes
+Notes 0-127 correspond to a musical note.
+
+Spice will also display the equivalent note names as well - Note #0 is C-1, note #1 is C#-1, note #53 is F3, and so on.
+
+Things like piano keys and drum pads would typically have a corresponding note number. If you are unsure, consult the manual of your instrument.
 
 ## MIDI in `Analog` tab
 
