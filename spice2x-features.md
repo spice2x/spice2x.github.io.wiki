@@ -2,7 +2,8 @@ This page documents various features of spice2x, including new functionality add
 
 # General tips - PLEASE READ FIRST
 
-If you hover over the (?) icon in SpiceCfg - such as the ones on the left side of each menu item - a tooltip will show up and gives you a detailed explanation.
+* If you hover over the (?) icon in SpiceCfg - such as the ones on the left side of each menu item - a tooltip will show up and gives you a detailed explanation.
+* ctrl + click various input widgets (like sliders) and you'll be able to enter values using your keyboard.
 
 # Input tabs (Buttons, Analogs)
 
@@ -242,6 +243,12 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 `Discord Rich Presence` - when enabled, allows Discord to detect the running game and set as your current activity (Now playing). Remember that this is a per-game setting, so you must enable it for every game you want Discord to detect. App ID can be overridden using `Discord RPC AppID Override (-discordappid)` option.
 
 # Misc. information
+
+## Disabling I/O hooks
+* If you specify the DLL via -exec option, I/O and game specific hooks are disabled.
+    * e.g., `spice64.exe -exec bm2dx.dll`
+    * If you still need to enable things selectively, you can specify `-io` or the game force enable hook (e.g., `-iidx`).
+    * There are also other options such as `-devicehookdisable` which may be needed.
 
 ## Bonus features for games
 
