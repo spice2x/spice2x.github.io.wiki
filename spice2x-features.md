@@ -17,7 +17,7 @@ This page documents various features of spice2x, including new functionality add
   * Additionally, if you have software simulating keyboard strokes (e.g., AutoHotKey, SliderShim, joy2key, etc) then Naive will pick it up, while Bind will not. Just make sure that the software generating the simulated keystrokes is running as administrator, as Spice always run as admin, and it's required to be at the same privilege level.
 * You can bind multiple buttons for the same input. At the bottom of the UI, there is page navigation (Page 0), you just move to a different page and bind more controls.
 * Check `Bind Many` at the bottom of this page to bind multiple things in a row, instead of click on Bind over and over.
-* Press Edit after binding a button for more options, such as inverting the button press to a release.
+* Press Edit after binding a button for more options, such as inverting the button press to a release, MIDI sensitivity, etc.
 
 ### Buttons-as-analog
 
