@@ -246,13 +246,14 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 
 ## Disabling I/O hooks
 * If you specify the DLL via -exec option, I/O and game specific hooks are disabled.
-    * e.g., `spice64.exe -exec bm2dx.dll`
+    * e.g., `spice64.exe -exec bm2dx.dll -modules modules`
     * If you still need to enable things selectively, you can specify `-io` or the game force enable hook (e.g., `-iidx`).
     * There are also other options such as `-devicehookdisable` which may be needed.
 
 ## Bonus features for games
 
 * These games that are not normally touch games can be played with a touch screen: DANCERUSH, Jubeat.
+* IIDX LDJ and DANCERUSH have subscreens displaying LED.
 
 ## Config files
 
