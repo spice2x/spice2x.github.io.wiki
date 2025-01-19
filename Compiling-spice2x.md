@@ -2,6 +2,8 @@
 
 Use Docker scripts included with source (`build_docker.sh` / `build_docker.bat`). The Docker image is based on Arch. This is the method used to produce release packages.
 
+If you notice that the Docker method stopped compiling, please file a bug. Occasionally the images on Docker repository get updated and break the build.
+
 ### Arch
 
 See `README.md` included in the source file for more details on compiling on Arch Linux.
