@@ -156,7 +156,7 @@ You can map multiple pads to a single button. Just press the `<` `>` buttons you
 #### OK then why the hell does spicecfg have separate options for Hi-Hat, Hi-Hat Closed, and Hi-Hat Half-Open?
 Because these were added in 2018, and then ability to map multiple bindings was added later.
 
-Now the Closed and Half-Open variants can't be removed because people are using it and we don't want to break them.
+Now the Closed and Half-Open variants can't be removed because people are using it and we don't want to break them. If you're a new user, you can just ignore them.
 
 #### Your code sucks, can I use third party tools like Midikey2key or CoyoteMIDI?
 
