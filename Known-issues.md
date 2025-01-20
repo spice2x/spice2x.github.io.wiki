@@ -199,8 +199,13 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
 ### Jubeat
 
- * Jubeat is unique in that it's the only OpenGL game. Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
- * The game **always** launches in windowed mode. For best experience, rotate your desktop to portrait before launching the game, set to the correct desired resolution, and consider setting the task bar to auto-hide.
+ * Jubeat is unique in that it's the only OpenGL game.
+    * Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
+    * The game **always** launches in windowed mode.
+    * The recommended set up is the following. This way, you can have an experience close to full screen.
+        1. Rotate desktop 90 degrees to portrait mode
+        1. Set resolution to 1366x768
+        1. If playing on touch screen, move task bar to the top of screen, and set to auto-hide
  * If you put the game in a top-level directory (e.g., `c:\jubeat\`) then the game crashes with EXCEPTION_STACK_OVERFLOW. To fix this, move the game folder one level deeper (e.g., `c:\foobar\jubeat\`)
 
 ### Popn
