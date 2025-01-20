@@ -150,6 +150,9 @@ After selecting the device, make sure you use your control (press on pedal, twis
 #### My device doesn't show up at all
 It's possible for another application to open exclusive access to your MIDI device. Close other applications before opening spicecfg/spice/spice64.
 
+#### My pads have multiple trigger zones
+You can map multiple pads to a single button. Just press the `<` `>` buttons you see at the bottom left to move to a different page, and map it there. Now you have multiple triggers assigned to the same buton.
+
 #### Your code sucks, can I use third party tools like Midikey2key or CoyoteMIDI?
 
 So far it seems that both of these tools cannot properly inject keystrokes into Windows raw input API, which spice uses.
