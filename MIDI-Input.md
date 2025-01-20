@@ -74,7 +74,6 @@ CC and pitch bend up/down are supported for analog binding.
 1. Except in very rare circumstances, you should leave `Deadzone` in 0.
 1. Check `Invert Axis` as needed.
 
-
 ## MIDI Algorithms
 
 There are three algorithms:
@@ -128,22 +127,6 @@ For example - no matter how hard you press, you can't get `Elegant` judge in the
 
 Spice currently doesn't have any way to adjust the velocity curve.... so you'll need to adjust the velocity setting in your equipment.
 
-#### My MIDI device doesn't work properly - how do I troubleshoot and report a bug?
-
-We hope that the latest series of updates in January of 2025 addresses most of the MIDI drum issues, but if you still have trouble, let us know.
-
-To view raw stream of MIDI data,
-
-1. open spicecfg.
-2. click on Overlay tab
-3. at the bottom, check `Enable Overlay in Config`
-4. press F9 (Toggle Control hotkey)
-5. expand `RawInput`
-6. click on `MIDI Control` button
-7. bang on your MIDI drums
-
-If you want to report a bug, please attach the screenshot of the above, and explain which data corresponds to which action.
-
 #### Nothing shows up when I try to bind in `Analogs` tab
 After selecting the device, make sure you use your control (press on pedal, twist a knob, etc). **After** some data is received by spice, the controls will show up in the drop down.
 
@@ -167,3 +150,19 @@ If you do find a tool that works, do share.
 #### Can I use software MIDI emulation or MIDI-over-network / BlueTooth?
 
 Yes! Try loopMIDI + VMPK on Windows, or rtpMIDI + various MIDI apps on iOS (Midi Wrench is a good one, MIDI Drum by InstaChord for sequencer). Your latency will be terrible though.
+
+#### My MIDI device doesn't work properly - how do I troubleshoot and report a bug?
+
+We hope that the latest series of updates in January of 2025 addresses most of the MIDI drum issues, but if you still have trouble, let us know.
+
+To view raw stream of MIDI data,
+
+1. open spicecfg.
+2. click on Overlay tab
+3. at the bottom, check `Enable Overlay in Config`
+4. press F9 (Toggle Control hotkey)
+5. expand `RawInput`
+6. click on `MIDI Control` button
+7. bang on your MIDI drums
+
+If you want to report a bug, please attach the screenshot of the above, and explain which data corresponds to which action.
