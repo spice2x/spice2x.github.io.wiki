@@ -206,7 +206,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
         1. Rotate desktop 90 degrees to portrait mode
         1. Set resolution to 768x1366
         1. If playing on touch screen, move task bar to the top of screen
-        1. Set taks bar to auto-hide
+        1. Set task bar to auto-hide
  * If you put the game in a top-level directory (e.g., `c:\jubeat\`) then the game crashes with EXCEPTION_STACK_OVERFLOW. To fix this, move the game folder one level deeper (e.g., `c:\foobar\jubeat\`)
 
 ### Popn
