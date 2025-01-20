@@ -151,7 +151,7 @@ After selecting the device, make sure you use your control (press on pedal, twis
 It's possible for another application to open exclusive access to your MIDI device. Close other applications before opening spicecfg/spice/spice64.
 
 #### My pads have multiple trigger zones
-You can map multiple pads to a single button. Just press the `<` `>` buttons you see at the bottom left to move to a different page, and map it there. Now you have multiple triggers assigned to the same buton.
+You can map multiple pads to a single button. Just press the `<` `>` buttons you see at the bottom left to move to a different page, and map it there. Now you have multiple triggers assigned to the same button.
 
 #### Your code sucks, can I use third party tools like Midikey2key or CoyoteMIDI?
 
