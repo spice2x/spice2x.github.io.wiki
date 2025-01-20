@@ -151,7 +151,7 @@ If you do find a tool that works, do share.
 
 Yes! Try loopMIDI + VMPK on Windows, or rtpMIDI + various MIDI apps on iOS (Midi Wrench is a good one, MIDI Drum by InstaChord for sequencer). Your latency will be terrible though.
 
-#### My MIDI device doesn't work properly - how do I troubleshoot and report a bug?
+#### I went through this page but my MIDI device still doesn't work properly - how do I troubleshoot and report a bug?
 
 We hope that the latest series of updates in January of 2025 addresses most of the MIDI drum issues, but if you still have trouble, let us know.
 
