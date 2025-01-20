@@ -26,7 +26,7 @@ To reduce desyncs, frame drops, and stuttering:
   * Arcade cabinets run with similar configurations where CPUs are held at maximum frequency; some of these games depend on this aspect to keep a steady framerate. IIDX, SDVX, and Nostalgia are known to be heavily affected by this.
   * Make sure you turn it back to normal profile when done playing.
   * Instead of setting an entire profile, you could also edit an existing profile and change `Minimum processor state` and `Maximum processor state` to 100%. Be aware that depending on your PC, your CPUs may hit a thermal or current limit by doing this.
-* If you have a hybrid processor (heterogeneous configuration with E-Cores and P-Cores) - use Process Efficiency Class (`-processefficiency`) to run the games on the P-cores.
+* If you have a hybrid processor (E-Cores + P-Cores configuration, such as Intel 11th gen, 12th gen, and so on) - use Process Efficiency Class (`-processefficiency`) to run the games on the P-cores.
   * You can also use a custom affinity mask with Process Affinity (`-processaffinity`). You can use [this tool](https://bitsum.com/tools/cpu-affinity-calculator/) to calculate the mask if you are unsure what to do.
 * Process Priority (`-processpriority`) can help but it's recommended that you just leave it to the default, which sets it to high priority.
 
