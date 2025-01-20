@@ -201,7 +201,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
  * Jubeat is unique in that it's the only OpenGL game.
     * Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
-    * The game **always** launches in windowed mode.
+    * The game **always** launches in a window without any decorations.
     * The recommended set up is the following. This way, you can have an experience close to full screen.
         1. Rotate desktop 90 degrees to portrait mode
         1. Set resolution to 768x1366
