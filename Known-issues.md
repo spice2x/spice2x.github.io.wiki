@@ -136,6 +136,7 @@ When you would need to turn the flag(s) off:
     * IIDX 27 and above: use `-iidxcamhook` option [described on this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook), should work for most webcams
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
  * If you try to run older games (iidx26 and below) with `-iidxtdj` the game will fail to boot with USB I/O error, because TDJ didn't exist then. Simply omit the flag when running older games.
+ * iidx18 (RA) is only partially supported; card reader is not fully implemented.
  * iidx24 and below (ezusb I/O) does not accept Insert Coin due to incomplete I/O emulation. Use the Service button instead. (Not an issue on iidx25+).
  * iidx25 and above requires SSE4.2 instruction set. If your CPU is too old, you will not be able to run the game, it will crash with `EXCEPTION_ILLEGAL_INSTRUCTION`. Patches exist that may help you boot the game without some features.
  * iidx31 and above requires AVX2 instruction set. If your CPU is too old, you will not be able to run the game, it will crash with `EXCEPTION_ILLEGAL_INSTRUCTION`.
