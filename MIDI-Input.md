@@ -92,7 +92,7 @@ If this value is smaller than the poll period (for 60Hz poll rate game, if this 
 
 For reference, 1/16th notes at 200bpm are 75ms apart.
 
-### FAQ
+## FAQ
 
 #### Testing things out
 
