@@ -66,7 +66,6 @@
     * You may need to *unregister* the DLLs when you want to run older DDR versions, as incompatibility across versions may lead to a crash. (`regsvr32 /u ...`)
 
 ### SDVX
- * On laptops - especially ones with hybrid iGPU+dGPU configuration - seem to have a **lot** of trouble correctly launching recent EG versions. This includes: window launching on the wrong monitor, failing to launch at correct resolution and/or refresh rate, or just failing to launch completely. The main issue seems to be that the game uses Windows and NVIDIA APIs to determine monitor state, but ends up with wrong information on hybrid GPU configurations. There is no fix or workaround at the moment, other than playing in windowed mode (YMMV), or just switching to a desktop PC. [Issue 117](https://github.com/spice2x/spice2x.github.io/issues/117)
 
 #### Booth
  * sdvx1 (BOOTH) has some audio issues ([Issue #186](https://github.com/spice2x/spice2x.github.io/issues/186)) and very minor graphical glitches on Windows10/11. Try Win7, or just use btools for this which might work better.
@@ -85,6 +84,9 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * then you got the bad HH data from a certain site. You need to get better prop files. Ask where you got your data.
 
 #### EG
+ * On laptops - especially ones with hybrid iGPU+dGPU configuration - seem to have a **lot** of trouble correctly launching recent EG versions. This includes: window launching on the wrong monitor, failing to launch at correct resolution and/or refresh rate, or just failing to launch completely. The main issue seems to be that the game uses Windows and NVIDIA APIs to determine monitor state, but ends up with wrong information on hybrid GPU configurations. There is no fix or workaround at the moment, other than playing in windowed mode (YMMV), or just switching to a desktop PC. [Issue 117](https://github.com/spice2x/spice2x.github.io/issues/117)
+ * On many AMD GPUs, lasers may not render correctly. This is due to bugs in AMD's DX9 implementation. spice2x will automatically enable dx9on12 option in these situations.
+    * However, there are some corner cases where it wouldn't turn on (e.g., if you had left over NVIDIA GPU drivers on your system, or if you downloaded random NVIDIA DLLs and placed them next to the game for some reason). In this case, you can set `DirectX 9 on 12 (-dx9on12)` option to 1.
  * EG may launch at wrong refresh rate when using the auto-rotate option. If that happens, try specifying `-graphics-force-refresh` - and if that still doesn't work, try setting `-dx9on12` to DX12on9. Note that, depending on your GPU, 9on12 may result in poor performance - or maybe better performance, it depends.
  * For EG, running on AMD GPUs (to be precise, non-NVIDIA GPUs) will need a few workarounds, due to the game taking dependency on NVIDIA SDK:
     * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you can use the stub DLLs included in the release package, starting with version `2023-12-27` and up. Look in the /stubs/64 folder.
