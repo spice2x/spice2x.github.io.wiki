@@ -1,0 +1,43 @@
+## Touch screen monitors
+
+Here is a list of small-ish (20"-27") touch screen monitors and their sample rate (poll time) measured with [mouserate application](https://www.softpedia.com/get/System/System-Miscellaneous/Mouse-Rate-Checker.shtml#:~:text=Mouse%20Rate%20Checker%20is%20a%20lightweight%20piece%20of,are%20using%20tools%20or%20games%20with%20high-frame%20rates.).
+
+### Dell S2240T
+
+* 2013 Manufacturing Date: (Unknown month) 200Hz
+* 2014 Manufacturing Date:
+  * May: 200Hz
+  * September: 180Hz
+* 2015 Manufacturing Date:
+  * February: 200Hz
+  * March: 200Hz
+  * September: 200Hz
+* Late 2016 Manufacturing Date: 140Hz
+* Early 2017 Manufacturing Date: 180Hz
+* Mid 2017 Manufacturing Date: 140Hz
+* February 2018 Manufacturing Date: 180Hz
+
+### Dell S2340T (S2340Tt)
+
+* Oct 2012 Manufacturing Date: 180Hz
+
+### Dell P2314T
+
+* November 2015 Manufacturing Date: 60Hz
+
+### Dell P2418HT
+
+* May 2018 Manufacturing Date: 60Hz
+
+### Iiyama T2336MSC
+
+* Revision B1: 180Hz
+
+### Philips 242B9T
+
+* August 2021: 130Hz
+
+### ViewSonic TD2223 / TD2423 / TD2423D (IR touch monitor)
+
+* 83Hz, as confirmed by ViewSonic sales/support rep over email.
+
