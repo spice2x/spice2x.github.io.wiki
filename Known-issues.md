@@ -83,6 +83,9 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * ...
     * then you got the bad HH data from a certain site. You need to get better prop files. Ask where you got your data.
 
+#### VW
+ * If your game freezes after carding in, make sure `dx9on12` / `9on12` options are OFF. VW causes 9on12 layer to crash or hang during certain screen transitions.
+
 #### EG
  * On laptops - especially ones with hybrid iGPU+dGPU configuration - seem to have a **lot** of trouble correctly launching recent EG versions. This includes: window launching on the wrong monitor, failing to launch at correct resolution and/or refresh rate, or just failing to launch completely. The main issue seems to be that the game uses Windows and NVIDIA APIs to determine monitor state, but ends up with wrong information on hybrid GPU configurations. There is no fix or workaround at the moment, other than playing in windowed mode (YMMV), or just switching to a desktop PC. [Issue 117](https://github.com/spice2x/spice2x.github.io/issues/117)
  * On many AMD GPUs, lasers may not render correctly. This is due to bugs in AMD's DX9 implementation. spice2x will automatically enable dx9on12 option in these situations and automatically fix the issue.
