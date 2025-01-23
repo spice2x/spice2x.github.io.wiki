@@ -1,4 +1,3 @@
-
 ### spice2x
 * [spice2x features](https://github.com/spice2x/spice2x.github.io/wiki/spice2x-features)
 * [List of supported games](https://github.com/spice2x/spice2x.github.io/wiki/List-of-supported-games)
