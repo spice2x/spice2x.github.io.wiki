@@ -1,10 +1,10 @@
-## Recommended touch screen monitors
+## Data points for touch screen monitors
 
 (This page is combination of info from other sites)
 
 Measured measured with [mouserate application](https://www.softpedia.com/get/System/System-Miscellaneous/Mouse-Rate-Checker.shtml#:~:text=Mouse%20Rate%20Checker%20is%20a%20lightweight%20piece%20of,are%20using%20tools%20or%20games%20with%20high-frame%20rates.).
 
-If you have data point, please file a doc bug.
+If you have new data point, please file a doc bug.
 
 For games like beatstream and reflec beat, you want something close to 200Hz.
 
