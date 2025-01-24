@@ -215,7 +215,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
         1. Set resolution to 768x1366 or 768x1360
         1. If playing on touch screen, move task bar to the top of screen
         1. Set task bar to auto-hide
- * If you put the game in a top-level directory (e.g., `c:\jubeat\`) then the game crashes with EXCEPTION_STACK_OVERFLOW. To fix this, move the game folder one level deeper (e.g., `c:\foobar\jubeat\`)
+ * If you put the game in a top-level directory (e.g., `c:\jubeat\`) then the game crashes, sometimes quietly without any errors, or sometimes with EXCEPTION_STACK_OVERFLOW. To fix this, move the game folder one level deeper (e.g., `c:\foobar\jubeat\`)
 
 ### Popn
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
