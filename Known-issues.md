@@ -245,10 +245,6 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * CCJ is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
  * Pressing Delete key occasionally breaks the game and causes I/O to stop working (seems to be a debug option). Recommended that you bind test button to some other key, or use a controller.
 
-### Ongaku Paradise
-
- * Crash after boot screen, before title screen, showing the following message: `Assertion failed!` (contents may vary). Update to the latest build for a fix. [Issue 48](https://github.com/spice2x/spice2x.github.io/issues/48).
-
 ### Otoca Doll
 
  * If you get a camera error, disable / unplug all webcams on your PC, including any VR headsets.
