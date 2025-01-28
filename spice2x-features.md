@@ -68,6 +68,7 @@ The following games have subscreen overlays with touch:
 The following game also has a subscreen overlay (not interactive):
 
 * IIDX LDJ - shows the LED segmented display (aka the LED ticker).
+* DANCERUSH - shows dance floor LED pattern.
 
 ## I/O window (F2)
 
