@@ -1,9 +1,9 @@
 ### FAQ
  * [Known Issues (FAQ)](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues)
+* [List of supported games](https://github.com/spice2x/spice2x.github.io/wiki/List-of-supported-games)
 
 ### spice2x
 * [spice2x features](https://github.com/spice2x/spice2x.github.io/wiki/spice2x-features)
-* [List of supported games](https://github.com/spice2x/spice2x.github.io/wiki/List-of-supported-games)
 * [IIDX Camera Hook](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook)
 * [IIDX Play Recording](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Play-Recording)
 * [MIDI Input](https://github.com/spice2x/spice2x.github.io/wiki/MIDI-Input)
