@@ -7,10 +7,10 @@ Measured measured with [mouserate application](https://www.softpedia.com/get/Sys
 If you have new data point, please file a doc bug.
 
 > [!TIP]
-> **For IIDX / SDVX subscreen**, you can get touch monitors that are much cheaper than the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen).
+> For games like **beatstream and reflec beat**, you want something close to 200Hz.
 
 > [!TIP]
-> For games like **beatstream and reflec beat**, you want something close to 200Hz.
+> **For IIDX / SDVX subscreen**, you can get touch monitors that are much cheaper instead of the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
 
 ### Dell S2240T
 
