@@ -1,10 +1,4 @@
-## Data points of touch screen monitors for touch-based rhythm games
-
-(This page is combination of info from other sites)
-
-Measured measured with [mouserate application](https://www.softpedia.com/get/System/System-Miscellaneous/Mouse-Rate-Checker.shtml#:~:text=Mouse%20Rate%20Checker%20is%20a%20lightweight%20piece%20of,are%20using%20tools%20or%20games%20with%20high-frame%20rates.).
-
-If you have new data point, please file a doc bug.
+## Touch screens in supported games
 
 > [!TIP]
 > For games like **beatstream and reflec beat**, you want something close to 200Hz.
@@ -17,11 +11,19 @@ RB cabs use an IR grid; spice will translate Windows touch input into IR grid in
 RB requires you to do upward flick motions, which can be difficult on capacitive touch screens. The game engine expects a long & quick touch motion, and on capacitive touch it'll often fail to register as flicks.
 
 ### BeatStream, Nostalgia
-
+These cabs have 32" capacitive touch screens, although they're perfectly playable on smaller ones.
 
 ### For IIDX / SDVX subscreen
 
 You can get touch monitors that are much cheaper and smaller instead of the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
+
+## Data points of touch screen monitors for touch-based rhythm games
+
+(This page is combination of info from other sites)
+
+Measured measured with [mouserate application](https://www.softpedia.com/get/System/System-Miscellaneous/Mouse-Rate-Checker.shtml#:~:text=Mouse%20Rate%20Checker%20is%20a%20lightweight%20piece%20of,are%20using%20tools%20or%20games%20with%20high-frame%20rates.).
+
+If you have new data point, please file a doc bug.
 
 ### Dell S2240T
 
