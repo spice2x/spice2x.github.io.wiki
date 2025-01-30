@@ -4,7 +4,7 @@
 > For games like **beatstream and reflec beat**, you want something close to 200Hz.
 
 ### Reflec Beat
-While RB cabs technically use a 27" monitor, the visible (touchable) area is only about 21 inches (54cm diagonal).
+While RB cabs technically use a 27" monitor, the visible gameplay area is only about 21 inches (54cm diagonal).
 
 RB cabs use an IR grid; spice will translate Windows touch input into IR grid input. Since the game engine still uses IR grid logic, you may observe phantom touches, as explained on [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#reflec-beat).
 
