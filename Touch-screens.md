@@ -1,7 +1,9 @@
 ## Touch screens in supported games
 
 ### Reflec Beat
-While RB cabs technically use a 27" monitor, the visible gameplay area is only about 21 inches (54cm diagonal). You can the combination of `Screen Resize` feature and `RB Scale Touch Input (-rbscaletouch)` to achieve this.
+While RB cabs technically use a 27" monitor, the visible gameplay area is only about 21 inches (54cm diagonal).
+
+You can the combination of `Screen Resize` feature and `RB Scale Touch Input (-rbscaletouch)` to achieve this. Do note that the screen resolution varies depending on the version (Reflesia is 768x1280, Volzza 2 is 1080p) so you may need to use `Screen Resize Config Path (-resizecfgpath)` to store version-specific scaling options.
 
 While the game is playable on smaller screens, at some point the touch targets will be too small, so you want at least 15" or so.
 
@@ -11,6 +13,11 @@ RB requires you to do upward flick motions, which can be difficult on capacitive
 
 ### BeatStream, Nostalgia
 These cabs have 32" capacitive touch screens, although they're perfectly playable on smaller ones.
+
+### Jubeat
+Jubeat cabs are **not** touch screens, rather 16 physical buttons.  However, spice will let you play the game with touch screen. 
+
+Cab monitor is about 26-27 inches, and each acrylic button is 65mm x 65mm.
 
 ### For IIDX / SDVX subscreen
 
