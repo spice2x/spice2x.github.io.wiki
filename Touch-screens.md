@@ -19,6 +19,13 @@ Jubeat cabs are **not** touch screens, rather 16 physical buttons.  However, spi
 
 Cab monitor is about 26-27 inches, and each acrylic button is 65mm x 65mm. The game is still perfectly playable on smaller screens.
 
+### DANCERUSH
+
+DANCERUSH cabs use a giant IR grid for the dance floor.
+
+spice will let you use Windows touch input devices. Touch screens work, but you probably want a large IR grid.
+
+
 ### For IIDX / SDVX subscreen
 
 You can get touch monitors that are much cheaper and smaller instead of the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
