@@ -9,8 +9,19 @@ If you have new data point, please file a doc bug.
 > [!TIP]
 > For games like **beatstream and reflec beat**, you want something close to 200Hz.
 
-> [!TIP]
-> **For IIDX / SDVX subscreen**, you can get touch monitors that are much cheaper and smaller instead of the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
+### Reflec Beat
+While RB cabs technically use a 27" monitor, the visible (touchable) area is only about 21 inches (54cm diagonal).
+
+RB cabs use an IR grid; spice will translate Windows touch input into IR grid input. Since the game engine still uses IR grid logic, you may observe phantom touches, as explained on [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#reflec-beat).
+
+RB requires you to do upward flick motions, which can be difficult on capacitive touch screens. The game engine expects a long & quick touch motion, and on capacitive touch it'll often fail to register as flicks.
+
+### BeatStream, Nostalgia
+
+
+### For IIDX / SDVX subscreen
+
+You can get touch monitors that are much cheaper and smaller instead of the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
 
 ### Dell S2240T
 
