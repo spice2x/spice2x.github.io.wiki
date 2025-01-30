@@ -25,6 +25,8 @@ DANCERUSH cabs use a giant IR grid for the dance floor.
 
 spice will let you use Windows touch input devices. Touch screens work, but you probably want a large IR grid.
 
+JUMP motions just require no foot input, but DOWN requires a compatible motion camera which spice does not hook.
+
 ### For IIDX / SDVX subscreen
 
 You can get touch monitors that are much cheaper and smaller instead of the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
