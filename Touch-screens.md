@@ -1,4 +1,4 @@
-## Data points for touch screen monitors
+## Data points of touch screen monitors for touch-based rhythm games
 
 (This page is combination of info from other sites)
 
