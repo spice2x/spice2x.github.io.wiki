@@ -10,7 +10,7 @@ If your monitor is larger than 21", you can use the combination of `Screen Resiz
 
 The game is playable on smaller screens, but at some point the touch targets will be too small, so you want at least 15" or so.
 
-RB requires you to do upward flick motions, which can be difficult on capacitive touch screens. The game engine expects a long & quick touch motion, and on capacitive touch it'll often fail to register as flicks.
+RB requires you to do upward flick motions, which can be difficult on capacitive touch screens. The game engine expects a long & quick swipe motion, and on capacitive touch it'll often fail to register as flicks.
 
 ### BeatStream, Nostalgia
 These cabs have 32" capacitive touch screens, although they're perfectly playable on smaller ones.
