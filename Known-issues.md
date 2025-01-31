@@ -331,3 +331,4 @@ Really old games do not support FeliCa card numbers, instead they expect all car
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
  * Builds of spice2x `24-11-20` and older ship with ifs_layeredfs built in, but it's an old and slightly broken version. As of `24-12-06`, the build-in plugin is completely removed.
     * In either case, download a newer version from [ifs_layeredfs](https://github.com/mon/ifs_layeredfs) and add it as a DLL hook (`-k`).
+ * Riva Tuner Statistics Server (RTSS) / MSI Afterburner is known to cause mystery crashes during boot on some PCs.
