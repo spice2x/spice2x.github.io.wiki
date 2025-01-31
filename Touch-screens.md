@@ -16,7 +16,7 @@ RB requires you to do upward flick motions, which can be difficult on capacitive
 These cabs have 32" capacitive touch screens, although they're perfectly playable on smaller ones.
 
 ### Jubeat
-Jubeat cabs are **not** touch screens, rather 16 physical buttons.  However, spice will let you play the game with a touch screen.
+Jubeat cabs are **not** touch screens, rather 16 physical buttons.  However, spice will let you play the game with a touch screen by translating touches into button presses.
 
 Cab monitor is about 26-27 inches, and each acrylic button is 65mm x 65mm. The game is still perfectly playable on smaller screens.
 
