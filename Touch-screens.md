@@ -30,7 +30,7 @@ JUMP motions just require no foot input, but DOWN requires a compatible motion c
 
 ### For IIDX / SDVX subscreen
 
-You can get touch monitors that are much cheaper and smaller instead of the ones listed here - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
+You can get touch monitors that are much cheaper and smaller instead of the ones listed below - see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for more information.
 
 ## Data points of touch screen monitors for touch-based rhythm games
 
@@ -82,3 +82,9 @@ If you have new data point, please file a doc bug.
 
 * 83Hz, as confirmed by ViewSonic sales/support rep over email.
 
+(As you can notice, monitors made 10+ years ago around the time Windows 8 was released, they had 160Hz+. Newer monitors are usually designed for commercial Point of Sale systems and do not have high refresh rates)
+
+## IR touch overlays
+
+Xintai touch is often recommended by the community. If you have specific models and their poll rates, file a doc bug.
+ 
