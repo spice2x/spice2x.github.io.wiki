@@ -14,7 +14,7 @@ You may need to set "Default Format" to the correct sample rate in Windows audio
 
 ### WASAPI exclusive mode
 
-IIDX25-30 (LDJ), SDVX (nemsys cabinets), Gitadora, FutureTomTom, etc. Used by most newer games. Only allows one audio stream at a time (i.e., the game takes over all of audio)
+IIDX25-30 (LDJ), SDVX (nemsys cabinets), Gitadora, etc. Used by most newer games. Only allows one audio stream at a time (i.e., the game takes over all of audio)
 
 Some games using WASAPI exclusive mode can be patched (DLL hex edit) to use shared mode instead - but not all games.
 
@@ -96,6 +96,10 @@ You'll most likely want to apply the 2 channel audio patch by setting `-2ch` opt
 ## Popn
 
 All versions of Popn use DirectSound.
+
+## FutureTomTom
+
+Uses Exclusive WASAPI.
 
 # Spice audio hook
 
