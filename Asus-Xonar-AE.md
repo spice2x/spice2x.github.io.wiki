@@ -129,5 +129,18 @@ For native ASIO supported games (newer IIDX and SDVX) this shouldn't happen - ma
 
 For other games, like Gitadora, etc - this is normal, this card is not good for exclusive / shared WASAPI. Use another card for them.
 
+## Incomplete driver installation
+
+If you can't get the device to work in IIDX, or if the driver's ASIO context menu doesn't work, the driver may have been installed incorrectly. This seems to happen very often on Windows 11 especially.
+
+Try the following sequence:
+
+1. Uninstall `ASUS XONAR AE AUDIO DEVICE` from Settings
+1. Reboot Windows
+1. Run the Xonar installer
+1. Reboot Windows
+1. Reboot Windows (again!!)
+
+... and now it hopefully works.
 
 
