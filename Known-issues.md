@@ -59,6 +59,7 @@
 
  * DDR is known to crash when you change window decoration (borderless window) - option has been disabled in the UI.
  * Game may crash if running in windowed mode & focus is taken away while the game is booting.
+ * 99% of unknown crashes are due to missing DirectX dependencies and codecs. Follow [this page](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) here (even if you're not getting an explicit message saying your dependencies are missing, those steps will help)
  * **If your game crashes on boot, if videos don't play in the menu, if game crashes during attract / demo loop / tutorial, or if some songs cause the game to freeze, make sure you registered the all codecs in the `com` folder.** Run a command prompt window as admin, navigate to the `com` directory, and use `regsvr32` for each file:
     * `regsvr32 xactengine2_10.dll`
     * `regsvr32 k-clvsd.dll` (if the file exists)
