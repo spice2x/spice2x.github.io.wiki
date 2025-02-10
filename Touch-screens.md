@@ -20,6 +20,8 @@ Jubeat cabs are **not** touch screens, rather 16 physical buttons.  However, spi
 
 Cab monitor is about 26-27 inches, and each acrylic button is 65mm x 65mm. The game is still perfectly playable on smaller screens.
 
+`JB Legacy Touch Targets (-jubeatlegacytouch)` option can be used to change the behavior when the gaps between buttons are touched. By default (when the legacy option is off), touching the gaps will be ignored. When the option is turned on (legacy mode is on), gaps will be divided evenly and register as a button press. For large monitors (22" and higher) leave the option off to prevent mistouches, but for smaller touch monitors (19" and lower) use the legacy option to avoid "dropped" inputs.
+
 ### DANCERUSH
 
 DANCERUSH cabs use a giant IR grid for the dance floor.
