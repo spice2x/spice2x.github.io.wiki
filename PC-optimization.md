@@ -54,7 +54,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 * For games with shared audio (DirectSound or WASAPI Shared Mode) - try `Low Latency Shared Audio` option to reduce latency. See [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#audio-latency-reduction-for-dsound-and-shared-mode-wasapi) for more details.
 * For IIDX 24 and below, try [hypersonik](https://github.com/decafcode/hypersonik). 
 * For pop'n music, [popnhax](https://github.com/CrazyRedMachine/popnhax), which has various options for adjusting audio/visual offset.
-* Don't run audio over HDMI or DisplayPort as they may add significant latency. Some games are incompatible with this unless patched.
+* Don't run audio over HDMI or DisplayPort as they may add significant latency and/or be the source of desyncs.
 * Using optical out (SPDIF) port from audio cards usually results in higher latency than analog output.
 
 ## Memory and disk
