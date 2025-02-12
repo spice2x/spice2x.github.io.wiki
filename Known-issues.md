@@ -1,7 +1,7 @@
 # BEFORE YOU START TROUBLESHOOTING...
 
 > [!CAUTION]
-> Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed first! Otherwise you're wasting your time.
+> Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed first and use the latest build of spice2x! Otherwise you're wasting your time.
 
 ## General
 
