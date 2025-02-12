@@ -1,3 +1,7 @@
+# BEFORE YOU START TROUBLESHOOTING
+
+Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed.
+
 ## General
 
  * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
