@@ -154,7 +154,7 @@ Yes! Try loopMIDI + VMPK on Windows, or rtpMIDI + various MIDI apps on iOS (Midi
 #### If my controller supports MIDI and HID, which should I use?
 Nostroller, for example, supports MIDI / HID / keyboard / controller modes.
 
-If possible, avoid MIDI. The MIDI protocol is ancient and splits chords into multiple MIDI messages, which is not ideal for playing games. If possible, use the HID mode.
+If possible, avoid MIDI. The MIDI protocol is ancient and always splits chords into multiple MIDI messages, which is not ideal for playing games. Instead, prefer to use the HID mode.
 
 #### I went through this page but my MIDI device still doesn't work properly - how do I troubleshoot and report a bug?
 
