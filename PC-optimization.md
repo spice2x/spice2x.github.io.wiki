@@ -52,8 +52,6 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 ## Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
 * For games with shared audio (DirectSound or WASAPI Shared Mode) - try `Low Latency Shared Audio` option to reduce latency. See [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#audio-latency-reduction-for-dsound-and-shared-mode-wasapi) for more details.
-* For IIDX 24 and below, try [hypersonik](https://github.com/decafcode/hypersonik). 
-* For pop'n music, [popnhax](https://github.com/CrazyRedMachine/popnhax), which has various options for adjusting audio/visual offset.
 * Don't run audio over HDMI or DisplayPort as they may add significant latency and/or be the source of desyncs.
 * Using optical out (SPDIF) port from audio cards usually results in higher latency than analog output.
 
@@ -114,6 +112,7 @@ If you are failing to keep a steady framerate, check for background services, es
 * If you have an underpowered PC & experience stutters while playing, you could try disabling the video.
   * You can accomplish this by going to the blue menu in song select and changing Camera Display Position to show the camera instead of the BGAs. If you don't have a camera, it'll just show a black box, saving you from a lot of CPU cycles.
   * You may also be able to find patches (hex edits) that disable video entirely.
+* For iidx24 and below, try [hypersonik](https://github.com/decafcode/hypersonik). 
 * For iidx27-29, LDJ patched to run at 120Hz tends to use less resources than TDJ. iidx30 is a mix of both, depending on DLL type. For iidx31+, not a huge difference between LDJ and TDJ.
 * If you get bad monitor check or unsteady framerate after enabling Cam Hook feature, turn down the camera resolution and framerate. See [the wiki page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook) for more details.
 
@@ -133,6 +132,7 @@ If you are failing to keep a steady framerate, check for background services, es
 
 ### pop'n music
 * Strongly recommended that you try `Low Latency Shared Audio` option for lower audio latency.
+* Try [popnhax](https://github.com/CrazyRedMachine/popnhax), which has various options for adjusting audio/visual offset. Ensure that your server allows this mod.
 
 ## Turning off optional Spice features
 
