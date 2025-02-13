@@ -126,6 +126,13 @@ If you are failing to keep a steady framerate, check for background services, es
     * It's often solved by turning on XMP in BIOS, if it isn't on already.
     * Turning off VBS helps a lot as well, just make sure it's *actually* disabled and not just setting some registry keys someone on reddit told you to do. (open Task Manager and look for `Secure System`)
 * There are some EA server-side flags that can be toggled that may affect client-side graphics performance (`SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER`). See [SDVX known issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#sdvx).
+* If you're using shared mode patch, strongly recommended that you try `Low Latency Shared Audio` option.
+
+### Nostalgia
+* Strongly recommended that you try `Low Latency Shared Audio` option for lower audio latency.
+
+### pop'n music
+* Strongly recommended that you try `Low Latency Shared Audio` option for lower audio latency.
 
 ## Turning off optional Spice features
 
