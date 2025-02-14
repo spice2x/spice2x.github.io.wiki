@@ -195,10 +195,9 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * Same touch polling issue may be present in Nostalgia - see Beatstream section for a workaround. Fortunately, since you only need to navigate menus with the touch screen, you can just use a mouse instead.
  * Nostalgia is picky about audio. If you see the boot screen trying to initialize audio & eventually the window automatically closing, try a different audio device. Onboard Realtek device usually works.
  * If you want to use a mouse to navigate menus, enable `Show Cursor & Touch Emulation (-c)`. If you want to use a touch screen, leave it off.
- * You may need to press Insert Card a few times for the card to be recognized ([Issue #219](https://github.com/spice2x/spice2x.github.io/issues/219)).
  * If album jacket images don't show up, there is an issue with your EA server.
  * Piano keys used for Nostalgia are velocity-sensitive. If you have velocity-sensitive MIDI piano, [read this section](https://github.com/spice2x/spice2x.github.io/wiki/MIDI-Input#nostalgia-key-binding). If you are using anything else, bind your buttons to `Key n Medium` so that every press registers as a medium press, which counts as both soft and hard press.
- * Game crashes if you click with a mouse or touch a touch screen while it's booting up.
+ * Game may crash if you touch a touch screen while it's booting up.
 
 ### Reflec Beat
 
