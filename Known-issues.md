@@ -130,12 +130,8 @@ When you would need to turn the flag(s) off:
 
  * VM mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
  * VM mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or try using `SDVX Subscreen Disable` option.
- * VM mode may launch at 120Hz, but the notes scroll at 60Hz.
-    * For NVIDIA GPUs, a fix is automatically applied starting with `spice2x-2023-12-23`. If you still run into issues, you can also try `NVAPI Block (-nonvapi)` option, available in `spice2x-2023-12-30`, and apply the FPS hex edits as if you have an AMD GPU.
-    * For AMD/Intel GPUs, you must apply `Notes FPS Target` hex edit in a patcher to match the refresh rate. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
+ * On non-NVIDIA GPUs, VM mode may launch at 120Hz, but the notes scroll at 60Hz. As a workaround, apply `Notes FPS Target` patch in a patcher to match the refresh rate. [Issue 107](https://github.com/spice2x/spice2x.github.io/issues/107)
   * The PIN pad input (physical buttons, not touch screen) may not work in all menus. This is expected, as the real VM cab does not have a PIN pad, you're supposed to use the touch screen; it just happens to work in some places due to leftover code in the game DLLs.
-  * For some users, `-sdvxnosub` might not work, and still launch the subscreen on the second window. [Issue 180](https://github.com/spice2x/spice2x.github.io/issues/180). As a workaround, apply "disable subscreen" hex edit from a patcher.
-  * Searching on the subscreen may result in fewer results when searching by Japanese (Hiragana) keyboard. Fix is in version `24-10-29`. Alternatively, change the `Language for non-Unicode programs` in Windows settings to Japanese (note: this is not the same as Windows language or regional setting, this is a very specific legacy setting that is buried).
  * AMD GPUs may see a crash after certain battle modes, such as Single Battle (crash on top of d3d9on12 module). Not enough data to determine exact configuration that causes this issue.
 
 #### Physical touchscreen for subscreen
@@ -225,7 +221,6 @@ This section only applies to TDJ mode, and not to LDJ mode.
         1. Set resolution to 768x1366 or 768x1360
         1. If playing on touch screen, move task bar to the top of screen
         1. Set task bar to auto-hide
- * If you put the game in a top-level directory (e.g., `c:\jubeat\`) then the game crashes, sometimes quietly without any errors, or sometimes with EXCEPTION_STACK_OVERFLOW. To fix this, move the game folder one level deeper (e.g., `c:\foobar\jubeat\`)
 
 ### Popn
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
