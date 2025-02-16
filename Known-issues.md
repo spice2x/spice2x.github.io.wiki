@@ -111,7 +111,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
       * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, setting `loglevel` to `fatal`, and disable VBS and the hypervisor.
   * Game crashes with `W:BM2D: CreateLayer() 指定したレイヤーは存在しません <name of missing texture>`, and then later with `EXCEPTION_ACCESS_VIOLATION`.
-    * This means a texture file is missing. You have bad / incomplete data.
+    * You have bad / incomplete data. Usually, it means a texture file is missing. In some cases, it may be caused by mismatched DLLs as well.
 
 #### Server-side graphics settings (SUBMONITOR_VSYNC_ENABLE and USE_CUDA_VIDEO_PRESENTER)
 
