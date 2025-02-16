@@ -4,7 +4,7 @@
 > Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed first and [use the latest build of spice2x](https://github.com/spice2x/spice2x.github.io/releases)! Otherwise you're wasting your time.
 
 ## General
-
+ * When you open a log.txt, you'll want to reopen it with `SHIFT-JIS` encoding to properly show Japanese text. How you do this depend on your text editor.
  * Some anti-virus software may (incorrectly) flag the binaries as malware. If you have concerns, you are free to inspect the included source files and compile on your own.
  * Windows XP is unfortunately no longer supported - see [here](https://github.com/spice2x/spice2x.github.io/wiki/Compiling-spice2x#compiling-for-winxp) for details.
     * You'll see a popup message saying `The procedure entry point GetTickCount64 cloud not be located in the dynamic link library KERNEL32.dll` if you attempt to load on XP.
@@ -110,8 +110,8 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
       * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, setting `loglevel` to `fatal`, and disable VBS and the hypervisor.
-  * Game crashes with `W:BM2D: CreateLayer() 指定したレイヤーは存在しません touch_effect`
-    * You have bad / incomplete data.
+  * Game crashes with `W:BM2D: CreateLayer() 指定したレイヤーは存在しません <name of missing texture>`, and then later with `EXCEPTION_ACCESS_VIOLATION`.
+    * This means a texture file is missing. You have bad / incomplete data.
 
 #### Server-side graphics settings (SUBMONITOR_VSYNC_ENABLE and USE_CUDA_VIDEO_PRESENTER)
 
