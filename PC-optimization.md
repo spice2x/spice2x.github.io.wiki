@@ -95,8 +95,9 @@ If you are failing to keep a steady framerate, check for background services, es
 
 ### Common offenders
 
-* Windows Defender (add directory exceptions to avoid scanning game data)
-* Windows Update (set quiet hours or temporarily turn on Do Not Disturb)
+* Check Windows Event Viewer (System and Application channels) for:
+    * Windows Defender (add directory exceptions to avoid scanning game data)
+    * Windows Update (set quiet hours or temporarily turn on Do Not Disturb)
 * Various file-sharing software like OneDrive, Google Drive, DropBox
 * In-game overlay: Discord, NVIDIA, Xbox GameDVR / Game Bar, etc
 
