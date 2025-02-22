@@ -121,12 +121,13 @@ Depending on your PC configuration, toggling these may result in vastly differen
 
 Generally, try to keep both of these on; turning them off may cause some modes to run poorly (e.g., MEGAMIX mode may run super slow).
 
-When you would need to turn the flag(s) off:
+When you would need to toggle flag(s) :
 
   * If windowed mode crashes with the following signature when carding in, turn `SUBMONITOR_VSYNC_ENABLE` **off**.
       *  `... (nvd3dumx): (unknown): QueryOglResource`
       * If dx9on12 is active (on AMD/Intel GPUs), it may crash on top of `... (d3d9on12)` instead.
   * If videos show up as black (menu themes or subscreen background videos) - try turning `USE_CUDA_VIDEO_PRESENTER` **off**. This is only a problem on AMD/Intel GPU; no issue with NVIDIA.  
+  * If fullscreen runs at expected FPS (60 or 120) but windowed mode doesn't (weird FPS like 40 or 90) then try changing `SUBMONITOR_VSYNC_ENABLE` to see if it improves it.
 
 #### VM mode specific
 
