@@ -92,6 +92,8 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 ```
  * ...
     * then you got the bad HH data from a certain site. You need to get better prop files. Ask where you got your data.
+ * If your game crashes when you switch regions (changing `<spec>J</spec>` to A or K) - this happens because your game data is Japanese region. You need special graphics files before switching to A or K region.
+    * You'll likely see this message: `W:BM2D: CreateLayer() 指定したレイヤーは存在しません shutter2`
 
 #### VW
  * If your game freezes after carding in, make sure `dx9on12` / `9on12` options are OFF. VW causes 9on12 layer to crash or hang during certain screen transitions.
