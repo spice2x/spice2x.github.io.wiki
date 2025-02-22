@@ -92,7 +92,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 ```
  * ...
     * then you got the bad HH data from a certain site. You need to get better prop files. Ask where you got your data.
- * If your game crashes when you switch regions (changing `<spec>J</spec>` to A or K) - this happens because your game data is Japanese region, so you're missing graphics files needed to display the translated UI.
+ * If your game crashes when you switch regions (changing `<spec>J</spec>` to A or K), it means you have the Japanese region data and therefore missing the region graphic files.
     * You'll likely see this message: `W:BM2D: CreateLayer() 指定したレイヤーは存在しません shutter2`
 
 #### VW
