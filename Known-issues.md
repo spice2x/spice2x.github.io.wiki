@@ -4,7 +4,7 @@
 > Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed first and [use the latest build of spice2x](https://github.com/spice2x/spice2x.github.io/releases)! Otherwise you're wasting your time.
 
 > [!CAUTION]
-> If you have Riva Tuner (RTSS) or MSI AfterBurner please shut both of them down before running spice, otherwise your game may crash or hang.
+> If you have Rivatuner (RTSS) or MSI Afterburner, please shut both of them down before running spice, otherwise your game may crash or hang.
 
 ## General
  * When you open a log.txt, you'll want to reopen it with `SHIFT-JIS` encoding to properly show Japanese text. How you do this depend on your text editor.
