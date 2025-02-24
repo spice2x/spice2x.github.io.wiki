@@ -19,7 +19,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
  * x86: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x86-RefreshPkg.msu 
  * x64: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x64-RefreshPkg.msu 
 
-## NVIDIA dependencies
+## NVIDIA dependencies (for Intel/AMD GPUs)
 
 Some games rely on DLLs provided by NVIDIA drivers. To name a few:
 
