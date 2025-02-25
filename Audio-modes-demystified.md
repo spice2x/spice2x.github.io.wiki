@@ -103,7 +103,7 @@ Uses Exclusive WASAPI.
 
 # Spice audio hook
 
-## Audio latency reduction for DSound and Shared Mode WASAPI
+## Low latency audio mode for DSound and Shared Mode WASAPI
 
 Use `Low Latency Shared Audio` option (`-lowlatencysharedaudio`) to reduce latency. If your audio device supports it, it can lower the round-trip latency from a typical 10ms down to 2-3ms, which is enough for most people to notice.
 
