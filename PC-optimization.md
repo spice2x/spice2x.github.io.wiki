@@ -104,6 +104,7 @@ If you are failing to keep a steady framerate, check for background services, es
 * Windows Defender (add directory exceptions to avoid scanning game data)
 * Various file-sharing software like OneDrive, Google Drive, DropBox
 * In-game overlay: Discord, NVIDIA, Xbox GameDVR / Game Bar, etc
+* RivaTuner Statistics Server (RTSS), MSI Afterburner - occasionally known to cause mystery crashes as well
 
 ### Uncommon offenders
 * OBS - usually doesn't affect game performance, but may cause spicecfg to launch very slowly
