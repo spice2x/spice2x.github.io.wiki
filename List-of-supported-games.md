@@ -27,7 +27,7 @@
 
 ### beatmania IIDX
 
-⚠️ 18 RA: partial support (game boots & is playable, but [no card reader](https://github.com/spice2x/spice2x.github.io/issues/121))
+⚠️ 18 RA: partial support (game boots & is playable on most PCs, not booting on some PCs, [no card reader](https://github.com/spice2x/spice2x.github.io/issues/121))
 
 ✅ 19 Lincle: not well tested but should work
 
