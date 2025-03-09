@@ -14,7 +14,9 @@ You may need to set "Default Format" to the correct sample rate in Windows audio
 
 ### WASAPI exclusive mode
 
-IIDX25-30 (LDJ), SDVX (nemsys cabinets), Gitadora, etc. Used by most newer games. Only allows one audio stream at a time (i.e., the game takes over all of audio, preventing other games and applications from using it)
+IIDX25-30 (LDJ), SDVX (nemsys cabinets), Gitadora, etc. Used by most newer games.
+
+`Exclusive` here means it only allows one audio stream at a time (i.e., the game takes over all of audio, preventing other games and applications from using it).
 
 Some games using WASAPI exclusive mode can be patched (DLL hex edit) to use shared mode instead - but not all games.
 
