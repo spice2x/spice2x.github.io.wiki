@@ -159,6 +159,8 @@ Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL),
 
 Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO.
 
+### Exclusive WASAPI -> ASIO conversion
+
 Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following:
 
 1. Ensure the game is outputting to WASAPI Exclusive
@@ -182,6 +184,10 @@ If you're *not* getting this, it means you didn't set up the game to output WASA
 For example, this technique can be used with IIDX 25-26 to output shared WASAPI audio. The game would output as exclusive WASAPI, spice converts that to ASIO and pipes to FlexASIO, and FlexASIO converts to shared WASAPI. (Consult FlexASIO documentation on how to accomplish this).
 
 Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add a bit of latency.  
+
+### Exclusive WASAPI -> waveout conversion
+
+Please don't bother with `-audiobackend waveout` option. It doesn't really work and even if it did, it's not practical.
 
 ## Volume change prevention
 
