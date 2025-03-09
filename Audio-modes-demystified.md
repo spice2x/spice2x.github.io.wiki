@@ -30,10 +30,11 @@ Lowest latency. Requires special audio device to support ASIO, at specific forma
 
 Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
-So far, only IIDX and SDVX have native support for ASIO. By default, the games look for a specific sound card in the registry, [Asus Xonar AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE), which is what the arcade cabs use.
+So far, only IIDX and SDVX have native support for ASIO. By default, the games look for a specific sound card in the registry, [Asus Xonar AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE), which is what the arcade cabs use - read that page if you have the card.
 
 Alternatively, you can try to convince the game to use your ASIO-compatible device:
 
+1. First, make sure your ASIO device is compatible with the game. Read the game-specific section below.
 1. Open `regedit`
 1. Browse to `HKEY_LOCAL_MACHINE\SOFTWARE\ASIO` and expand.
 1. Take a note of the exact string under `ASIO` - e.g., `Realtek ASIO`
