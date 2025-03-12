@@ -1,1 +1,1 @@
-This wiki is explicitly **not** meant to be a tutorial or a troubleshooting guide for setting up data. Please look elsewhere for those.
+This wiki is explicitly **not** meant to be a tutorial for setting up data. Please look elsewhere for those.
