@@ -47,7 +47,7 @@ A few things to note when using spice-provided stubs:
 
 After you copy the stubs over and launch the game, if you get a popup dialog saying something could not be loaded, please file a bug so that the stubs can be updated.
 
-## Other dependencies
+## Other game-specific dependencies
 
 ### FutureTomTom 
 
