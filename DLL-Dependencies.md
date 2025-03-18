@@ -11,7 +11,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
  * https://github.com/abbodi1406/vcredist (recommended All-In-One installer)
     * In some rare cases, some of the runtimes may fail to install. If that happens, try running the AIO installer multiple times, rebooting after each attempt.
 
-### If you have "N" and "KN" editions of Windows without Media Feature Pack
+### If you have "N" or "KN" editions of Windows (without Media Feature Pack)
 
 <details>
 <summary>Click here to expand and view links:</summary>
