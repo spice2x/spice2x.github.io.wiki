@@ -12,12 +12,18 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
     * In some rare cases, some of the runtimes may fail to install. If that happens, try running the AIO installer multiple times, rebooting after each attempt.
 
 ### If you have "N" and "KN" editions of Windows without Media Feature Pack
+
+<details>
+<summary>Click here to expand and view links:</summary>
+
 #### Windows 8/10/11:
  * https://support.microsoft.com/en-us/topic/media-feature-pack-list-for-windows-n-editions-c1c6fffa-d052-8338-7a79-a4bb980a700a 
 
 #### Windows 7 (archived):
  * x86: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x86-RefreshPkg.msu 
  * x64: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x64-RefreshPkg.msu 
+
+</details>
 
 ## NVIDIA dependencies (for Intel/AMD GPUs)
 
