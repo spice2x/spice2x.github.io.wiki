@@ -1,6 +1,7 @@
 ### FAQ
- * [Known Issues (FAQ)](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues)
+* [Known Issues (FAQ)](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues)
 * [List of supported games](https://github.com/spice2x/spice2x.github.io/wiki/List-of-supported-games)
+* [DLL Dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies)
 
 ### spice2x
 * [spice2x features](https://github.com/spice2x/spice2x.github.io/wiki/spice2x-features)
@@ -21,4 +22,3 @@
 
 ### Other information
 * [Audio modes demystified](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified)
-* [DLL Dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies)
