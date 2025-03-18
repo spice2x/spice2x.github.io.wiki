@@ -49,6 +49,17 @@ After you copy the stubs over and launch the game, if you get a popup dialog say
 
 ## Other dependencies
 
+### FutureTomTom 
+
 FutureTomTom requires Kinect v1.0 SDK, Kinect v1.0 Developer Tools, and DirectX SDK.
 
 v2.0 will **not** work. v1.8 should work.
+
+### Gitadora
+
+Make sure codecs are installed - read the [FAQ page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#gitadora).
+
+### DDR
+
+Read [FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#ddr) Page under DDR and make sure codecs are installed.
+
