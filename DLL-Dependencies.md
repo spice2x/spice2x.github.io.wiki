@@ -61,5 +61,5 @@ Make sure codecs are installed - read the [FAQ page](https://github.com/spice2x/
 
 ### DDR
 
-Read [FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#ddr) Page under DDR and make sure codecs are installed.
+Read [FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#ddr) Page under DDR and make sure the correct codec files are registered.
 
