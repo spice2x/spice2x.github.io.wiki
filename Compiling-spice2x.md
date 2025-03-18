@@ -6,7 +6,7 @@ If you notice that the Docker method stopped compiling, please file a bug. Occas
 
 ### Arch
 
-See `README.md` included in the source file for more details on compiling on Arch Linux.
+See [`README.md`](https://github.com/spice2x/spice2x.github.io/blob/main/src/spice2x/README.md) included in the source file for more details on compiling on Arch Linux.
 
 If you're on Windows, WSL with Arch should also work in theory.
 
