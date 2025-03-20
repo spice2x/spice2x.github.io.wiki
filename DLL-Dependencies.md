@@ -25,7 +25,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
 
 </details>
 
-### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update
+### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update (Embedded SKU)
 
 https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c
 
