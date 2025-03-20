@@ -29,7 +29,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
 
 https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c
 
-MinGW, the toolchain used to compile spice2x, switched from msvcrt to ucrt, affecting `spice2x-24-12-06` and onward. Without UCRT, you'll see `api-ms-win-crt-convert-l1-1-0.dll missing` dialog popup when trying to launch spice.
+MinGW, the toolchain used to compile spice2x, switched from msvcrt to ucrt, affecting `spice2x-24-12-06` and onward. Without UCRT, you'll see `api-ms-win-crt-convert-l1-1-0.dll is missing` dialog popup when trying to launch spice.
 
 ## NVIDIA dependencies (for Intel/AMD GPUs)
 
