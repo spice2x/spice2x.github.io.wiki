@@ -241,7 +241,7 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 
 `Auto Card Insert` - continuously insert card(s); equivalent to taping a card to the card reader on a cabinet.
 
-`Player 1 PIN Macro` / `Player 2 PIN Macro` - automatically enters your 4-digit PIN with a press of a button. Set your pin in the option (`-pinmacro0` or `-pinmacro1`), bind a key in `Overlay` tab for `Player 1 PIN Macro` / `Player 2 PIN Macro`. Once in game, at PIN entry screen, press the key bind to have spice automatically enter 4-digit sequence.
+`P1 Auto PIN Entry` / `P2 Auto PIN Entry` - automatically enters your 4-digit PIN with a press of a button. Set your pin in the option (`-autopin0` or `-autopin1`), bind a key in `Overlay` tab for `P1 Auto PIN Entry` / `P2 Auto PIN Entry`. Once in game, at PIN entry screen, press the key bind to have spice automatically enter 4-digit sequence.
 
 `Discord Rich Presence` - when enabled, allows Discord to detect the running game and set as your current activity (Now playing). Remember that this is a per-game setting, so you must enable it for every game you want Discord to detect. App ID can be overridden using `Discord RPC AppID Override (-discordappid)` option.
 
