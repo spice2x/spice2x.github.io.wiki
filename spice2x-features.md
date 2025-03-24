@@ -178,6 +178,8 @@ and so on.
 
 You can also bind a key to Screen Resize button. This gives you the abilty to toggle the resize feature on and off using a key, which can be useful (e.g., you only want to zoom into a specific part of the screen during the game, but zoom out in the menu).
 
+As of 25-03-24 you can have multiple resize values saved as a scene, and bind overlay shortcuts to switch between scenes.
+
 ### DirectX 9on12
 
 Most of the supported games use DirectX 9. AMD cards at known to have less than perfect support for DX9. Some GPUs - such as Intel dGPUs - don't out don't support DX9. In these cases, you may want to enable `DirectX 9 on 12 (-9on12)` flag which enables the [D3D9On12 translation layer](https://devblogs.microsoft.com/directx/coming-to-directx-12-d3d9on12-and-d3d11on12-resource-interop-apis/) to run DX9 games using DX12.
@@ -241,7 +243,7 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 
 `Auto Card Insert` - continuously insert card(s); equivalent to taping a card to the card reader on a cabinet.
 
-`P1 Auto PIN Entry` / `P2 Auto PIN Entry` - automatically enters your 4-digit PIN with a press of a button. Set your pin in the option (`-autopin0` or `-autopin1`), bind a key in `Overlay` tab for `P1 Auto PIN Entry` / `P2 Auto PIN Entry`. Once in game, at PIN entry screen, press the key bind to have spice automatically enter 4-digit sequence.
+`P1 Auto PIN Entry` / `P2 Auto PIN Entry` - automatically enters your 4-digit PIN with a press of a button. Set your pin in the option (`-autopin0` or `-autopin1`), bind a key in `Overlay` tab for `P1 Auto PIN Entry` / `P2 Auto PIN Entry`. Once in game, at PIN entry screen, press the key bind to have spice automatically enter 4-digit sequence. You can also use this in IIDX TDJ when combined with `-iidxsubpoke` option.
 
 `Discord Rich Presence` - when enabled, allows Discord to detect the running game and set as your current activity (Now playing). Remember that this is a per-game setting, so you must enable it for every game you want Discord to detect. App ID can be overridden using `Discord RPC AppID Override (-discordappid)` option.
 
