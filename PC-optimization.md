@@ -133,6 +133,7 @@ If you are failing to keep a steady framerate, check for background services, es
     * Turning off VBS helps a lot as well, just make sure it's *actually* disabled and not just setting some registry keys someone on reddit told you to do. (open Task Manager and look for `Secure System`)
 * There are some EA server-side flags that can be toggled that may affect client-side graphics performance (`SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER`). See [SDVX known issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#sdvx).
 * If you're using shared mode WASAPI patch, strongly recommended that you try `Low Latency Shared Audio` option.
+* If the game locks at the wrong FPS even though you have done everything correct - for example, games launching at 120Hz but the framerate is something like 45-50 FPS no matter what you do - try restarting Windows. Sometimes this fixes it. Seems to affect Windows 11 users a lot.
 
 ### Nostalgia
 * Strongly recommended that you try `Low Latency Shared Audio` option for lower audio latency.
