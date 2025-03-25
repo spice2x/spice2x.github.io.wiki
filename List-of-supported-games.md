@@ -135,5 +135,9 @@
 
 ⚠️ Unity game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues).
 
+### Mahjong Fight Girl
+
+⚠️ Unity game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues).
+
 
 
