@@ -259,6 +259,11 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * CCJ is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
  * Pressing Delete key occasionally breaks the game and causes I/O to stop working (seems to be a debug option). Recommended that you bind test button to some other key, or use a controller.
 
+## Mahjong Fight Girl
+
+ * MFG is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
+ * If audio doesn't play, try making a backup and deleting `VirtualSurroundNative.dll` from `game/MFGClient_Data/Plulgins.
+
 ## Otoca Doll
 
  * If you get a camera error, disable / unplug all webcams on your PC, including any VR headsets.
