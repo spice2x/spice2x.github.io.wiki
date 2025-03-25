@@ -286,15 +286,9 @@ This section only applies to TDJ mode, and not to LDJ mode.
 Spicetools was never designed to provide support for games based on the Unity engine. While few games are supported, many basic functionalities may be missing compared to support for other games.
 
  * These games are sensitive to long file paths (even 32+ character path will make the game unhappy and fail to launch) - put them closer to the drive letter root.
- * Graphics: no hooks are performed. This means: no windowed mode, no Spice overlay, no screenshots, and so on.
-    * You can pass in command line arguments if you want windowed mode: [Reference](https://docs.unity3d.com/6000.0/Documentation/Manual/PlayerCommandLineArguments.html).
-        * Windowed mode: `-screen-fullscreen 0`
-        * Change window size: `-screen-width 1920 -screen-height 1080`
-        * Borderless window: `-popupwindow`
-    * Above is confirmed to work with CCJ, but confirmed to NOT work in Busou Shinki and MFG.
+ * Graphics: no hooks are performed. This means: no Spice overlay, no screenshots, no Companion streaming, and so on.
+    * Some basic options like windowed mode and borderless options may work, depending on the game if it accepts Unity engine debug parameters.
  * They seem to have a set of default debug key binds that always work; e.g., WASD for directional input. You'll need to map keys through spice that do not conflict with these, or use a controller.
- * These games will try to hide the cursor by default, but spice will override this to show the cursor if no touch screen is connected. If you want to forcibly show the cursor, use `Show Cursor (-s)` option.
- * Videos not playing (such as opening movie on attract screen) - see [Issue #250](https://github.com/spice2x/spice2x.github.io/issues/250).
 
 # SpiceCompanion
 
