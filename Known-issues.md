@@ -291,7 +291,7 @@ Spicetools was never designed to provide support for games based on the Unity en
         * Windowed mode: `-screen-fullscreen 0`
         * Change window size: `-screen-width 1920 -screen-height 1080`
         * Borderless window: `-popupwindow`
-    * Above is confirmed to work with CCJ, but confirmed to NOT work in Busou Shinki.
+    * Above is confirmed to work with CCJ, but confirmed to NOT work in Busou Shinki and MFG.
  * They seem to have a set of default debug key binds that always work; e.g., WASD for directional input. You'll need to map keys through spice that do not conflict with these, or use a controller.
  * These games will try to hide the cursor by default, but spice will override this to show the cursor if no touch screen is connected. If you want to forcibly show the cursor, use `Show Cursor (-s)` option.
  * Videos not playing (such as opening movie on attract screen) - see [Issue #250](https://github.com/spice2x/spice2x.github.io/issues/250).
