@@ -262,7 +262,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 ## Mahjong Fight Girl
 
  * MFG is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
- * If audio doesn't play, try making a backup and deleting `VirtualSurroundNative.dll` from `game/MFGClient_Data/Plugins`.
+ * If audio doesn't play, try making a backup and deleting `VirtualSurroundNative.dll` from `game/MFGClient_Data/Plugins/x86_64`.
 
 ## Otoca Doll
 
