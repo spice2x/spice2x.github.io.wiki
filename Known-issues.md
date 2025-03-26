@@ -263,6 +263,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
  * MFG is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
  * If audio doesn't play, try making a backup and deleting `VirtualSurroundNative.dll` from `game/MFGClient_Data/Plugins/x86_64`.
+ * Stick to the default cab type (HG) and don't bother with B/C (needs serial I/O) or UKS (I/O not implemented). Exception: if you have a real arcade I/O board, of course.
 
 ## Otoca Doll
 
