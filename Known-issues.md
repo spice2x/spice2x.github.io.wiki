@@ -35,8 +35,6 @@
 - [SpiceCompanion](#spicecompanion)
 - [Touch](#touch)
 - [Physical NFC Card Readers](#physical-nfc-card-readers)
-  * [HID SmartCard (ACR122U)](#hid-smartcard--acr122u-)
-    + [Card format conversion for ACR122U readers](#card-format-conversion-for-acr122u-readers)
 - [Other issues](#other-issues)
 
 # Common issues across all games
