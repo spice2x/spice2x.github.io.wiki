@@ -6,6 +6,39 @@
 > [!CAUTION]
 > If you have Rivatuner (RTSS) or MSI Afterburner, **fully** shut both of them down before running spice, otherwise your game may crash or hang, sometimes without any trace in the log.
 
+- [Common issues across all games](#common-issues-across-all-games)
+  * [General](#general)
+  * [Configurator (spicecfg)](#configurator--spicecfg-)
+  * [Input](#input)
+  * [Graphics](#graphics)
+- [Game-specific](#game-specific)
+  * [Gitadora](#gitadora)
+  * [DDR](#ddr)
+  * [SDVX](#sdvx)
+  * [IIDX](#iidx)
+  * [Beatstream](#beatstream)
+  * [Nostalgia](#nostalgia)
+  * [Reflec Beat](#reflec-beat)
+  * [Jubeat](#jubeat)
+  * [Popn](#popn)
+  * [HELLO! pop'n music](#hello--pop-n-music)
+  * [Silent Scope: Bone Eater](#silent-scope--bone-eater)
+  * [Busou Shinki: Armored Princess Battle Conductor](#busou-shinki--armored-princess-battle-conductor)
+  * [Chase Chase Jokers](#chase-chase-jokers)
+  * [Mahjong Fight Girl](#mahjong-fight-girl)
+  * [Otoca Doll](#otoca-doll)
+  * [Scotto](#scotto)
+  * [Museca](#museca)
+  * [FutureTomTom](#futuretomtom)
+  * [Winning Eleven 2012](#winning-eleven-2012)
+- [Unity-based Games](#unity-based-games)
+- [SpiceCompanion](#spicecompanion)
+- [Touch](#touch)
+- [Physical NFC Card Readers](#physical-nfc-card-readers)
+  * [HID SmartCard (ACR122U)](#hid-smartcard--acr122u-)
+    + [Card format conversion for ACR122U readers](#card-format-conversion-for-acr122u-readers)
+- [Other issues](#other-issues)
+
 # Common issues across all games
 ## General
  * When you open a log.txt, you'll want to reopen it with `SHIFT-JIS` encoding to properly show Japanese text. How you do this depend on your text editor.
