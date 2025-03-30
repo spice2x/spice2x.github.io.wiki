@@ -4,7 +4,7 @@ This page explains how to properly set up a touch screen for TDJ and VM.
 
 Please note that a touch screen is not *required* to play, you can use the subscreen overlay (Page Up button by default) and use your mouse. You can also use the SpiceCompanion app.
 
-For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen.
+For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) isntead.
 
 ### Can wireless display / projection work?
 
