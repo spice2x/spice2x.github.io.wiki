@@ -13,9 +13,13 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
 
 ### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update (Embedded SKU)
 
+<details>
+<summary>If you see `api-ms-win-crt-convert-l1-1-0.dll is missing` dialog pop up, click here:</summary>
+
 MinGW, the toolchain used to compile spice2x, switched from msvcrt to ucrt, affecting `spice2x-24-12-06` and onward. Without UCRT, you'll see `api-ms-win-crt-convert-l1-1-0.dll is missing` dialog popup when trying to launch spice. If you are seeing this, download UCRT from a KB below.
 
 https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c
+</details>
 
 ### If you have "N" or "KN" editions of Windows (without Media Feature Pack)
 
