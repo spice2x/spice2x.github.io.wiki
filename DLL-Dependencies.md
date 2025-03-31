@@ -11,6 +11,12 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
  * https://github.com/abbodi1406/vcredist (recommended All-In-One installer)
     * In some rare cases, some of the runtimes may fail to install. If that happens, try running the AIO installer multiple times, rebooting after each attempt.
 
+### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update (Embedded SKU)
+
+MinGW, the toolchain used to compile spice2x, switched from msvcrt to ucrt, affecting `spice2x-24-12-06` and onward. Without UCRT, you'll see `api-ms-win-crt-convert-l1-1-0.dll is missing` dialog popup when trying to launch spice. If you are seeing this, download UCRT from a KB below.
+
+https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c
+
 ### If you have "N" or "KN" editions of Windows (without Media Feature Pack)
 
 <details>
@@ -24,12 +30,6 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
  * x64: https://web.archive.org/web/20190810145509/https://download.microsoft.com/download/B/9/B/B9BED058-8669-490E-BA61-D502E4E8BEB1/Windows6.1-KB968211-x64-RefreshPkg.msu 
 
 </details>
-
-### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update (Embedded SKU)
-
-https://support.microsoft.com/en-us/topic/update-for-universal-c-runtime-in-windows-c0514201-7fe6-95a3-b0a5-287930f3560c
-
-MinGW, the toolchain used to compile spice2x, switched from msvcrt to ucrt, affecting `spice2x-24-12-06` and onward. Without UCRT, you'll see `api-ms-win-crt-convert-l1-1-0.dll is missing` dialog popup when trying to launch spice.
 
 ## NVIDIA dependencies (for Intel/AMD GPUs)
 
