@@ -24,6 +24,10 @@ You will also not be able to directly capture audio when ASIO is in use. You are
 
 Lastly, do not purchase other products in the Xonar line thinking they will work similarly; they will not, as they use completely different chipsets! I repeat, do **not** buy Xonar DG, Xonar SE, or Xonar DSX and expect it to work the same as the AE.
 
+### Known Alternatives to Xonar AE
+
+[Xonar U7](https://github.com/spice2x/spice2x.github.io/issues/284) is confirmed to work following the instructions on this page, as it uses the same chipset as Xonar AE.
+
 # Set up instructions
 
 ## Setting up the hardware
