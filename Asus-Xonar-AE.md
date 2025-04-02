@@ -26,7 +26,7 @@ Lastly, do not purchase other products in the Xonar line thinking they will work
 
 ### Known Alternatives to Xonar AE
 
-[Xonar U7](https://github.com/spice2x/spice2x.github.io/issues/284) is confirmed to work following the instructions on this page, as it uses the same chipset as Xonar AE.
+[Xonar U7](https://github.com/spice2x/spice2x.github.io/issues/284) is confirmed to work following the instructions on this page, as it uses the same chipset as Xonar AE (CM6632AX/E).
 
 # Set up instructions
 
