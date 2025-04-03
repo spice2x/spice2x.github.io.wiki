@@ -48,6 +48,10 @@ Analog input is bound here, such as knobs, turntables, sliders, etc.
 
 Default key bindings are shown inside parentheses below, but you can rebind them in the Overlay tab.
 
+## Main Menu (Escape)
+
+Shows the primary menu, which shows a list of other overlay windows that you can open.
+
 ## Screenshot (Print Screen)
 
 Takes a screenshot. By default, files are saved to Screenshots folder next to Spice. You can change the path using `Screenshot Folder Path (-screenshotpath)`.
