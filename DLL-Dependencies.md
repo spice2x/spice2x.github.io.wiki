@@ -2,7 +2,7 @@ These are prerequisites for most games supported by spice2x.
 
 ## Windows dependencies
 
-Make sure you **reboot** after installing them, even if you're not prompted to do so. And yes, you don't just extract them, you have to actually install them.
+Make sure you **reboot** after installing them, even if you're not prompted to do so. And yes, you don't just extract them, you have to actually run the installer to completion.
 
 ### DirectX End-User Runtime
  * https://www.microsoft.com/en-us/download/details.aspx?id=35
