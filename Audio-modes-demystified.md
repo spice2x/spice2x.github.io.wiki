@@ -50,7 +50,7 @@ Alternatively, you can try to convince the game to use your ASIO-compatible devi
 In order of preference:
 
 1. (IIDX/SDVX only) use native ASIO via `-iidxasio` or `-sdvxasio`
-1. Exclusive WASAPI
+1. Exclusive WASAPI, if the game supports it
 1. Shared WASAPI / DSound, with `-lowlatencysharedaudio` turned on
 1. Shared WASAPI / DSound
 
