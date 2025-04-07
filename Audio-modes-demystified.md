@@ -58,7 +58,7 @@ Try the above in the priority order, moving onto the next option if things don't
 
 Backend conversion is not in the list above as results may vary. If you need to screenshare or record, some of the options above may not be applicable to you.
 
-## Reducing audio latency
+## Reducing audio latency on your audio device
 
 You can try the steps on [this page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#audio).
 
