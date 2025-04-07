@@ -58,6 +58,12 @@ Try the above in the priority order, moving onto the next option if things don't
 
 Backend conversion is not in the list above as results may vary. If you need to screenshare or record, some of the options above may not be applicable to you.
 
+## Reducing audio latency
+
+You can try the steps on [this page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#audio).
+
+Many games will query your audio card to check for the lowest buffer setting and use that, so having the right driver and configuration can certainly help.
+
 # Game-specific information
 
 ## IIDX
