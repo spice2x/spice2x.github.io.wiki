@@ -193,7 +193,9 @@ Please don't bother with `-audiobackend waveout` option. It doesn't really work 
 
 Some games like to set the volume of your default audio device to 100% as it launches, which is very fun! Spice2x now has hooks to prevent this from happening, which means you might not need to patch your DLLs to do the same. This is enabled by default.
 
-Spice only hooks some of Windows volume APIs, which should cover most games. For most games, there are also patches that can be applied.
+Spice only hooks some of Windows volume APIs, which should cover most games. If there is a game that still sets your volume to 100%, let us know by filing a bug, maybe someone can look into adding another hook.
+
+For most games, there are also patches that can be applied.
 
 # Other audio hooks and hacks
 
