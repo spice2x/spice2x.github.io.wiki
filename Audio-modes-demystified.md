@@ -64,7 +64,7 @@ You can try the steps on [this page](https://github.com/spice2x/spice2x.github.i
 
 Many games will query your audio card to check for the lowest buffer setting and use that, so having the right driver and configuration can certainly help.
 
-To check your latency, you can run [REAL](https://github.com/miniant-git/REAL). You don't need to run it the whole time while playing a game, you can just run it once to check the output.
+To check your latency, you can run [REAL](https://github.com/miniant-git/REAL). You don't need to run it the whole time while playing a game, you can just run it once to check the output. Ideally, you can reach well under 10ms, preferably around 3-4ms.
 
 # Game-specific information
 
