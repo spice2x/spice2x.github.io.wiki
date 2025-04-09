@@ -51,7 +51,7 @@ In order of preference:
 
 1. (IIDX/SDVX only) use native ASIO via `-iidxasio` or `-sdvxasio`
 1. Exclusive WASAPI, if the game supports it
-1. Shared WASAPI / DSound, with `-lowlatencysharedaudio` turned on (read the section below for how to correctly turn it on)
+1. Shared WASAPI / DSound, with `-lowlatencysharedaudio` turned on (read the [section below](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#low-latency-audio-mode-for-dsound-and-shared-mode-wasapi) for how to correctly turn it on)
 1. Shared WASAPI / DSound
 
 Try the above in the priority order, moving onto the next option if things don't work out.
