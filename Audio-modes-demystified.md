@@ -60,7 +60,7 @@ Backend conversion is not in the list above as results may vary. If you need to 
 
 ## Reducing audio latency on your audio device
 
-You can try the steps on [this page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#audio).
+You can try the steps on [this page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#audio). Specifically the part about using Windows inbox audio driver instead of vendor-proprietary one (such as Realtek).
 
 Many games will query your audio card to check for the lowest buffer setting and use that, so having the right driver and configuration can certainly help.
 
