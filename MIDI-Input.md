@@ -1,6 +1,3 @@
-> [!NOTE]  
-> Please update to the latest beta to get MIDI support updates.
-
 ## MIDI concepts
 
 ### MIDI channels
