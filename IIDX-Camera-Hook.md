@@ -20,8 +20,14 @@ Camera hook works differently from other I/O emulation - spice has to hijack Dir
 
 If your real / fake camera is not supported, look into [2dxcamhook](https://github.com/aixxe/2dxcamhook) instead which uses another protocol (Spout).
 
-## Camera options overlay
-To adjust camera parameters (brightness, exposure, focus, etc), go to the Overlay tab in spicecfg, and bind a key to `Toggle Camera Control`. Bring this up in-game and adjust your camera.
+## Steps to enable
+
+1. Plug in your webcam
+1. In spicecfg, in `Advanced` tab, enable `IIDX Cam Hook`.
+1. In `Overlay` tab, bind a key to `Toggle Camera Control.`
+1. Launch game, and let the game load.
+1. Press the key you previous bound to bring up Camera Control window.
+1. Adjust camera settings as needed.
 
 ## FAQ
 
