@@ -24,7 +24,7 @@ If your real / fake camera is not supported, look into [2dxcamhook](https://gith
 
 1. Plug in your webcam.
 1. In spicecfg, in `Advanced` tab, enable `IIDX Cam Hook`.
-1. In `Overlay` tab, bind a key to `Toggle Camera Control.`
+1. In `Overlay` tab, bind a key to `Toggle Camera Control`.
 1. Launch game, and let the game load.
 1. Press the key you previous bound to bring up Camera Control window.
 1. Adjust camera settings as needed.
