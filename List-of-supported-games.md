@@ -39,7 +39,7 @@
 
 ### Metal Gear Arcade
 
-✅
+✅ (Microphone required)
 
 ### Museca
 
