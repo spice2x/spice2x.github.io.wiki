@@ -77,6 +77,9 @@ If your game crashes on boot, if videos don't play in the menu, if game crashes 
 
 * `regsvr32 xactengine2_10.dll`
 * `regsvr32 k-clvsd.dll` (if the file exists)
+
+Additional information:
+
 * All calls must show a success dialog. If you see an error (`0x80070005`), ensure you're running the command prompt as admin.
 * You must do this again for each game DLL type (001, 003).
 * You must do this again if you move or rename your game directory.
