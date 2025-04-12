@@ -74,6 +74,7 @@ Make sure codecs are installed - read the [FAQ page](https://github.com/spice2x/
 #### Registering codecs (mandatory)
 
 If your game crashes on boot, if videos don't play in the menu, if game crashes during attract / demo loop / tutorial, or if some songs cause the game to freeze, make sure you registered the all codecs in the `com` folder.** Run a command prompt window as admin, navigate to the `com` directory, and use `regsvr32` for each file:
+
     * `regsvr32 xactengine2_10.dll`
     * `regsvr32 k-clvsd.dll` (if the file exists)
     * All calls must show a success dialog. If you see an error (`0x80070005`), ensure you're running the command prompt as admin.
