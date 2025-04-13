@@ -204,7 +204,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 ## Reflec Beat
 
  * RB cabinets use high-frequency polling of IR sensor grid. Which means:
-    * You may see phantom touches! If you use two fingers to touch [X1, Y1] and [X2, Y2], game will also register a touch at [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
+    * You may see phantom touches and/or dropped inputs! If you use two fingers to touch [X1, Y1] and [X2, Y2], game cannot register touches near [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
     * Spice will attempt to translate touch events received through raw input API to emulate the IR touch grid for the game. Unfortunately, due to how capacitive touch screens work, it may be difficult to register flicks. You may need to do more exaggerated swipe motion to compensate for it.
     * You can try using `Force Touch Emulation (-touchemuforce)` option to work around touch screen issues (and make sure `Show Cursor (-c)` is off) - [Issue 100](https://github.com/spice2x/spice2x.github.io/issues/100)
  * In test menu, in touch screen test option where it shows the touch points, the lines may seem misaligned near the edges. This is actually normal and happens on the cab too for some reason.
