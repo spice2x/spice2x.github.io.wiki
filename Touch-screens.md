@@ -30,7 +30,7 @@ These cabs have 32" capacitive touch screens, although they're perfectly playabl
 The games will use Windows touch API directly, and makes some assumptions about how often touch points can be retrieved. If your touchscreen fails to work with this (e.g., fails to register holds or swipes), try enabling `-touchemuforce`.
 
 ### Jubeat
-Jubeat cabs are **not** touch screens, rather 16 physical buttons.  However, spice will let you play the game with a touch screen by translating touches into button presses.
+Jubeat cabs are **not** touch screens, rather 16 acrylic squares that act as buttons, hovering above a monitor.  However, spice will let you play the game with a touch screen by translating touches into button presses.
 
 Cab monitor is about 26-27 inches, and each acrylic button is 65mm x 65mm. The game is still perfectly playable on smaller screens.
 
