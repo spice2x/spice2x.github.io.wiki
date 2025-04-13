@@ -108,7 +108,7 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 
 # Troubleshooting
 
-## Headphones muted when I card in
+## Headphones become quieter / muted when I card in
 
 Check in-game headphone volume settings and increase it.
 
