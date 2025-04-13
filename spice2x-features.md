@@ -279,4 +279,4 @@ The config files for Spice are stored in `%appdata%`:
 * `%appdata%\spicetools_patch_manager.json`
 * `%appdata%\spicetools_camera_control.json`
 
-... yes, we are aware that the files are in `%appdata%` instead of in a subfolder. These were decisions made by original spicetools developers and we can't move things now without a breaking change.
+... yes, we are aware that the files are in `%appdata%` instead of in a subfolder. These were decisions made by original spicetools developers and we can't move things now without a breaking change. If this bothers you, you can use options like `-cfgpath`.
