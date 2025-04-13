@@ -60,7 +60,7 @@ When using `-sdvxnativetouch`, the game expects the primary monitor to be in `Po
 
 ## Compatible monitors
 
-TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your monitor doesn't support these resolutions, the game will fail to boot. There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
+TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your monitor doesn't support these resolutions, the game will fail to boot, or boot but with white windows. There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
 
 The secondary display does **NOT** need to support 120Hz. This has never been the case.
 
