@@ -110,7 +110,9 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 
 ## Headphones muted when I card in
 
-Check in-game headphone volume settings. Volume settings can be saved on server side and loaded when you sign in.
+Check in-game headphone volume settings and increase it.
+
+Headphone volume levels are supposed to be saved on your game profile (on EA server side) and loaded when you sign in.
 
 ## Game is too quiet
 
