@@ -57,11 +57,11 @@ Spice will automatically detect the audio card and use ASIO. Leave `-iidxasio` a
 > [!CAUTION]
 > There has been many "dirty" data releases where the bm2dx DLL has been hacked to force the usage of WASAPI, rendering ASIO useless. You need to find a clean source of data or find patches to revert the dirty bits back.
 
-### Standard PC setup (LDJ or TDJ)
+### Option 1) Standard PC setup (LDJ or TDJ)
 
 Plugging into the Headphones jack and putting Sonic Studio Headphones mode will work fine. Plugging speakers (or headphones) into Front jack will also work with Sonic Studio in Speakers mode.
 
-### Arcade-like experience with speakers + headphones and volume control (TDJ only)
+### Option 2) Arcade-like experience with speakers + headphones and volume control (TDJ only)
 
 1. Put Sonic Studio into Speakers mode.
 1. Plug in speakers to `Front`.
@@ -85,13 +85,13 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 > [!CAUTION]
 > Plugging into the `Headphones` jack will not work! ASIO will fail to initialize (due to insufficient number of audio channels), causing the game to switch over to WASAPI Exclusive, which results in distorted audio. So make sure you plug into the Front or Rear port.
 
-### Standard PC setup (both KFC/nemsys and UFC/VM modes)
+### Option 1) Standard PC setup (both KFC/nemsys and UFC/VM modes)
 
 1. Put Sonic Studio into Speakers mode.
 1. Right click on Sonic Studio, and click on `Open ASIO`. Set `Bit-Depth` to **24** bits. [Issue 122](https://github.com/spice2x/spice2x.github.io/issues/122).
 1. Plug in speakers to `Front`.
 
-### Arcade-like experience with speakers + headphones and volume control
+### Option 2) Arcade-like experience with speakers + headphones and volume control
 
 1. Put Sonic Studio into Speakers mode.
 1. Right click on Sonic Studio, and click on `Open ASIO`. Set `Bit-Depth` to **24** bits. [Issue 122](https://github.com/spice2x/spice2x.github.io/issues/122).
