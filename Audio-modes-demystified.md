@@ -209,6 +209,6 @@ For most games, there are also patches that can be applied.
 
 [REAL](https://github.com/miniant-git/REAL) was used in the past to minimize DSound and shared mode WASAPI latency, but it is longer needed as the feature has been integrated into spice2x as of 2023-11-23 (see `Audio latency reduction for DSound and Shared Mode WASAPI` section above).
 
-[hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) to use WASAPI instead of DSound. Can be used as an alternative to `-lowlatencysharedaudio`.
+[hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) to use exclusive WASAPI instead of DSound. Can be used as an alternative to `-lowlatencysharedaudio`.
 
 [win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application
