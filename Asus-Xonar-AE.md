@@ -105,6 +105,9 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 > [!NOTE]  
 > Yes, it's true that real VM cabinets use more than just front two channels for speakers (side, center channels). Feel free to experiment with other output jacks.
 
+> [!NOTE]  
+> There are also patches that let you force the game to ask for 2 channels of audio, which may work better with headphones mode.
+
 # Troubleshooting
 
 ## Headphones muted when I card in
