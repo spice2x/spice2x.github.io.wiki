@@ -8,7 +8,7 @@ This page is about physical touchscreen monitors connected over HDMI/DisplayPort
 
 ### Reflec Beat
 
-RB cabs use an IR grid; spice will translate Windows touch input into IR grid input. Since the game engine still uses IR grid logic, you may observe phantom touches or dropped inputs when using multiple fingers, as explained on [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#reflec-beat).
+RB cabs use an IR grid; spice will translate Windows touch input into IR grid input. Since the game engine still uses IR grid logic, you may observe dropped inputs when doing two or more simultaneous holds: as explained on [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#reflec-beat).
 
 While RB cabs technically use a 27" monitor, the visible gameplay area is only about 21 inches (54cm diagonal).
 
