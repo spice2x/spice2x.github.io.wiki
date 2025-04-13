@@ -25,6 +25,8 @@ As mentioned in the known issues pages, there are couple quirks to keep in mind:
 ### BeatStream, Nostalgia
 These cabs have 32" capacitive touch screens, although they're perfectly playable on smaller ones.
 
+The games will use Windows touch API directly, and makes some assumptions about how often touch points can be retrieved. If your touchscreen fails to work with this (e.g., fails to register holds or swipes), try enabling `-touchemuforce`.
+
 ### Jubeat
 Jubeat cabs are **not** touch screens, rather 16 physical buttons.  However, spice will let you play the game with a touch screen by translating touches into button presses.
 
