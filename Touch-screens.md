@@ -16,7 +16,7 @@ If your monitor is larger than 21", you can use the combination of `Screen Resiz
 
 The game is playable on smaller screens, but at some point the touch targets will be too small, so you want at least 15" or so.
 
-RB requires you to do upward flick motions, which often fails to register when playing with capacitive touch screens. The game engine expects a long & quick swipe motion, and on capacitive touch it'll often fail to register as flicks.
+RB requires you to do upward flick motions, which often fails to register when playing with capacitive touch screens. The game engine expects a long & quick swipe motion, which is possible on IR grids with high poll rate, but more difficult to detect on capacitive screens.
 
 If you have trouble getting your touchscreen to work, try enabling `-wintouch` which disables touch over raw input API and instead relies on Windows pointer window messages.
 
