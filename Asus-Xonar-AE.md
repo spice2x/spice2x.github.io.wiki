@@ -82,7 +82,7 @@ Old LDJ cabs do not have a headphone jack, so the game doesn't have native volum
 ## In SDVX
 In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, and if that fails, fall back to WASAPI. Both KFC (Nemsys) and UFC (VM) modes will work.
 
-### Option 1) Standard PC setup
+### Option 1) Standard PC setup with speakers
 
 1. Put Sonic Studio into Speakers mode.
 1. Right click on Sonic Studio, and click on `Open ASIO`. Set `Bit-Depth` to **24** bits. [Issue 122](https://github.com/spice2x/spice2x.github.io/issues/122).
