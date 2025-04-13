@@ -18,6 +18,8 @@ The game is playable on smaller screens, but at some point the touch targets wil
 
 RB requires you to do upward flick motions, which can be difficult on capacitive touch screens. The game engine expects a long & quick swipe motion, and on capacitive touch it'll often fail to register as flicks.
 
+If you have trouble getting your touchscreen to work, try enabling `-wintouch` which disables touch over raw input API and instead relies on Windows pointer window messages.
+
 As mentioned in the known issues pages, there are couple quirks to keep in mind:
 * For whatever reason, touch screen test in I/O test menu doesn't properly align the touch; they come off on the edges. You can ignore it.
 * On the title screen and menus, you'll only see a "glow" animation on the first touch point (i.e., menus don't support multi-touch).
