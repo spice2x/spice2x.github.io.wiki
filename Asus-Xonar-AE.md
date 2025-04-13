@@ -66,9 +66,6 @@ Plugging into the Headphones jack and putting Sonic Studio Headphones mode will 
 1. In SpiceCfg, bind any unused key to `P1 Headphone` or `P2 Headphone` in the Buttons tab. Press Edit, and enable `Invert`. This effectively tells the game that headphones are always plugged in, without having you press a key down the whole time.
 1. Open up the subscreen, go to Sound option, and use the headphone volume buttons at the bottom to change the volume for each player.
 
-> [!CAUTION]
-> There has been many "dirty" data releases where the bm2dx DLL has been hacked to force the usage of WASAPI, rendering ASIO useless. You need to find a clean source of data or find patches to revert the dirty bits back.
-
 > [!NOTE]  
 > Yes, it's true that real LM cabinets use more than just front two channels for speakers (center channel, presumably for the bass platform). Feel free to experiment.
 
