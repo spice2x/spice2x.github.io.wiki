@@ -5,8 +5,6 @@
 
 ### spice2x
 * [spice2x features](https://github.com/spice2x/spice2x.github.io/wiki/spice2x-features)
-* [IIDX Camera Hook](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook)
-* [IIDX Play Recording](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Play-Recording)
 * [MIDI Input](https://github.com/spice2x/spice2x.github.io/wiki/MIDI-Input)
 * [Patching DLLs (hex edits)](https://github.com/spice2x/spice2x.github.io/wiki/Patching-DLLs-(hex-edits))
 
@@ -15,6 +13,10 @@
 * [Configuring touch screens as subscreen](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen)
 * [Touchscreens](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 * [PC optimization](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization)
+
+### For IIDX
+* [IIDX Camera Hook](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook)
+* [IIDX Play Recording](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Play-Recording)
 
 ### For devs
 * [Compiling spice2x](https://github.com/spice2x/spice2x.github.io/wiki/Compiling-spice2x)
