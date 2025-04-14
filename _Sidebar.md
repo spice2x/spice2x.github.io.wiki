@@ -9,14 +9,18 @@
 * [Patching DLLs (hex edits)](https://github.com/spice2x/spice2x.github.io/wiki/Patching-DLLs-(hex-edits))
 
 ### PC Hardware
-* [Asus XONAR AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE)
-* [Configuring touch screens as subscreen](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen)
 * [Touchscreens](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 * [PC optimization](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization)
 
-### For IIDX
+### IIDX
+* [Asus XONAR AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE)
 * [IIDX Camera Hook](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook)
 * [IIDX Play Recording](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Play-Recording)
+* [Configuring touch screens as subscreen](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen)
+
+## SDVX
+* [Asus XONAR AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE)
+* [Configuring touch screens as subscreen](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen)
 
 ### For devs
 * [Compiling spice2x](https://github.com/spice2x/spice2x.github.io/wiki/Compiling-spice2x)
