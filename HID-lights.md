@@ -27,3 +27,7 @@ Arduino code in [UltimatePopnController](https://github.com/CrazyRedMachine/Ulti
 Arcin code in [arcin-infinitas](https://github.com/kinetic-flow/arcin-infinitas/blob/master/arcin/report_desc.h)
 
 [Beef-board](https://github.com/HWXLR8/beef-board/blob/master/fw/Descriptors.h)
+
+## Hardware reference
+
+[Rhythm cons wiki](https://rhythm-cons.wiki/getting-started/wiring-leds/)
