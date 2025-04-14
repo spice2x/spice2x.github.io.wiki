@@ -8,10 +8,6 @@
 * [MIDI Input](https://github.com/spice2x/spice2x.github.io/wiki/MIDI-Input)
 * [Patching DLLs (hex edits)](https://github.com/spice2x/spice2x.github.io/wiki/Patching-DLLs-(hex-edits))
 
-## PC Hardware
-* [Touchscreens](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
-* [PC optimization](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization)
-
 ## IIDX
 * [Asus XONAR AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE)
 * [IIDX Camera Hook](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook)
@@ -21,6 +17,10 @@
 ## SDVX
 * [Asus XONAR AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE)
 * [Configuring touch screens as subscreen](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen)
+
+## PC Hardware
+* [Touchscreens](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
+* [PC optimization](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization)
 
 ## For devs
 * [Compiling spice2x](https://github.com/spice2x/spice2x.github.io/wiki/Compiling-spice2x)
