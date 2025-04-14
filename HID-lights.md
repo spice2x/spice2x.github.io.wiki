@@ -14,9 +14,7 @@ It also helps to understand how [Windows HID API](https://learn.microsoft.com/en
 
 Launch `spice.exe -cfg -sysdump all` to show a dump of HID devices detected by spice.
 
-To test, go to Lights tab, and open the drop down. Your device should appear there, and you should be able to see the list of output capabilities of your device. Press `Turn On` to have spice send "on" signal to your device over the Windows HID stack.
-
-Spice does support variable brightness, as long as the output capability you are exposing also exposes a range, not a 
+To test, go to Lights tab, and open the drop down. Your device should appear there, and you should be able to see the list of output capabilities of your device. Press `Turn On` to have spice send "on" signal to your device over the Windows HID stack, or use the slider for variable brightness (for output value caps).
 
 ## Sample code
 
