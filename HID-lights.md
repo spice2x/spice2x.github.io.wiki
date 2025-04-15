@@ -46,6 +46,6 @@ API is a good way to extend lights support; implement the client code (using the
 
 * [Controlling Hue lights over python](https://github.com/kinetic-flow/spicehue)
 
-## Please add support for <my device> !!
+## Please add support for *insert device here* !!
 
 Feel free to submit a pull request with your code.
