@@ -43,6 +43,6 @@ Some proprietary protocols are supported:
 
 ### SpiceAPI
 
-API is a good way to extend lights support; implement the client code (using the provided samples) and have it directly interact with your device.
+API is a good way to extend lights support; implement the client code (using the provided [samples](https://github.com/spice2x/spice2x.github.io/tree/main/src/spice2x/api/resources)) and have it directly interact with your device.
 
 * [Controlling Hue lights over python](https://github.com/kinetic-flow/spicehue)
