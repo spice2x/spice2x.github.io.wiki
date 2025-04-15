@@ -48,4 +48,4 @@ API is a good way to extend lights support; implement the client code (using the
 
 ## Please add support for *insert device here* !!
 
-Feel free to submit a pull request with your code.
+We're not going to add code to support your proprietary protocol. But you are always welcome to write your own code & submit a pull request.
