@@ -36,13 +36,13 @@ Arcin code in [arcin-infinitas](https://github.com/kinetic-flow/arcin-infinitas/
 
 Some proprietary protocols are supported:
 
-1. LIT board (sextet) for DDR cabs
-1. PIUIO
-1. SMX stage / cab (requires [custom DLL](https://github.com/spice2x/spice2x.github.io/issues/228))
+* LIT board (sextet) for DDR cabs
+* PIUIO
+* SMX stage / cab (requires [custom DLL](https://github.com/spice2x/spice2x.github.io/issues/228))
 
 
 ### SpiceAPI
 
 API is a good way to extend lights support; implement the client code (using the provided sample) and have it directly interact with your device.
 
-[Controlling Hue lights over python](https://github.com/kinetic-flow/spicehue)
+* [Controlling Hue lights over python](https://github.com/kinetic-flow/spicehue)
