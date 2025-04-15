@@ -1,0 +1,1 @@
+Spice API is documented in https://github.com/spice2x/spice2x.github.io/tree/main/src/spice2x#api.
