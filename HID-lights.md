@@ -40,9 +40,12 @@ Some proprietary protocols are supported:
 * PIUIO
 * SMX stage / cab (requires [custom DLL](https://github.com/spice2x/spice2x.github.io/issues/228))
 
-
 ### SpiceAPI
 
 API is a good way to extend lights support; implement the client code (using the provided [samples](https://github.com/spice2x/spice2x.github.io/tree/main/src/spice2x/api/resources)) and have it directly interact with your device. The [API doc is here](https://github.com/spice2x/spice2x.github.io/tree/main/src/spice2x#api).
 
 * [Controlling Hue lights over python](https://github.com/kinetic-flow/spicehue)
+
+## Please add support for <my device> !!
+
+Feel free to submit a pull request with your code.
