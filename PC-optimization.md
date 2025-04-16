@@ -43,7 +43,8 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
   * This will attempt to automatically disable G-SYNC and set power mode to `maximum performance`.
   * You can also manually turn off G-Sync and set power mode to `maximum performance` in NVIDIA settings.
   * This is especially helpful for high-end GPUs, because they will downclock aggressively for not-so-demanding games (like the games supported by spice) to reduce heat / power.
-* For other GPUs, make sure VRR (FreeSync, Adaptive Sync) is disabled, and see if it's possible to set power policy to `maximum performance` (and not `power saving` or `recommended`).
+* For other GPUs, try to find an option for `performance mode` to keep the GPU clock high, instead of the default `balanced` modes.
+* Make sure VRR (FreeSync, Adaptive Sync) is disabled, and see if it's possible to set power policy to `maximum performance` (and not `power saving` or `recommended`).
 * Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed.
   * For example, if you force V-Sync on, for TDJ and VM, both screens will launch at 60Hz, which is not what you want.
 * Do not put an artificial FPS cap. Use V-Sync instead.
