@@ -84,11 +84,13 @@
 ### HH
  * If your game crashes with something like this:
 ```
+I:avs-core: booting (using prop/avs-config.xml)
+I:avs-core: log level: disable
 W:signal: exception raised: EXCEPTION_BREAKPOINT
 I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 ```
  * ...
-    * then you got the bad HH data from a certain site. You need to get better prop files. Ask where you got your data.
+    * then you got the bad HH data from a certain site. You need to get better prop files.
  * If your game crashes when you switch regions (changing `<spec>J</spec>` to A or K), it means you have the Japanese region data and therefore missing the region graphic files.
     * You'll likely see this message: `W:BM2D: CreateLayer() 指定したレイヤーは存在しません shutter2`
 
