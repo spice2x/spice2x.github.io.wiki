@@ -133,6 +133,7 @@ If you are failing to keep a steady framerate, check for background services, es
 * For iidx24 and below, try [hypersonik](https://github.com/decafcode/hypersonik). 
 * For iidx27-29, LDJ patched to run at 120Hz tends to use less resources than TDJ. iidx30 is a mix of both, depending on DLL type. For iidx31+, not a huge difference between LDJ and TDJ.
 * If you get bad monitor check or unsteady framerate after enabling Cam Hook feature, turn down the camera resolution and framerate. See [the wiki page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook) for more details.
+* If running TDJ mode on multiple monitors result in low frame rate, see the [section on Multiple Monitors](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#multiple-monitors).
 
 ### Gitadora
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
@@ -145,6 +146,7 @@ If you are failing to keep a steady framerate, check for background services, es
 * There are some EA server-side flags that can be toggled that may affect client-side graphics performance (`SUBMONITOR_VSYNC_ENABLE` and `USE_CUDA_VIDEO_PRESENTER`). See [SDVX known issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#sdvx).
 * If you're using shared mode WASAPI patch, strongly recommended that you try `Low Latency Shared Audio` option.
 * If the game locks at the wrong FPS even though you have done everything correct - for example, games launching at 120Hz but the framerate (on the attract screen) is something like 45-50 FPS no matter what you do - try restarting Windows. Sometimes this fixes it. Seems to affect Windows 11 users a lot.
+* If running UFC (Valk) mode on multiple monitors result in low frame rate, see the [section on Multiple Monitors](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#multiple-monitors)
 
 ### Nostalgia
 * Strongly recommended that you try `Low Latency Shared Audio` option for lower audio latency.
