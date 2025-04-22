@@ -19,6 +19,10 @@ To reduce desyncs, frame drops, and stuttering:
 * Do not, under any circumstances, use "skip monitor check" or "shorten monitor check" patches. You might be asking, "why does the hex edit exist if you're not supposed to use it?" - the answer it that those were added for tools and EA server developers to boot the games quicker. If you're actually playing the game, you should keep monitor check.
 * It's OK if monitor checks aren't exactly 60.000Hz or 120.000Hz - because they're not like that at the arcade either. For example, IIDX LM cabs stabilize around 119.98xx.
   * Your monitor may boot into 59.94Hz or 119.2Hz (for example). This is OK for most games, as monitor check will eventually stabilize to match your refresh rate.
+
+### Multiple monitors
+
+* For IIDX TDJ and SDVX UFC modes, if the main screen locks to the wrong framerate (usually something like 75FPS or 90FPS) instead of 120, it may be caused by the GPU driver being unable to render at 120Hz and 60Hz at the same time. If you suspect this, try launching with `Only use one monitor (-graphics-force-single-adapter)` and see if it fixes your FPS issues. Alternatively, disable your monitors except the primary.
 * If you have multiple monitors, be careful when using `Only use one monitor (-graphics-force-single-adapter)` option to display the game full screen on the primary monitor and showing the desktop on the other monitor. For IIDX TDJ, this may result in unstable monitor check, and rare microstutters / desyncs in the game. This may be affecting SDVX VM as well, but difficult to tell. This is most likely due to how DirectX renders full screen games with V-Sync enabled, in addition to drawing the desktop on a different monitor.
 
 ## CPU
