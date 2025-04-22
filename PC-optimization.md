@@ -23,7 +23,7 @@ To reduce desyncs, frame drops, and stuttering:
 ### Multiple monitors
 
 * For IIDX TDJ and SDVX UFC modes, if the main screen locks to the wrong framerate (usually something like 75FPS or 90FPS) instead of 120, it may be caused by the GPU driver being unable to render at 120Hz and 60Hz at the same time.
-  * For NVIDIA GPU, ensure that V-Sync options are set to `Use the 3D application setting`
+  * For NVIDIA GPU, ensure that V-Sync options are set to `Use the 3D application setting`. This usually resolves the issue.
   * For AMD GPU, there isn't a setting for this, and many report problems with subscreen. (Wait for Vertical Refresh option does not affect DirectX games)
   * As a workaround, try launching with `Only use one monitor (-graphics-force-single-adapter)` and see if it fixes your FPS issues. Alternatively, disable your monitors except the primary.
 * If you have multiple monitors, be careful when using `Only use one monitor (-graphics-force-single-adapter)` option to display the game full screen on the primary monitor and showing the desktop on the other monitor. For IIDX TDJ, this may result in unstable monitor check, and rare microstutters / desyncs in the game. This may be affecting SDVX VM as well, but difficult to tell. This is most likely due to how DirectX renders full screen games with V-Sync enabled, in addition to drawing the desktop on a different monitor.
