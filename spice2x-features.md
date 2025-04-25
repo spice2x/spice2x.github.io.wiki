@@ -282,7 +282,7 @@ For builds prior to `25-04-25`, the following files are used for some of the opt
 * `%appdata%\spicetools_patch_manager.json`
 * `%appdata%\spicetools_camera_control.json`
 
-For build `25-04-25` and onward, those optional JSON files will be saved in a subdirectory instead. The spice2x subdirectory will be tried first, and then fall back to the root of %appdata% if the files don't exist.
+For build `25-04-25` and onward, those optional JSON files will be saved in a subdirectory instead. The spice2x subdirectory will be tried first, and then fall back to the root of `%appdata%` if the files don't exist.
 * `%appdata%\spice2x\*.json
 
 You can override the path for some of these files - e.g., `-cfgpath`. Just make sure you always pass it in via the command line, for all `spicecfg.exe`, `spice.exe`, and `spice64.exe`.
