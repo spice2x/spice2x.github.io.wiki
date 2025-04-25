@@ -287,7 +287,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 ## Metal Gear Arcade
 
  * A microphone is required to boot.
- * Game may crash after playing a match or a mission; LargeAddressAware variant of spice.exe may help with this (will be included in the next release) - See [Issue 280](https://github.com/spice2x/spice2x.github.io/issues/280).
+ * Game may crash after playing a match or a mission; LargeAddressAware variant of spice.exe may help with this (included in beta builds as of `25-04-24`) - See [Issue 280](https://github.com/spice2x/spice2x.github.io/issues/280).
 
 # Unity-based Games
 
