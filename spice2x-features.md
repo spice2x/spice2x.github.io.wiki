@@ -284,5 +284,3 @@ The config files for Spice are stored in `%appdata%`:
 
 (for build `25-04-25` and onwards:)
 * `%appdata%\spice2x\*.json`
-
-... yes, we are aware that the files are in `%appdata%` instead of in a subfolder. These were decisions made by original spicetools developers and we can't move things now without a breaking change. If this bothers you, you can use options like `-cfgpath`.
