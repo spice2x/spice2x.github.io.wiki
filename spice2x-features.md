@@ -284,3 +284,5 @@ The config files for Spice are stored in `%appdata%`:
 
 (for build `25-04-25` and onwards:)
 * `%appdata%\spice2x\*.json`
+
+You can override the path for some of these files - e.g., `-cfgpath`. Just make sure you always pass it in via the command line, for all `spicecfg.exe`, `spice.exe`, and `spice64.exe`.
