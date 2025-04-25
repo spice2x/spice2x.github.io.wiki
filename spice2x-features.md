@@ -274,9 +274,15 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 The config files for Spice are stored in `%appdata%`:
 
 * `%appdata%\spicetools.xml`
+
+(for builds prior to `25-04-25`:)
+
 * `%appdata%\spicetools_card_manager.json`
 * `%appdata%\spicetools_screen_resize.json`
 * `%appdata%\spicetools_patch_manager.json`
 * `%appdata%\spicetools_camera_control.json`
+
+(for build `25-04-25` and onwards:)
+* `%appdata%\spice2x\*.json`
 
 ... yes, we are aware that the files are in `%appdata%` instead of in a subfolder. These were decisions made by original spicetools developers and we can't move things now without a breaking change. If this bothers you, you can use options like `-cfgpath`.
