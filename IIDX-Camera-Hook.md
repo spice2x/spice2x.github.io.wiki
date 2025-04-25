@@ -31,50 +31,50 @@ If your real / fake camera is not supported, look into [2dxcamhook](https://gith
 
 ## FAQ
 
-### Camera is not detected in game or test menu
+#### Camera is not detected in game or test menu
 Check the log for messages from `camhook` or `tdjcam`. Most likely, your DLL is not supported.
 
-### My DLL is not supported?
+#### My DLL is not supported?
 If you know the offsets for your DLL, you can override them using `IIDX Cam Hook Offset Override (-iidxcamhookoffset)` option. Take a look at [this repo](https://github.com/aixxe/2dxcamhook/tree/master/versions) for examples. 
 
-### My camera is cut off / squished / wrong aspect ratio
+#### My camera is cut off / squished / wrong aspect ratio
 Bring up the camera control overlay and change the draw settings.
 
-### I want to flip / rotate / mirror my camera image
+#### I want to flip / rotate / mirror my camera image
 As of version `24-09-14` this is possible to do in the Camera Control overlay.
 
 Note: `IIDX Camera Order Flip (-iidxflipcams)` does not "flip" your camera image, it's for changing which of your cameras is used for FRONT vs. TOP camera.
 
-### Image is low resolution / low FPS
+#### Image is low resolution / low FPS
 Bring up the camera control overlay and change the resolution/framerate settings.
 
-### I'm trying to display only my controller but the top camera view is cut off
+#### I'm trying to display only my controller but the top camera view is cut off
 One of the camera layout option in game is to only display the control deck. This needs a manual "focus". Go to test menu, `I/O Check`, `Camera Check` and change the `TRIMMING` value until the red box is located where you desire.
 
-### What I see in Test Menu and in-game are completely different
+#### What I see in Test Menu and in-game are completely different
 It's to be expected, the game just does that - namely, the displayed aspect ratio is different. Adjust aspect ratio and cropping options during the song in the camera overlay menu.
 
-### Camera options in test menu (green sliders) do not work
+#### Camera options in test menu (green sliders) do not work
 This is by design. Use the camera control overlay instead.
 
-### I have two cameras and they are in the wrong order (front and top cameras)
+#### I have two cameras and they are in the wrong order (front and top cameras)
 Use `IIDX Camera Order Flip (-iidxflipcams)` option.
 
-### I have three or more cameras and spice is picking up the wrong ones
+#### I have three or more cameras and spice is picking up the wrong ones
 Update to `spice2x-24-12-06` and use `-iidxcamhooktop` and `-iidxcamhookfront` options.
 
-### Can I combine camera hook with TDJ play record feature?
+#### Can I combine camera hook with TDJ play record feature?
 Yes! It'll work as you expect, **but**:
 
 Make sure your webcam is bound to the `top` camera and not the `front` camera. The game will intentionally blank out the front face camera in recordings, so you **must** use the top camera for play record feature. Check or uncheck `IIDX Camera Order Flip` option to switch the ordering.
 
 Also, be mindful of your privacy as the recorded video with your camera feed will be uploaded to your EA server. spice2x has no control over where your videos are uploaded or how it's shared.
 
-### Turning on camera hook causes unstable monitor check / high CPU usage
+#### Turning on camera hook causes unstable monitor check / high CPU usage
 
 Cameras are always on while the game is running. Lower the resolution and refresh rate for your camera using the camera overlay. You really don't need anything higher than 720p.
 
-### Getting OBS Virtual Camera to work
+#### Getting OBS Virtual Camera to work
 
 If you have Windows 11 version 22000 or higher, and the latest OBS version, OBS *should* show up as a device in spice. Check for messages like this in the log:
 
@@ -96,10 +96,10 @@ Get-CimInstance -Namespace root\cimv2 -ClassName Win32_PnPEntity | Where-Object 
 
 This should result in Windows Virtual Camera Device showing up, which is the device that OBS and spice will use. If it doesn't show up (and you're on Windows 11 version 22000+) then, well, we're not quite sure, since this doesn't seem to be documented anywhere by Microsoft or OBS...
 
-#### Developer details
+##### Developer details
 
 spice2x cam hook uses Windows MF (Media Foundation) API for enumerating and capturing webcams. OBS Virtual Camera uses the legacy DirectShow APIs, which is not compatible. It seems that the new Windows 11 virtual camera stack serves as a compatibility layer, but very little documentation exists.
 
-### Camera stuttering for no apparent reason
+#### Camera stuttering for no apparent reason
 
 Check for [TikTok LIVE Studio](https://www.hanselman.com/blog/webcam-randomly-pausing-in-obs-discord-and-websites-lsvcam-and-tiktok-studio) (LSVCam) and uninstall it.
