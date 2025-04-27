@@ -1,10 +1,8 @@
 # BEFORE YOU START TROUBLESHOOTING...
 
-> [!CAUTION]
-> Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed first and [use the latest build of spice2x](https://github.com/spice2x/spice2x.github.io/releases)! Otherwise you're wasting your time.
-
-> [!CAUTION]
-> If you have Rivatuner (RTSS) or MSI Afterburner, **fully** shut both of them down before running spice, otherwise your game may crash or hang, sometimes without any trace in the log.
+* Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed first and [use the latest build of spice2x](https://github.com/spice2x/spice2x.github.io/releases)! Otherwise you're wasting your time.
+* If you have Rivatuner (RTSS) or MSI Afterburner, **fully** shut both of them down before running spice, otherwise your game may crash or hang, sometimes without any trace in the log.
+* Always open `log.txt` using `SHIFT-JIS` encoding.
 
 # Common issues across all games
 ## General
