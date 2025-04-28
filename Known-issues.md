@@ -181,10 +181,11 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
 #### TDJ Windowed Subscreen
 
-If running TDJ in windowed mode with subscreen in a separate window:
+If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-iidxnosub` off):
 
  * If the subscreen window stops accepting mouse clicks or uses the wrong coordinates: try turning on `IIDX TDJ Subscreen Disable (-iidxnosub)` and using single-window instead. 
- * For first boot, backup data initialization may hang the game or end up with a crash. Backup data should still be created, so a restart should fix it; if it still doesn't help, try running full screen or with subscreen disabled to create backup data.
+ * For first boot, backup data initialization may hang the game or end up with a crash. Backup data should still be created, so a restart should fix it.
+    * If backup data still fails to create, run the game once in full screen, or with `-iidxnosub` enabled.
 
 #### The following can happen if you have the wrong DLL type and you're using `-iidxtdj`:
  * Game shuts down immediately with no obvious crashes in the log
