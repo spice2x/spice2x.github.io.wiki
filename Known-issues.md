@@ -183,7 +183,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 
 If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-iidxnosub` off):
 
- * If the subscreen window stops accepting mouse clicks or uses the wrong coordinates: try turning on `IIDX TDJ Subscreen Disable (-iidxnosub)` and using single-window instead. 
+ * If the subscreen window stops accepting mouse clicks or uses the wrong coordinates: try turning on `IIDX TDJ Subscreen Disable (-iidxnosub)` and using single-window instead. (We suspect that some monitor layouts confuse the mouse-as-touch function, but only a couple users ever reported this so we have not been able to root cause the issue)
  * For first boot, backup data initialization may hang the game or end up with a crash. Backup data should still be created, so a restart should fix it.
     * If backup data still fails to create, run the game once in full screen, or with `-iidxnosub` enabled.
 
