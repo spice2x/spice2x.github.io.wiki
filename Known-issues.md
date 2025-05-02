@@ -373,4 +373,4 @@ Another sign of this is that your 64-bit game DLL doesn't load at `0x180000000`,
  * `I:avs-game: loaded successfully (0x180000000)` <- GOOD
  * `I:avs-game: loaded successfully (0xdbf0000)` <- anything other than `0x180000000` is often BAD
 
-To fix this, please fully shut down both RTSS and Afterburner.
+To fix this, please fully shut down both RTSS and Afterburner. Before launching the game.
