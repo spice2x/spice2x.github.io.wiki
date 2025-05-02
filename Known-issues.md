@@ -357,5 +357,13 @@ Really old games do not support FeliCa card numbers, instead they expect all car
     * In either case, download a newer version from [ifs_layeredfs](https://github.com/mon/ifs_layeredfs) and add it as a DLL hook (`-k`).
  * Riva Tuner Statistics Server (RTSS) / MSI Afterburner is known to cause mystery crashes during boot on some PCs.
     * Common sign of above issue is that your 64-bit game DLL doesn't load at `0x180000000`, because RTSS injects itself to the game early during launch. Some games boot with an assumption that its game DLL loads at that precise address.
-    * `I:avs-game: loaded successfully (0x180000000)` <- GOOD
-    * `I:avs-game: loaded successfully (0xdbf0000)` <- anything other than `0x180000000` is BAD
+        * `I:avs-game: loaded successfully (0x180000000)` <- GOOD
+        * `I:avs-game: loaded successfully (0xdbf0000)` <- anything other than `0x180000000` is BAD
+    * The failure usually looks like this:
+
+```
+I:acio: SpiceTools ACIO
+W:signal: exception raised: EXCEPTION_ACCESS_VIOLATION
+I:signal: printing callstack
+<end of file>
+```
