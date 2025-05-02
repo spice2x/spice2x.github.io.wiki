@@ -355,11 +355,12 @@ Really old games do not support FeliCa card numbers, instead they expect all car
  * For more, please see the GitHub [issue tracker](https://github.com/spice2x/spice2x.github.io/issues).
  * Builds of spice2x `24-11-20` and older ship with ifs_layeredfs built in, but it's an old and slightly broken version. As of `24-12-06`, the built-in plugin is completely removed.
     * In either case, download a newer version from [ifs_layeredfs](https://github.com/mon/ifs_layeredfs) and add it as a DLL hook (`-k`).
- * Riva Tuner Statistics Server (RTSS) / MSI Afterburner is known to cause mystery crashes during boot on some PCs.
-    * Common sign of above issue is that your 64-bit game DLL doesn't load at `0x180000000`, because RTSS injects itself to the game early during launch. Some games boot with an assumption that its game DLL loads at that precise address.
-        * `I:avs-game: loaded successfully (0x180000000)` <- GOOD
-        * `I:avs-game: loaded successfully (0xdbf0000)` <- anything other than `0x180000000` is often BAD
-    * The failure usually looks like this:
+
+## RTSS / Afterburner silent crash
+
+Riva Tuner Statistics Server (RTSS) / MSI Afterburner is known to cause mystery crashes during boot.
+
+The failure usually looks like this:
 
 ```
 I:acio: SpiceTools ACIO
@@ -367,3 +368,7 @@ W:signal: exception raised: EXCEPTION_ACCESS_VIOLATION
 I:signal: printing callstack
 <end of file>
 ```
+
+Another sign of this is that your 64-bit game DLL doesn't load at `0x180000000`, because RTSS injects itself to the game early during launch. Some games boot with an assumption that its game DLL loads at that precise address.
+ * `I:avs-game: loaded successfully (0x180000000)` <- GOOD
+ * `I:avs-game: loaded successfully (0xdbf0000)` <- anything other than `0x180000000` is often BAD
