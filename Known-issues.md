@@ -358,7 +358,7 @@ Really old games do not support FeliCa card numbers, instead they expect all car
 
 ## RTSS / Afterburner silent crash
 
-Riva Tuner Statistics Server (RTSS) / MSI Afterburner is known to cause mystery crashes during boot.
+Riva Tuner Statistics Server (RTSS) and MSI Afterburner are known to cause mystery crashes during boot.
 
 The failure usually looks like this:
 
@@ -372,3 +372,5 @@ I:signal: printing callstack
 Another sign of this is that your 64-bit game DLL doesn't load at `0x180000000`, because RTSS injects itself to the game early during launch. Some games boot with an assumption that its game DLL loads at that precise address.
  * `I:avs-game: loaded successfully (0x180000000)` <- GOOD
  * `I:avs-game: loaded successfully (0xdbf0000)` <- anything other than `0x180000000` is often BAD
+
+To fix this, please fully shut down both RTSS and Afterburner.
