@@ -59,21 +59,13 @@ For `"type": "signature"`, the [patch object](#patch-object-properties) has the 
 
 |Property|Type|Description|
 |:-|:-|:-|
-|`signature`|String||
-|`replacement`|String||
+|`signature`|String|Signature to match on. String of hex bytes, but with wildcards represented as `??` or `XX`.|
+|`replacement`|String|Replacement bytes. Can also include wildcards as `??` or `XX`.|
 |`dllName`|String|Name of the module in which the patch is to be applied.|
-|`offset`\*|Integer|Integer representation of the offset.|
-|`usage`\*|Integer||
+|`offset`\*|Integer|Byte offset to start replacing, starting with the beginning of signature match.|
+|`usage`\*|Integer|Finds the n-th match, 0-based. Omitting this or setting this to 0 means use the first signature match, 1 is second match, and so on.|
 
 \*Optional.
-
-`patch` object properties:
-
-|Property|Type|Description|
-|:-|:-|:-|
-|`dllName`|String|Name of the module in which the patch is to be applied.|
-|`offset`|Integer|Integer representation of the offset at which the patch is to be applied.|
-|`data`|String|Patch data in hexadecimal.|
 
 ### Number Patch Properties
 
