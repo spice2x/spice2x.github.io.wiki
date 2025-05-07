@@ -77,7 +77,7 @@
 
 ⚠️ 1 (BOOTH) - playable, but [audio](https://github.com/spice2x/spice2x.github.io/issues/186) and potentially graphical issues
 
-✅ 2 (Infinite Infection) and above - well tested
+✅ 2 (Infinite Infection) and above - well tested. Print-to-file supported.
 
 ### Mahjong Fight Club
 
@@ -89,7 +89,7 @@
 
 ### Love Plus
 
-✅
+✅ Print-to-file supported.
 
 ### Scotto
 
