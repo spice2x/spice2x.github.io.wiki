@@ -89,7 +89,7 @@
 
 ### Love Plus
 
-✅ Print-to-file supported.
+✅ (Print-to-file supported)
 
 ### Scotto
 
@@ -101,7 +101,7 @@
 
 ### Otoca D'or
 
-✅
+✅ (Print-to-file supported)
 
 ### Winning Eleven Arcade Championship 2012
 
