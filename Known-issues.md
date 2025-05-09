@@ -302,7 +302,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Love Plus
 
- * Log tends to be very spammy. You should just check `Disable Debug Hooks (-dbghookdisable)`.
+ * Log tends to be very spammy. If this bothers you, check `Disable Debug Hooks (-dbghookdisable)`.
 
 # Unity-based Games
 
