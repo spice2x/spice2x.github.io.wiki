@@ -69,6 +69,10 @@ v2.0 will **not** work. v1.8 should work.
 
 Make sure codecs are installed - read the [FAQ page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#gitadora).
 
+### LovePlus
+
+Ensure you have `cpusbxpkm.dll`.
+
 ### DDR
 
 #### Registering codecs (mandatory)
