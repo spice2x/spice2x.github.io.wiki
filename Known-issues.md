@@ -302,7 +302,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Love Plus
 
- * If the game fails to load with DLL dependency error, make sure you have `cpusbxpkm.dll`. This will be included in the stubs/32 directory in a future spice release.
+ * If the game fails to load with DLL dependency error, make sure you have `cpusbxpkm.dll`. This is included in the `stubs/32` directory in the spice archive.
  * Camera is disabled by default. It can be enabled by using `LovePlus Camera Enable (-lovepluscam)` option, but you will need a compatible camera. Many webcams will not work. [One user](https://github.com/spice2x/spice2x.github.io/pull/318#issuecomment-2861787537) has managed to get it working on a laptop webcam.
  * If your game hangs on a white screen after selecting a mode and watching the tutorial animation, apply the `Fix tutorial hang` patch from a patcher.
 
