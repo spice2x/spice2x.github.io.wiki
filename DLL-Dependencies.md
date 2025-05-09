@@ -71,7 +71,7 @@ Make sure codecs are installed - read the [FAQ page](https://github.com/spice2x/
 
 ### LovePlus
 
-Ensure you have `cpusbxpkm.dll`.
+Ensure you have `cpusbxpkm.dll`. You can grab a copy from spice2x archive - check in `stubs/32`.
 
 ### DDR
 
