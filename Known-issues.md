@@ -300,6 +300,10 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * A microphone is required to boot.
  * Game may crash after playing a match or a mission; LargeAddressAware variant of spice.exe may help with this (included in beta builds as of `25-04-24`) - See [Issue 280](https://github.com/spice2x/spice2x.github.io/issues/280).
 
+## Love Plus
+
+ * Log tends to be very spammy. You should just check `Disable Debug Hooks (-dbghookdisable)`.
+
 # Unity-based Games
 
 Spicetools was never designed to provide support for games based on the Unity engine. While few games are supported, many basic functionalities may be missing compared to support for other games.
