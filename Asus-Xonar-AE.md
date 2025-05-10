@@ -67,7 +67,7 @@ Plugging into the Headphones jack and putting Sonic Studio Headphones mode will 
 1. Open up the subscreen, go to Sound option, and use the headphone volume buttons at the bottom to change the volume for each player.
 
 > [!NOTE]  
-> According to the cabinet manual, center out is used for the bass platform.
+> According to the cabinet manual, center out is used for the bass platform and the woofers.
 
 > [!TIP]
 > For the headphone volume controls to work, make sure you do not enable the `Increase Game Volume` patch, because the point of that hex edit is to bypass any volume limiting done by the game, which makes the headphone volume control not work! The unfortunate downside is that it might be a bit quiet, since a real cabinet uses a custom amplifier for both speakers and headphones. You may need to mess with impedance settings in Sonic Studio for headphones, or get an additional  amplifier. 
