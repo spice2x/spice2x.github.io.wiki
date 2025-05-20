@@ -68,12 +68,11 @@
     * XG3 Drum: L32 J:A:A or J:B:A
     * XG3 Guitar: L33 J:A:A or J:B:A
 
-## DDR
+## DDR (Dance Dance Revolution)
 
- * DDR is known to crash when you change window decoration (borderless window) - option has been disabled in the UI.
- * Game may crash if running in windowed mode & focus is taken away while the game is booting.
  * 99% of unknown crashes are due to missing DirectX dependencies or codecs.
     * For instructions on setting up DirectX and codecs, follow [this page](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies), especially the section specifically about DDR.
+ * Game may crash if running in windowed mode & focus is taken away while the game is booting.
 
 ## SDVX
 
