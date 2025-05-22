@@ -297,7 +297,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 ## Metal Gear Arcade
 
  * A microphone is required to boot.
- * Game may crash after playing a match or a mission; LargeAddressAware variant of spice.exe may help with this (included in beta builds as of `25-04-24`) - See [Issue 280](https://github.com/spice2x/spice2x.github.io/issues/280).
+ * Game may crash after playing a match or a mission; LargeAddressAware variant of spice.exe may help with this - check `extras` directory in the archive.
 
 ## Love Plus
 
