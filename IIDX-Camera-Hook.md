@@ -1,3 +1,5 @@
+This page is about `IIDX Cam Hook (-iidxcamhook)` option fir IIDX 27+.
+
 ## Requirements
 
 ### Version requirements
