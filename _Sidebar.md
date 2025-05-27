@@ -22,7 +22,7 @@
 * [Touchscreens](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 * [PC optimization](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization)
 
-## For devs
+## For developers
 * [Compiling spice2x](https://github.com/spice2x/spice2x.github.io/wiki/Compiling-spice2x)
 * [patches.json specification](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-specification)
 * [HID Lights](https://github.com/spice2x/spice2x.github.io/wiki/HID-lights)
