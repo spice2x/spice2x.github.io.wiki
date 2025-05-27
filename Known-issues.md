@@ -19,7 +19,6 @@
  * If game crashes with `(AcLayers): (unknown): NotifyShims` on the stack - this is an internal Windows component crashing. Unsure what the exact cause is, but try unchecking `Disable fullscreen optimizations` and other compatibility options in `Properties` dialog for `spice.exe` / `spice64.exe`. Seems to be affecting small number of Windows 11 users.
  * No support will be provided for Linux users running with WINE / proton; you're on your own. That being said, we are not against other developers working on getting things to work better in Linux. If there are any small tweaks to the code base that can be made to make it easier to run on Linux, please feel free to submit a patch.
  * If spice fails to launch on older OSes with `api-ms-win-crt-convert-l1-1-0.dll is missing` message (Windows 7 and Windows 8), please ensure [UCRT is installed by downloading KB2999226](https://support.microsoft.com/help/2999226).
- * If you're trying to capture the game with OBS, make sure you launch OBS as an administrator. Spice always run as admin, so the broadcast software must also be running at the same privilege level.
 
 ## Configurator (spicecfg)
  * If `spicecfg.exe` fails to launch or crashes, try running `spice.exe -cfg` or `spice64.exe -cfg`  in the command line instead of spicecfg, which launches the configurator but with logging enabled. It's not *exactly* the same environment as spicecfg, but it's close enough.
@@ -39,6 +38,7 @@
 
 ## Graphics
 
+ * If you're trying to capture the game with OBS, make sure you launch OBS as an administrator. Spice always run as admin, so the broadcast software must also be running at the same privilege level.
  * Almost all of the supported games are meant to run in exclusive full screen. Running in windowed mode is a hack done on per-game basis. Things may not work as expected in windowed mode. Namely:
     * Some multi-monitor games will fail to display more than one window.
     * For most touch screen games, game will launch as borderless window. Touch coordinates may not be aligned if resized or moved.
