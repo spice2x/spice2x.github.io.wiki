@@ -184,13 +184,14 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * If a game mysteriously hangs & shuts down when starting certain songs, with no stack trace in the log, it's most likely a failure in NVENC trying to enable Play Record function. Try playing a song that doesn't have the record icon, or try disabling play record support on the server side, and see if it helps.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `IIDX TDJ Subscreen Disable (-iidxnosub)` option. Subscreen overlay will continue to work.
  * iidx28-29 may mysteriously crash during boot when using `-iidxtdj` option on 003 DLL. As a fix, enable `Lightning Mode camera crash fix for spicetools` patch, or just use 010 DLL.
- * If you are using TDJ windowed mode with a separate window for the subscreen, clicking with the mouse on the sub window may occasionally stop working if you have the overlay enabled in the main window. Turn off the overlay (including the FPS display) and try clicking again.
 
 #### TDJ Windowed Subscreen
 
 If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-iidxnosub` off):
 
- * If the subscreen window stops accepting mouse clicks or uses the wrong coordinates: try turning on `IIDX TDJ Subscreen Disable (-iidxnosub)` and using single-window instead. (We suspect that some monitor layouts confuse the mouse-as-touch function, but only a couple users ever reported this so we have not been able to root cause the issue)
+ * If the subscreen window stops accepting mouse clicks or uses the wrong coordinates:
+    * First, close the overlay in the main window and try again. The overlay may hijack your clicks - this includes the FPS counter.
+    * If that doesn't help, try turning on `IIDX TDJ Subscreen Disable (-iidxnosub)` and use single-window mode instead.
  * For first boot, backup data initialization may hang the game or end up with a crash. Backup data should still be created, so a restart should fix it.
     * If backup data still fails to create, run the game once in full screen, or with `-iidxnosub` enabled.
 
