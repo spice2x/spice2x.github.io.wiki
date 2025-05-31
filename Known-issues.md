@@ -116,6 +116,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * You have bad / incomplete data.
     * Either you are missing the texture file mentioned, or your DLLs are outdated (missed DLL updates) or mismatched.
         * Double check that you do not have conflicting DLLs in multiple places (such as in `modules` directory and also in the game root). It's probably `afp-core.dll` and `afp-utils.dll`.
+ * SpiceCompanion subscreen mirroring does not register touches if you are using windowed mode.
 
 ### Server-side graphics settings (SUBMONITOR_VSYNC_ENABLE and USE_CUDA_VIDEO_PRESENTER)
 
