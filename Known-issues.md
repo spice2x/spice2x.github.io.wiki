@@ -190,7 +190,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
 If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-iidxnosub` off):
 
  * If the subscreen window stops accepting mouse clicks or uses the wrong coordinates:
-    * First, close the overlay in the main window and try again. The overlay may hijack your clicks - this includes the FPS counter.
+    * First, close the overlay in the main window by pressing F12, and try again. The overlay may hijack your clicks - this includes the FPS counter.
     * If that doesn't help, try turning on `IIDX TDJ Subscreen Disable (-iidxnosub)` and use single-window mode instead.
  * For first boot, backup data initialization may hang the game or end up with a crash. Backup data should still be created, so a restart should fix it.
     * If backup data still fails to create, run the game once in full screen, or with `-iidxnosub` enabled.
