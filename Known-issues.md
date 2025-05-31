@@ -184,7 +184,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
  * If a game mysteriously hangs & shuts down when starting certain songs, with no stack trace in the log, it's most likely a failure in NVENC trying to enable Play Record function. Try playing a song that doesn't have the record icon, or try disabling play record support on the server side, and see if it helps.
  * TDJ mode may fail to launch if you have 3 or more monitors connected. Disconnect them so that you only have 1 or 2 connected, or use `IIDX TDJ Subscreen Disable (-iidxnosub)` option. Subscreen overlay will continue to work.
  * iidx28-29 may mysteriously crash during boot when using `-iidxtdj` option on 003 DLL. As a fix, enable `Lightning Mode camera crash fix for spicetools` patch, or just use 010 DLL.
- * If you are using TDJ windowed mode with a separate window for the subscreen, clicking with the mouse may occasionally stop working if you have the overlay enabled. Turn off the overlay (including the FPS display) and try clicking again.
+ * If you are using TDJ windowed mode with a separate window for the subscreen, clicking with the mouse on the sub window may occasionally stop working if you have the overlay enabled in the main window. Turn off the overlay (including the FPS display) and try clicking again.
 
 #### TDJ Windowed Subscreen
 
