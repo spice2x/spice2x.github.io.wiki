@@ -127,7 +127,9 @@ Uses Exclusive WASAPI.
 
 Use `Low Latency Shared Audio` option (`-lowlatencysharedaudio`) to reduce latency. If your audio device supports it, it can lower the round-trip latency from a typical 10ms down to 2-3ms, which is a significant improvement.
 
-Requires Windows 10. Works for DirectSound and shared mode WASAPI, but does not work for exclusive WASAPI or ASIO.
+Requires Windows 10 or higher. Works for DirectSound and shared mode WASAPI, but does not work for exclusive WASAPI or ASIO.
+
+### How do I know if it's doing anything?
 
 Enable the option and check `log.txt`. It'll look something like this
 
