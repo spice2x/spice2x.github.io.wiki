@@ -328,7 +328,7 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
 
 ## SpiceCompanion Issues
 
- * If your touches don't register and only moves the mouse cursor around, make sure the overlay is hidden. This includes the FPS counter - hide that too, by pressing F12.
+ * If your touches don't register on the subscreen and instead only moves the mouse cursor around on the main screen, make sure the overlay is hidden. This includes the FPS counter - hide that too, by pressing F12.
 
 # Touch
 
