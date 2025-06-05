@@ -1,12 +1,12 @@
 This page is about `IIDX Cam Hook (-iidxcamhook)` option for IIDX 27+.
 
+For IIDX25/26, information on this page does not apply. Instead, just plug in your webcam, uncheck `IIDX Disable Cameras`, and see if the game will detect your cameras. Many off the shelf webcams will work, YMMV.
+
 ## Requirements
 
 ### Version requirements
 
 `IIDX Cam Hook (-iidxcamhook)` option only works for IIDX27 and up. Both LDJ and TDJ modes will work.
-
-For IIDX25/26, information on this page does not apply. Instead, just plug in your webcam, uncheck `IIDX Disable Cameras`, and see if the game will detect your cameras. Many off the shelf webcams will work, YMMV.
 
 ### DLL requirements
 
