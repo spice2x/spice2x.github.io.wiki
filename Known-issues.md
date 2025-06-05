@@ -326,6 +326,10 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
  * On Windows and Android apps, multi-touch does not seem to work properly.
  * As of 2025, the iOS app has been delisted from the App Store.
 
+## SpiceCompanion Issues
+
+ * If your touches don't register and only moves the mouse cursor around, make sure the overlay is hidden. This includes the FPS counter - hide that too, by pressing F12.
+
 # Touch
 
  * `Always Show Cursor (-s)` option force enables WinTouch hooks. This is usually **not** what you want if you're using a touch screen, so leave it off.
