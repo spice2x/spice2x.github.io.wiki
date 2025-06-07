@@ -1,7 +1,7 @@
 These are prerequisites for most games supported by spice2x.
 
 > [!CAUTION]
-> Please carefully read **all** of this page, scrolling to the bottom. You will likely have to install multiple things to resolve your dependency issues (DLL could not be loaded error)
+> Please carefully read **all** of this page, scrolling to the bottom. You will likely have to install multiple things to resolve your dependency issues (DLL could not be loaded error), and potentially reboot multiple times.
 
 ## Windows dependencies
 
