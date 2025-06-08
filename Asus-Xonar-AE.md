@@ -46,6 +46,7 @@ The jack configuration depends on the game. For most scenarios, plugging speaker
 ## Setting up the driver and Sonic Studio software
 
 1. Install the [official driver](https://www.asus.com/us/motherboards-components/sound-cards/gaming/xonar-ae/helpdesk_download?model2Name=Xonar-AE) from Asus. 
+1. Reboot when prompted.
 1. Open the Sonic Studio app that was installed. You can enable or disable audio effects, or switch between Speakers and Headphones mode.
 1. To adjust ASIO buffer size, right click on Sonic Studio tray icon and click on `Open ASIO` settings. It's usually fine to leave it at 4ms.
 
