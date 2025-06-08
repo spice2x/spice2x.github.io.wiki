@@ -27,3 +27,8 @@ Unfortunately, due to upstream toolchain changes, it has become extremely cumber
 While we understand that many arcade cabs are still running Windows XP, it has become a lower priority requirement for spice2x due to additional cost. Please stick to bemanitools or older versions of spicetools.
 
 Details: this is due to MinGW dropping support for it. In theory, if you recompiled MinGW with the correct flags set for XP compatibility, remove some of the new code that fail to compile, it would work in theory. [Issue 109](https://github.com/spice2x/spice2x.github.io/issues/109)
+
+## Help! spice2x suddenly stopped compiling!
+
+Most likely, this is due to some upstream change in MinGW. This is the unfortunate result of relying on Arch tool chain. Please report a bug or file a PR.
+
