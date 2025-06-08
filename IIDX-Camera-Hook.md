@@ -76,7 +76,14 @@ Also, be mindful of your privacy as the recorded video with your camera feed wil
 
 #### Turning on camera hook causes unstable monitor check / high CPU usage
 
-Cameras are always on while the game is running. Lower the resolution and refresh rate for your camera using the camera overlay. You really don't need anything higher than 720p.
+Cameras are always on while the game is running. A lot of the camera logic is CPU-bound as well. As a result, you may experience performance issues.
+
+To mitigate this:
+
+* Lower the resolution and refresh rate; you really don't need anything higher than 720p.
+* Avoid using horizontal / vertical flip, as these are expensive operations.
+
+The above options can be changed in the camera overlay menu.
 
 #### Getting OBS Virtual Camera to work
 
