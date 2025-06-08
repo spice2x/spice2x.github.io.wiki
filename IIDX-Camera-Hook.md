@@ -76,7 +76,7 @@ Also, be mindful of your privacy as the recorded video with your camera feed wil
 
 #### Turning on camera hook causes unstable monitor check / high CPU usage / occasional stutters
 
-Cameras are always on while the game is running. A lot of the camera logic is CPU-bound as well. As a result, you may experience performance issues.
+Cameras are always on while the game is running. A lot of the camera logic is CPU-bound as well. As a result, you may experience performance issues on lower end hardware.
 
 To mitigate this:
 
