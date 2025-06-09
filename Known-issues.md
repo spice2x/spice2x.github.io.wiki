@@ -107,7 +107,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
     * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Originally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you can use the stub DLLs included in the release package, starting with version `2023-12-27` and up. Look in the /stubs/64 folder.
     * If you get graphical glitches, such as missing textures or invisible lasers, enable `-dx9on12` option, but performance may vary depending on your GPU.
     * For running in VM mode with AMD GPU, see below regarding notes scroll speed issue.
- * `SDVX Force 720p (-sdvx720)` does not work for EG. If you must, use windowed mode instead, and then use window resize function.
+ * `SDVX Force 720p (-sdvx720)` does not work for EG. Use other options to resize the game.
  * Some songs with heavy Live2D effects may result in lowered framerate.
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
