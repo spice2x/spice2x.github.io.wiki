@@ -138,6 +138,7 @@ If you are failing to keep a steady framerate, check for background services, es
 
 ### Gitadora
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
+* Game tends to lock to 58FPS at launch and swings inconsistently between 58-60FPS, causing stutters. To fix, look for a “60 FPS Patch” which fixes V-Sync.
 
 ### SDVX
 * Frame drops from Live2D:
