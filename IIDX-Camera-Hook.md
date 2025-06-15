@@ -74,7 +74,7 @@ Make sure your webcam is bound to the `top` camera and not the `front` camera. T
 
 Also, be mindful of your privacy as the recorded video with your camera feed will be uploaded to your EA server. spice2x has no control over where your videos are uploaded or how it's shared.
 
-#### Turning on camera hook causes unstable monitor check / high CPU usage / occasional stutters
+#### Turning on camera hook causes the game to lag / unstable monitor check / high CPU usage / occasional stutters
 
 Cameras are always on while the game is running. A lot of the camera logic is CPU-bound as well. As a result, you may experience performance issues on lower end hardware.
 
