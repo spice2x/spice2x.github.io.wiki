@@ -6,6 +6,8 @@
 > [!WARNING]
 > Systems with AMD GPUs also tend to have random issue when subscreen is enabled (white screen, random crashes, graphical corruptions, etc).
 
+If any of the conditions apply to you, don't spend a bunch of money on a touchscreen and realize later that it doesn't work.
+
 ## Important notes before we begin
 
 This page explains how to properly set up a touch screen for TDJ and VM. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
