@@ -1,3 +1,11 @@
+## Compatibility notes
+
+> [!CAUTION]
+> Gaming laptops with integrated GPU + dedicated GPU combinations are frequently known to have major issues when subscreens are enabled (white screen, random crashes, graphical corruptions, etc).
+
+> [!WARNING]
+> Systems with AMD GPUs also tend to have random issue when subscreen is enabled (white screen, random crashes, graphical corruptions, etc).
+
 ## Important notes before we begin
 
 This page explains how to properly set up a touch screen for TDJ and VM. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
