@@ -6,7 +6,7 @@
 > [!WARNING]
 > Systems with AMD GPUs also tend to have random issue when subscreen is enabled (white screen, random crashes, graphical corruptions, etc).
 
-If any of the conditions apply to you, don't spend a bunch of money on a touchscreen and realize later that it doesn't work.
+If any of the conditions apply to you, don't spend a bunch of money on a touchscreen only to realize later that it doesn't work.
 
 ## Important notes before we begin
 
