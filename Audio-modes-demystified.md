@@ -30,7 +30,7 @@ Audio cannot be directly captured by another application, so a workaround is nee
 
 Lowest latency. Requires special audio device to support ASIO, at specific format, as the game directly communicates with the audio card, skipping Windows audio layers. On most audio hardware, running ASIO will be an exclusive operation (mutes all other audio streams).
 
-Game will not show up in Windows audio mixer.
+Game will not show up in Windows audio mixer. Depending on your audio device, adjusting the volume may or may not be possible.
 
 Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
