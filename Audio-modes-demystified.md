@@ -18,6 +18,8 @@ IIDX25-30 (LDJ), SDVX (nemsys cabinets), Gitadora, etc. Used by most newer games
 
 `Exclusive` here means it only allows one audio stream at a time (i.e., the game takes over all of audio, preventing other games and applications from using it).
 
+Game will not show up in Windows audio mixer.
+
 Some games using WASAPI exclusive mode can be patched (DLL hex edit) to use shared mode instead - but not all games.
 
 Low latency, requires that audio device supports exclusive mode at the correct sample rate. Needs "Allow applications to take exclusive control" setting enabled in Windows audio settings, on by default.
@@ -27,6 +29,8 @@ Audio cannot be directly captured by another application, so a workaround is nee
 ### ASIO
 
 Lowest latency. Requires special audio device to support ASIO, at specific format, as the game directly communicates with the audio card, skipping Windows audio layers. On most audio hardware, running ASIO will be an exclusive operation (mutes all other audio streams).
+
+Game will not show up in Windows audio mixer.
 
 Audio cannot be directly captured by another application, so a workaround is needed to record or share the audio stream.
 
