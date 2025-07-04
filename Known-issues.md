@@ -233,15 +233,17 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Jubeat
 
- * Jubeat is unique in that it's the only OpenGL game.
-    * Your GPU must support OpenGL; some old integrated GPUs have trouble with this. If your GPU doesn't support it, the game will fail to launch.
-    * Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
-    * The game **always** launches in a window without any decorations.
-    * The recommended set up is the following. This way, you can have an experience close to full screen.
-        1. Rotate desktop 90 degrees to portrait mode
-        1. Set resolution to 768x1366 or 768x1360
-        1. If playing on touch screen, move task bar to the top of screen
-        1. Set task bar to auto-hide
+
+* Jubeat is unique in that it's the only OpenGL game.
+* Your GPU must support OpenGL; some old integrated GPUs have trouble with this. If your GPU doesn't support it, the game will fail to launch.
+  * Older Intel HD Graphics (integrated) **will** fail to launch. You can tell if the game disappears after `CreateWindowExA hook hit` in the log.
+* Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
+* The game **always** launches in a window without any decorations.
+* The recommended set up is the following. This way, you can have an experience close to full screen.
+    1. Rotate desktop 90 degrees to portrait mode
+    1. Set resolution to 768x1366 or 768x1360
+    1. If playing on touch screen, move task bar to the top of screen
+    1. Set task bar to auto-hide
 
 ## Popn
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
