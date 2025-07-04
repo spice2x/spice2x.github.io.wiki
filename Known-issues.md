@@ -233,11 +233,10 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Jubeat
 
-
 * Jubeat is unique in that it's the only OpenGL game.
 * Your GPU must support OpenGL; some old integrated GPUs have trouble with this. If your GPU doesn't support it, the game will fail to launch.
   * Older Intel HD Graphics (integrated) **will** fail to launch. You can tell if the game disappears after `CreateWindowExA hook hit` in the log.
-* Therefore, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
+* Due to the game using OpenGL, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
 * The game **always** launches in a window without any decorations.
 * The recommended set up is the following. This way, you can have an experience close to full screen.
     1. Rotate desktop 90 degrees to portrait mode
