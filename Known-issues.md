@@ -57,8 +57,7 @@
 
 ## Gitadora
 
- * Gitadora may seem like it's stuttering, notes not moving at a steady framerate - if you see this, turn off full screen optimizations for spice64.exe.
- * To troubleshoot MIDI drums, see [MIDI input](https://github.com/spice2x/spice2x.github.io/wiki/MIDI-Input) page.
+ * Gitadora may seem like it's stuttering, notes not moving at a steady framerate; check [this section for fixes](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#gitadora).
 
 ### XG2 / XG3
 
