@@ -239,6 +239,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 * Due to the game using OpenGL, many of the graphics options simply do not work, including but not limited to: screenshots, window options, image scaling, streaming to Companion, etc.
 * The game **always** launches in a window without any decorations.
 * The recommended set up is the following. This way, you can have an experience close to full screen.
+    1. Set the screen as main monitor, if you have multiple
     1. Rotate desktop 90 degrees to portrait mode
     1. Set resolution to 768x1366 or 768x1360
     1. If playing on touch screen, move task bar to the top of screen
