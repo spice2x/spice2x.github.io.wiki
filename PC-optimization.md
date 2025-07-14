@@ -134,6 +134,7 @@ If you have no choice but to run on a laptop:
 * For iidx27-29, LDJ patched to run at 120Hz tends to use less resources than TDJ. iidx30 is a mix of both, depending on DLL type. For iidx31+, not a huge difference between LDJ and TDJ.
 * If you get bad monitor check or unsteady framerate after enabling Cam Hook feature, turn down the camera resolution and framerate. See [the wiki page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook) for more details.
 * If running TDJ mode on multiple monitors result in low frame rate, see the [section on Multiple Monitors](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#multiple-monitors).
+* Camera hook may cause performance issues if incorrectly configured. [See here for details](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook#turning-on-camera-hook-causes-the-game-to-lag--unstable-monitor-check--high-cpu-usage--occasional-stutters).
 
 ## Gitadora
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
