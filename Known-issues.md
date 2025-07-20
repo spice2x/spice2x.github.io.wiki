@@ -311,6 +311,10 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * Camera is disabled by default. It can be enabled by using `LovePlus Camera Enable (-lovepluscam)` option, but you will need a compatible camera. Many webcams will not work. [One user](https://github.com/spice2x/spice2x.github.io/pull/318#issuecomment-2861787537) has managed to get it working on a laptop webcam.
  * If your game hangs on a white screen after selecting a mode and watching the tutorial animation, apply the `Fix tutorial hang` patch from a patcher.
 
+## Quiz Magic Academy
+
+ * Windowed mode breaks touch and mouse hooks. Always use full screen for this game.
+
 # Unity-based Games
 
 Spicetools was never designed to provide support for games based on the Unity engine. While few games are supported, many basic functionalities may be missing compared to support for other games.
