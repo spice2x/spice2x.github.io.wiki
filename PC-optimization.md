@@ -124,7 +124,7 @@ If you have no choice but to run on a laptop:
   * Display built into laptops tend to be more restrictive about what resolution and refresh rate combinations are supported, so connecting to an external monitor alleviates that.
   * Just make sure the right GPU is being used. Some laptops have weird restrictions on which GPU gets used for each HDMI/DisplayPort.
 
-# Game-specific
+# Game-specific optimizations
 
 ## IIDX
 * If you have an underpowered PC & experience stutters while playing, you could try disabling the video.
