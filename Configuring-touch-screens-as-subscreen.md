@@ -44,6 +44,7 @@ It's helpful to understand that Windows doesn't know if your second display has 
 
 1. Connect your touch screen (usually, HDMI for display, USB for touch input, and power)
 1. Make sure it can display things, and touching on the screen results in input. Confirm by dragging around on the Windows desktop. You probably see the selection lasso on the touch screen, right underneath your fingers.
+1. In Windows display settings, ensure that your primary monitor is set to primary - not the touch screen.
 1. In SpiceCfg, press Shortcuts, and then Tablet PC Settings.
     * Alternatively, press Windows key + R, type `%windir%\explorer.exe shell:::{80F3F1D5-FECA-45F3-BC32-752C152E456E}`, and OK. 
 1. Next to `Configure your pen and touch displays`, click on `Setup` (this is the first button available).
