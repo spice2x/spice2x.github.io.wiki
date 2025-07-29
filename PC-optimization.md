@@ -105,10 +105,12 @@ If you are failing to keep a steady framerate, check for background services, es
 * Razer Synapse ([though Razer claims it's fixed in recent versions](https://insider.razer.com/razer-synapse-3-29/synapse-3-high-cpu-wmi-provider-service-43747)). Can also cause issues with audio.
 * Oculus app / Meta Quest Link (including the background services that cannot be disabled except to uninstall)
 
-# On gaming laptops...
+# On gaming laptops & NUCs & Mini PCs ...
 
 > [!CAUTION]
 > For best experience, it is generally discouraged that you run these games on laptops due to endless oddities people have encountered in the past.
+>
+> NUCs and mini PCs are also discouraged; they are often made from laptop parts and suffer the same issues as a laptop.
 >
 > The issues range from: display panel not supporting the required resolution + refresh rate, firmware triggering a thermal throttle resulting in low performance, audio incompatibility issues, switchable graphics causing games to display a white screen....
 >
