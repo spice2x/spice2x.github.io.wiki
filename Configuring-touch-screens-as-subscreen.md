@@ -29,6 +29,14 @@ This page is about physical touchscreen monitors connected over HDMI/DisplayPort
 
 Instead, please consider using SpiceCompanion; links to companion apps are provided on the main website.
 
+### Can monitors connected over USB Type-C work?
+
+Depends.
+
+If you can get DisplayPort-over-Type-C (DP Alt Mode) to work with your GPU and your monitor, it'll probably work.
+
+If not; that is, if you are using video-over-USB (USBVideo), it will most likely not work.
+
 ### Windows Touch
 
 It's helpful to understand that Windows doesn't know if your second display has touch capabilities. They are seen as two entirely different devices: a display, and a touch sensor. Normally, you would want the touch input to be tied to the screen it's on; however, for TDJ and VM, you want touch input to be on the primary monitor. **It's just the way the game is programmed, unrelated to spicetools**. Please stop filing bugs about it.
