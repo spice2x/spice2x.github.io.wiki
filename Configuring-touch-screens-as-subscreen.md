@@ -35,7 +35,7 @@ Depends.
 
 If you can get DisplayPort-over-Type-C (DP Alt Mode) to work with your GPU and your monitor, it'll probably work.
 
-If not; that is, if you are using video-over-USB (USBVideo), it will most likely not work.
+If not, or if you are using any combination of adapters, your mileage may vary.
 
 ### Windows Touch
 
