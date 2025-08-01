@@ -141,6 +141,10 @@ For native ASIO supported games (newer IIDX and SDVX) this shouldn't happen - ma
 
 For other games, like Gitadora, etc - this is normal, this card is not good for exclusive / shared WASAPI. Use another card for them.
 
+## Running IIDX/SDVX results in no sound (ASIO crash)
+
+Try running [ASIO Driver Tester](https://forum.vb-audio.com/viewtopic.php?t=1204) to rule out ASIO issues.
+
 ## Incomplete driver installation
 
 If you can't get the device to work in IIDX, or if the driver's ASIO context menu doesn't work, the driver may have been installed incorrectly. This seems to happen very often on Windows 11 especially.
