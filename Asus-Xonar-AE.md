@@ -133,6 +133,8 @@ Sonic Studio makes some games really unhappy and will refuse to play any sound. 
 
 Try completely closing Sonic Studio from the tray icon and launch the game again - this resolves it for most of them.
 
+Anti-cheat software in some games will straight up refuse to run if Xonar is detected ([reddit post](https://www.reddit.com/r/ValorantTechSupport/comments/1jli6zz/asus_xonar_soundcards_are_purposefully/))
+
 ## Sound is garbled in spice-supported games
 
 For native ASIO supported games (newer IIDX and SDVX) this shouldn't happen - make sure you carefully follow the steps above, as they have been thoroughly tested by the community. Check the logs - if you see WASAPI initialization messages, then you did something wrong (possibly dirty DLL that is patched to use WASAPI and not ASIO).
