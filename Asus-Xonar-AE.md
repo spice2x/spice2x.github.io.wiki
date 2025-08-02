@@ -127,13 +127,19 @@ You can also try to adjust the headphone impedance settings and the equalizer in
 
 Other than that, when in ASIO mode, it can be a quiet for both. Use a powered (analog) amplifier - that's what Konami uses on cabs.
 
-## Some games (like Hearthstone) refuse to play sounds
+## Some games refuse to play sounds
 
-Sonic Studio makes some games really unhappy and will refuse to play any sound. Blizzard games are known to do this, along with other games with anti-cheat.
+Sonic Studio makes some games really unhappy and will refuse to play any sound. Blizzard games are known to do this. Into the Breach does this as well, along with handful of other games.
 
 Try completely closing Sonic Studio from the tray icon and launch the game again - this resolves it for most of them.
 
-Anti-cheat software in some games will straight up refuse to run if Xonar is detected ([reddit post](https://www.reddit.com/r/ValorantTechSupport/comments/1jli6zz/asus_xonar_soundcards_are_purposefully/))
+## Some games refuse to launch (anti-cheat detecting Sonic Studio)
+
+Some games with anti-cheat will detect Asus Sonic Studio as "vulnerable" and refuse the launch the game.
+
+Valorant is known to do this ([reddit post](https://www.reddit.com/r/ValorantTechSupport/comments/1jli6zz/asus_xonar_soundcards_are_purposefully/)).
+
+Try completely closing Sonic Studio from the tray icon and launch the game again - this resolves it for most of them.
 
 ## Sound is garbled in spice-supported games
 
