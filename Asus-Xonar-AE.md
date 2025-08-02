@@ -127,13 +127,13 @@ You can also try to adjust the headphone impedance settings and the equalizer in
 
 Other than that, when in ASIO mode, it can be a quiet for both. Use a powered (analog) amplifier - that's what Konami uses on cabs.
 
-## Some games refuse to play sounds
+## Some PC games refuse to play sounds
 
 Sonic Studio makes some games really unhappy and will refuse to play any sound. Blizzard games are known to do this. Into the Breach does this as well, along with handful of other games.
 
 Try completely closing Sonic Studio from the tray icon and launch the game again - this resolves it for most of them.
 
-## Some games refuse to launch (anti-cheat detecting Sonic Studio)
+## Some PC games refuse to launch (anti-cheat detecting Sonic Studio)
 
 Some games with anti-cheat will detect Asus Sonic Studio as "vulnerable" and refuse the launch the game.
 
