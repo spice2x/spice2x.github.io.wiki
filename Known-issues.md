@@ -26,7 +26,6 @@
  * `spicecfg.exe` may fail to launch when run from a network share (UNC path).
 
 ## Input
- * Spice will always process keyboard / mouse / gamepad / touch input even if the game does not have focus, as it uses Windows raw input API to directly communicate with input devices for lowest latency.
  * If your keyboard has trouble with NKRO in spice (i.e., if you press too many buttons, some keys do not respond):
     * Try binding keys using the `Naive` button (do it for all keys)
     * If you were already using `Naive` button, try `Bind` button instead.
@@ -35,6 +34,7 @@
  * If you're using input remapper like AutoHotKey, slidershim, joytokey, i2dx, Elgato Stream Deck, etc - make sure you're running them as **admin** in order to be bound in spice. Also, try both the `Bind` and `Naive` buttons when binding if one or the other doesn't register your remapped input.
     * Some input remappers will not work, depending on what method they use (which Windows API they use). In order for injected input to be recognized by spice, it must flow through Raw Input API. Some applications are unable to do that.
  * Windows 11: if your controller is not detected for some reason, reboot your PC with your controller plugged in. Seems to be some bug with raw input APIs in newer versions of Windows 11.
+ * Spice will always process controller bindings even if the game does not have focus, as it uses Windows raw input API to directly communicate with input devices for lowest latency. To adjust this behavior, use `-inputfocus` option.
 
 ## Graphics
 
