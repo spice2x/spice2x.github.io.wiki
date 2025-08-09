@@ -151,6 +151,8 @@ For other games, like Gitadora, etc - this is normal, this card is not good for 
 
 Try running [ASIO Driver Tester](https://forum.vb-audio.com/viewtopic.php?t=1204) to rule out ASIO issues.
 
+A user has reported that bit depth of 24 bit was causing the card to crash, and changing to 16 bit fixed it, at least for IIDX.
+
 ## Incomplete driver installation
 
 If you can't get the device to work in IIDX, or if the driver's ASIO context menu doesn't work, the driver may have been installed incorrectly. This seems to happen very often on Windows 11 especially.
