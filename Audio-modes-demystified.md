@@ -220,4 +220,4 @@ For most games, there are also patches that can be applied.
 
 [hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) and pop'n music to output exclusive WASAPI instead of DSound, which significantly reduces latency. Can be used as an alternative to `-lowlatencysharedaudio`.
 
-[win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application
+[win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application.
