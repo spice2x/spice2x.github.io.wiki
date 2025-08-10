@@ -121,8 +121,8 @@ You'll most likely want to apply the 2 channel audio patch by setting `-2ch` opt
 
 All versions of Popn use DirectSound.
 
-* See Hypersonik DLL hook (linked below) to output audio via exclusive WASAPI.
-* Alternatively, use `-lowlatencyaudio`.
+* See Hypersonik DLL hook (linked below) to output audio via exclusive WASAPI to reduce latency.
+* Alternatively, use `-lowlatencysharedaudio`.
 
 ## FutureTomTom
 
