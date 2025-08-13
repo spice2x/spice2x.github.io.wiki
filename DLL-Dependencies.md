@@ -80,6 +80,9 @@ Ensure you have `cpusbxpkm.dll`. You can grab a copy from spice2x archive - chec
 
 #### Registering codecs (mandatory)
 
+> [!TIP]
+> Update to `spice2x-25-08-11` or newer, and spice will automatically register these codecs on every launch.
+
 If your game crashes on boot, if videos don't play in the menu, if game crashes during attract / demo loop / tutorial, or if some songs cause the game to freeze, make sure you registered the all codecs in the `com` folder. Run a command prompt window **as administrator**, navigate to the `com` directory, and use `regsvr32` for each file:
 
 * `regsvr32 xactengine2_10.dll`
