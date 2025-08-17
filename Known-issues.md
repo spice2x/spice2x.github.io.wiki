@@ -75,6 +75,7 @@
     * For instructions on setting up DirectX and codecs, follow [this page](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies), especially the section specifically about DDR.
  * Game may crash if running in windowed mode & focus is taken away while the game is booting.
  * Do not specify `-exec gamemdx.dll`, ever. It won't work. Delete the option and try again.
+ * Ensure you do not have non-Latin (Unicode) path to your game folder; the codec will fail to register properly.
 
 ## SDVX
 
