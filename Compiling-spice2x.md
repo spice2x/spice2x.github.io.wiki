@@ -4,6 +4,8 @@ Use Docker scripts included with source (`build_docker.sh` / `build_docker.bat`)
 
 If you notice that the Docker method stopped compiling, please file a bug. Occasionally the images on Docker repository get updated and break the build.
 
+If you fork the repo, you will also inherit Github Actions configuration that will run the Docker build scripts as part of CI.
+
 ### Arch
 
 See [`README.md`](https://github.com/spice2x/spice2x.github.io/blob/main/src/spice2x/README.md) included in the source file for more details on compiling on Arch Linux.
