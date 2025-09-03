@@ -120,6 +120,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
         * Double check that you do not have conflicting DLLs in multiple places (such as in `modules` directory and also in the game root). It's probably `afp-core.dll` and `afp-utils.dll`.
  * SpiceCompanion subscreen mirroring does not register touches if you are using windowed mode.
  * If your game crashes with `EXCEPTION_INT_DIVIDE_BY_ZERO` when a webcam is connected, try enabling `SDVX Disable Cameras`. VR headsets and capture cards can also cause this.
+ * On some AMD GPUs, game may crash in certain circumstances (e.g., after Arena mode). Your log will be spammed with `afputils: CTexture::set_texture_image テクスチャの取得に失敗` or `W:CTexture: no such texture: id` and the game will eventually crash.
 
 ### Server-side graphics settings (SUBMONITOR_VSYNC_ENABLE and USE_CUDA_VIDEO_PRESENTER)
 
