@@ -139,5 +139,7 @@
 
 ⚠️ Unity engine game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#unity-based-games).
 
+### Polaris Chord
 
+⚠️ Unity engine game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#unity-based-games).
 
