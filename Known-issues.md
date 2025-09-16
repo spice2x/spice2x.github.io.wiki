@@ -287,6 +287,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Polaris Chord
  * Polaris Chord is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
+ * If the game fails to boot, it's almost certainly because you need to fix your XML files in prop folder.
  * Windowed mode will launch the game, but various UI elements will be in the wrong place and size.
  * If you see get "no translation found" message in UI elements, you can fix it by changing the Windows display language to Japanese. Game is still playable without this.
 
