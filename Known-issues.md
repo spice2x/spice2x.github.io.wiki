@@ -288,7 +288,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 ## Polaris Chord
  * Polaris Chord is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
  * Windowed mode will launch the game, but various UI elements will be in the wrong place and size.
- * Windows region must be set to Japan, otherwise you get "no translation found" message in UI elements. Game is still playable.
+ * If you see get "no translation found" message in UI elements, you can fix it by changing the Windows display language to Japanese. Game is still playable without this.
 
 ## Otoca Doll
 
