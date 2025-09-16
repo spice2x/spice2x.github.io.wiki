@@ -285,6 +285,11 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * If audio doesn't play, try making a backup and deleting `VirtualSurroundNative.dll` from `game/MFGClient_Data/Plugins/x86_64`.
  * Stick to the default cab type (HG) and don't bother with B/C (needs serial I/O for touch) or UKS (I/O not implemented). Exception: if you have a real arcade I/O board, of course.
 
+## Polaris Chord
+ * Polaris Chord is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
+ * Windowed mode will launch the game, but various UI elements will be in the wrong place and size.
+ * Windows region must be set to Japan, otherwise you get "no translation found" message in UI elements. Game is still playable.
+
 ## Otoca Doll
 
  * If you get a camera error, disable / unplug all webcams on your PC, including any VR headsets.
