@@ -293,6 +293,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * The game requires your CPU to support AVX2 instructions.
  * Unity is interfering with raw input APIs and causing controller binds to not work. Try using `Naive` bindings instead if that happens.
  * The game is picky about audio, the game will need patches.
+ * In `25-09-16`, if you have the faders bound in both Analog and Buttons tab, only the analog input will be used. This is a bug that will be fixed soon. To work around this, unbind the analog.
 
 ## Otoca Doll
 
