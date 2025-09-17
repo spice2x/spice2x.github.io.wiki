@@ -292,6 +292,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * If you see get "no translation found" message in UI elements, you can fix it by changing the Windows display language to Japanese. Game is still playable without this.
  * The game requires your CPU to support AVX2 instructions.
  * Unity is interfering with raw input APIs and causing controller binds to not work. Try using `Naive` bindings instead if that happens.
+ * The game is picky about audio, the game will need patches.
 
 ## Otoca Doll
 
