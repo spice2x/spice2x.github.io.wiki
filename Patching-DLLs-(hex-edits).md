@@ -61,6 +61,9 @@ Spice2x looks for specific files to fetch the patches from. It looks for patches
 
 First file found in the order above will be used, ignoring the rest.
 
+## What about Unity games?
+In general, patches are not supported for Unity-based games (QuizKnock, MFG, Polaris Chord...). Spice's patch system is built to make small modifications to small number of binaries. Most of the game logic is in managed code for Unity-based games, so the patches aren't trivial. Please look to binary replacements and third party tools for patching.
+
 ## Online patchers
 
 Use [Bemani Patcher](https://mon.im/bemanipatcher/) or other similar sites.
