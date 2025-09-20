@@ -285,4 +285,4 @@ For builds prior to `25-04-25`, the following files are used for some of the opt
 For build `25-04-25` and onward, those optional JSON files will be saved in a subdirectory instead. The spice2x subdirectory will be tried first, and then fall back to the root of `%appdata%` if the files don't exist.
 * `%appdata%\spice2x\*.json`
 
-You can override the path for some of these files - e.g., `-cfgpath`. Just make sure you always pass it in via the command line, for all `spicecfg.exe`, `spice.exe`, and `spice64.exe`.
+You can override the path for some of these files - e.g., `-cfgpath`. Just make sure you always pass it in via the command line, for all `spicecfg.exe`, `spice.exe`, and `spice64.exe`. If you just double click on spicecfg.exe then you would be using the default config file.
