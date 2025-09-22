@@ -171,6 +171,7 @@ When you would need to toggle flag(s) :
  * iidx25 and above: if the game suddenly stopped launching on Windows 11 around Feb/March 2025, you may be running into [Issue 260](https://github.com/spice2x/spice2x.github.io/issues/260) caused by Windows Update. Update to build `spice2x-25-03-03` or newer which contains a workaround. As a side effect, `REVERB EX` filter will sound different from what it's like on Windows 10. Ensure that `-audiohookdisable` is not enabled, since audio hooks must be installed for the fix to be applied.
  * If you see `EXCEPTION_INT_DIVIDE_BY_ZERO` crash during boot, try enabling `-iidxdisablecams`.
  * If you see `EXCEPTION_INT_DIVIDE_BY_ZERO` crash after starting a song, it may be caused by `Skip monitor check` patch. Don't enable that.
+ * iidx32 has slightly updated the audio engine mid-cycle (around April 2025), causing many ASIO devices to stop working when used with `-iidxasio`. Try updating your ASIO drivers if it stopped working.
 
 ### LDJ specific
 
