@@ -18,16 +18,12 @@ For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as
 
 ### Can wireless display / projection work?
 
-**No.** IIDX/SDVX will refuse to work with them in most cases.
-
-This page is about physical touchscreen monitors connected over HDMI/DisplayPort. These will most likely **not** work:
+This page is about physical touchscreen monitors connected over HDMI/DisplayPort. Configurations below are not supported:
 * Wireless display projection
 * Apps for using tablets as a second monitor for PC (SpaceDesk, Duet, etc)
 * Local streaming services like Moonlight
 
-... so please stop filing bugs or asking questions about them.
-
-Instead, please consider using SpiceCompanion; links to companion apps are provided on the main website.
+Notably, people have reported success with recent versions of Moonlight.
 
 ### Can monitors connected over USB Type-C work?
 
