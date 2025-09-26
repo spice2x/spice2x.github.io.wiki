@@ -16,9 +16,12 @@ Please note that a touch screen is not *required* to play, you can use the subsc
 
 For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen.
 
-### Can wireless display / projection work?
+### Can wireless display / projection to other tablets/phones work?
 
-This page is about physical touchscreen monitors connected over HDMI/DisplayPort. Configurations below are possible, but not supported, therefore not covered here:
+This page is about physical touchscreen monitors connected over HDMI/DisplayPort, so you're in the wrong place if you are asking about that.
+
+Configurations below are **unsupported**:
+
 * Wireless display projection
 * Apps for using tablets as a second monitor for PC (SpaceDesk, Duet, etc)
 * Local streaming services like Moonlight
