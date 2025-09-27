@@ -42,7 +42,7 @@ An mp4 file gets saved to `dev/vfs/drive_f/videos2` but it's not in a format tha
 
 If you are using an offline server, try this project to retrieve video files locally: https://github.com/bookqaq/010-record-api
 
-### Camera shows as blank / black iamge in play recording video
+### Camera shows as blank (black image) in Play Recording video
 
 Make sure you are using `top` camera and not the `front` camera.
 
