@@ -119,4 +119,4 @@ Check for [TikTok LIVE Studio](https://www.hanselman.com/blog/webcam-randomly-pa
 
 If you see `Failed to create camera: -2147024891 / 0x80070005` (ERROR_ACCESS_DENIED), go to Windows Settings app, `Privacy & Security`, `Camera`, and under `Let apps access your camera`, and ensure desktop apps can access your camera.
 
-If you see `Failed to create camera: -2147024893 / 0x80070003` (ERROR_PATH_NOT_FOUND) try rebooting your PC, and updating drivers.
+If you see `Failed to create camera: -2147024893 / 0x80070003` (ERROR_PATH_NOT_FOUND) try rebooting your PC, and updating webcam drivers, and ensure nothing else is using your webcam.
