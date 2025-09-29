@@ -6,7 +6,7 @@ Starting with IIDX28, TDJ cabinets can record your plays and upload videos to th
 * **Requires server side support**
     * Check with server operator on how to correctly configure your account and game install.    
 * Requires NVENC compatible NVIDIA GPU.
-    * It is not clearly known what GPU is supported. Cabs use `GTX 1650` (not Super), so 1650 and above should work. For older cards, YMMV.
+    * It is not clearly known what GPU is supported. Cabs use `GTX 1650` (not Super), so 1650 and above should work. For older cards, YMMV. For mobile (laptop) versions, YMMV as well, some 1650 mobiles can't capture video.
 
 ## How to use
 Start the game and go into song select. Bring up the subscreen, and click on the Videos icon. Go through the menu, and enable the feature. You only have to do this once per account.
