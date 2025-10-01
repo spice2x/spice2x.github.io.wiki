@@ -11,7 +11,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
  * https://www.microsoft.com/en-us/download/details.aspx?id=35
 
 ### Microsoft Visual C++ Redistributable Runtimes (*all* versions, x86 *AND* x64)
- * https://github.com/abbodi1406/vcredist/releases/tag/v0.101.0 (recommended All-In-One installer)
+ * https://github.com/abbodi1406/vcredist/releases/latest (recommended All-In-One installer)
     * In some rare cases, some of the runtimes may fail to install. If that happens, try running the AIO installer multiple times, rebooting after each attempt.
 
 ### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update (Embedded SKU)
