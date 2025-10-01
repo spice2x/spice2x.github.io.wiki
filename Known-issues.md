@@ -290,9 +290,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Polaris Chord
  * Polaris Chord is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
- * Ensure you are running the latest beta (`25-09-17` or newer) to get bug fixes.
- * If the game fails be detected or crashes on boot, it's almost certainly because you need to fix your XML files in prop folder.
- * Windowed mode will launch the game, but various UI elements will be in the wrong place and size.
+ * If the game fails be detected or crashes on boot, it's almost certainly because you need to fix your XML files in prop folder. (e.g., `execexe: failed to load library libaio.dll` is actually caused by bad prop files).
  * The game requires your CPU to support AVX2 instructions.
  * The game is picky about audio; it runs in exclusive WASAPI. The game will need patches to be more compatible.
 
