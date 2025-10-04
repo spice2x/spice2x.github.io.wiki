@@ -56,7 +56,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
   * See if it's possible to set power policy to `maximum performance` (and not `power saving` or `recommended`).
 * Always keep V-Sync options to the default (usually `Application controlled`). This will allow games to enable V-Sync when necessary, which is most games. **Never** forcibly turn on or turn off V-Sync via GPU settings, no matter what guide you have read has claimed.
   * For example, if you force V-Sync on, for TDJ and VM, both screens will launch at 60Hz, which is not what you want.
-* Do not put an artificial FPS cap. Use V-Sync instead.
+* Do **not** put an artificial FPS cap using tools like RTSS, AfterBurner, or in GPU settings. You should be using V-Sync instead, as described above.
 * DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU and the game you are trying to run. Generally, try leaving it off first (use DX9), and only if you have issues, switch to DX9on12.
 * Forcing triple buffering (using `-vsyncbuffer 3`) may reduce stuttering at the cost of latency ([Issue 259](https://github.com/spice2x/spice2x.github.io/issues/259))
 
