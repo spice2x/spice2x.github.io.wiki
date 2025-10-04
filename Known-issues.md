@@ -406,3 +406,7 @@ Another sign of this is that your 64-bit game DLL doesn't load at `0x180000000`,
  * `I:avs-game: loaded successfully (0xdbf0000)` <- anything other than `0x180000000` is often BAD
 
 To fix this, please fully shut down both RTSS and Afterburner, before launching the game.
+ 
+### But I **NEED** to use RTSS to limit my framerate!
+
+You should be enabling V-Sync instead - that's the intended way of playing these games.
