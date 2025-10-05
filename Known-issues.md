@@ -3,9 +3,6 @@
 > [!CAUTION]
 > Make sure [all of your dependencies](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies) are installed first and [use the latest build of spice2x](https://github.com/spice2x/spice2x.github.io/releases)!
 
-> [!CAUTION]
-> If you have **Rivatuner Statistics Server (RTSS)** or **MSI Afterburner**, fully shut down *both* before running spice, otherwise your game may crash or hang for random reason, usually when I/O hooks are being initialized during boot. If you see a `EXCEPTION_ACCESS_VIOLATION` crash without any stack trace, it's almost always caused by RTSS or Afterburner. See [this section for details](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#rtss--afterburner-silent-crash).
-
 > [!TIP]
 > Always open `log.txt` using `SHIFT-JIS` encoding.
 
