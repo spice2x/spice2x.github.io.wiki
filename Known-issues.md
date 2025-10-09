@@ -249,7 +249,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
     1. Set resolution to 768x1366 or 768x1360
     1. If playing on touch screen, move task bar to the top of screen
     1. Set task bar to auto-hide
-* The game will occasionally stutter every couple minutes due to network timeout; the recommended fix is to add the following to your HOSTS file, replacing k***** with another word...
+* The game will occasionally stutter every couple minutes due to network timeout; the recommended fix is to add the following to your HOSTS file, replacing k***** with the correct word, and then either reboot or run `ipconfig /flushdns`.
 ```
 127.0.0.1 eamuse.k*****.fun
 127.0.0.1 eamuse.k*****.com
