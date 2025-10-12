@@ -38,6 +38,7 @@
 ## Network
 
  * Using Windows network sharing (mobile hotspot feature) is known to break EA functionality.
+ * Virtual network adapters installed by some VPN services are known to break EA connections as well.
 
 ## Graphics
 
