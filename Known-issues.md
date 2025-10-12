@@ -35,6 +35,10 @@
  * Windows 11: if your controller is not detected for some reason, reboot your PC with your controller plugged in. Seems to be some bug with raw input APIs in newer versions of Windows 11.
  * Spice will always process controller bindings even if the game does not have focus, as it uses Windows raw input API to directly communicate with input devices for lowest latency. To adjust this behavior, use `-inputfocus` option.
 
+## Network
+
+ * Using Windows network sharing (mobile hotspot feature) is known to break EA functionality.
+
 ## Graphics
 
  * If you're trying to capture the game with OBS, make sure you launch OBS as an administrator. Spice always run as admin, so the broadcast software must also be running at the same privilege level.
