@@ -17,7 +17,7 @@
 ## OS Support
 
  * Windows XP is unfortunately no longer supported - see [here](https://github.com/spice2x/spice2x.github.io/wiki/Compiling-spice2x#compiling-for-winxp) for details.
-    * You'll see a popup message saying `The procedure entry point GetTickCount64 cloud not be located in the dynamic link library KERNEL32.dll` if you attempt to load on XP.
+    * You'll see a popup message saying `The procedure entry point GetTickCount64 could not be located in the dynamic link library KERNEL32.dll` if you attempt to load on XP.
     * Here is a link to a fork being maintained by llm96 that runs on XP: https://github.com/llm96/spice2xp
  * If spice fails to launch on older OSes with `api-ms-win-crt-convert-l1-1-0.dll is missing` message (Windows 7 and Windows 8), please ensure [UCRT is installed by downloading KB2999226](https://support.microsoft.com/help/2999226).
  * For running on Linux (with WINE), try the Linux variant in the extras directory. No official support will be provided for Linux users, however; you're on your own.
