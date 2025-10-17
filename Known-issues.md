@@ -66,6 +66,8 @@
 ## Gitadora
 
  * Gitadora may seem like it's stuttering, notes not moving at a steady framerate; check [this section for fixes](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#gitadora).
+ * If the game fails to launch due to audio errors, turn on `-2ch` option which forces the game to use only two audio channels. This is not perfect though, the game will sound different when compared to the arcade.
+ * For Guitar, if you only hear sounds from the left speaker, it's because you booted into a mode with two guitars, so you are only hearing sound effects on the 1P or 2P side. To "fix" this, set `Cab Type` option to `SD2` which only has one guitar.
 
 ### XG2 / XG3
 
