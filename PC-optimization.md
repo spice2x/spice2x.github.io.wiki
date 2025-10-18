@@ -158,6 +158,7 @@ If you have no choice but to run on a laptop:
 
 ## pop'n music
 * Strongly recommended that you try `Low Latency Shared Audio` option for lower audio latency.
+  * Try [hypersonik](https://github.com/decafcode/hypersonik) if the above isn't helping.
 * Try [popnhax](https://github.com/CrazyRedMachine/popnhax), which has various options for adjusting audio/visual offset. Ensure that your server allows this mod.
 * Popn tends to run at whatever refresh rate you had set on the desktop. Use `-graphics-force-refresh 60` to force 60Hz.
 * If you experience stuttering every couple seconds, try forcing triple buffering (`-vsyncbuffer 3`).
