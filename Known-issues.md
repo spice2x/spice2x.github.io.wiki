@@ -266,10 +266,6 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 127.0.0.1 eamuse.k*****.fun
 127.0.0.1 eamuse.k*****.com
 ```
-
-### Jubeat Knit
-
-* There is a bad dump of Knit / Knit Append that is commonly shared that has the game code set to `KDZ`, which is completely incorrect. This causes I/O to not work, ending up with `Please release the lower right panel` error. To fix it, edit `prop\ea3-config.xml` and change `KDZ` to `J44`.
 * If you see a failure to load `kws.dll`, just rename the file to something else (`kws.bak`) to prevent it from loading.
 
 ## Pop'n Music
