@@ -267,7 +267,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 127.0.0.1 eamuse.k*****.com
 ```
 * If you see a failure to load `kws.dll`, just rename the file to something else (`kws.bak`) to prevent it from loading.
-* There is a bad dump of Knit / Knit Append that is commonly shared that has the game code set to `KDZ`, which is completely incorrect. This causes I/O to not work, ending up with `Please release the lower right panel` error. To fix it, edit `prop\ea3-config.xml` and change `KDZ` to `J44`. If the game still crashes, you most likely have a bad dump.
+* There is a bad dump of Knit that is commonly shared that has the game code set to `KDZ`. This is a bad dump, please don't bother with it.
 
 ## Pop'n Music
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
