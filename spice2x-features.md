@@ -185,7 +185,7 @@ and so on.
 
 You can also bind a key to Screen Resize button. This gives you the abilty to toggle the resize feature on and off using a key, which can be useful (e.g., you only want to zoom into a specific part of the screen during the game, but zoom out in the menu).
 
-As of 25-03-24 you can have multiple resize values saved as a scene, and bind overlay shortcuts to switch between scenes.
+You can also have multiple resize values saved as a *scene*, and bind overlay shortcuts to switch between scenes.
 
 ### DirectX 9on12
 
