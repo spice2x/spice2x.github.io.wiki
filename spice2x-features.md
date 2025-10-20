@@ -264,9 +264,10 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
         * you can specify `-io` to enable all I/O hooks again
         * only enable partial I/O emulation using things like `-acio` `-icca` `-device` `-extdev` `-sciunit`
         * forcibly enable the game specific hooks (e.g., `-iidx`, `-sdvx` `-gd`) if you need those
-        * The exact combination of flags depends on your set up, so there is no "correct answer" here.
     * There are also other options such as `-devicehookdisable` which may be needed.
-    * This is typically used on arcade cabinets (cabs) where you have real I/O hardware. However, if you only have partial I/O, the options may not be granular enough.
+    * This is typically used on arcade cabinets (cabs) where you have real I/O hardware. However, if you only have partial I/O, the options may not be 
+granular enough.
+    * The exact combination of flags depends on your set up, so there is no "correct answer" here.
 
 ## Bonus features for games
 
