@@ -267,7 +267,7 @@ Spice API is also available over the serial port (`-apiserial` and `-apiserialba
 * This is typically used on arcade cabinets (cabs) where you have real I/O hardware. However, if you only have partial I/O, the options may not be 
 granular enough.
     * The exact combination of flags depends on your set up, so there is no "correct answer" here.
-    * Do note that, as explained below, spice creates config files on %appdata%, which is often not persisted on a cab. You would need to write a batch script or redirect the config file to save settings.
+    * Do note that, as explained below, spice creates config files in `%appdata%`, which is often not persisted on a cab. You would need to write a batch script or redirect the config file to save settings.
 
 ## Bonus features for games
 
