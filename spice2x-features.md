@@ -1,8 +1,7 @@
 This page documents various features of spice2x, including new functionality added in spice2x and what was in original branch of spicetools.
 
-# General tips - PLEASE READ FIRST
+# General tips
 
-* If you hover over the (?) icon in SpiceCfg - such as the ones on the left side of each menu item - a tooltip will show up and gives you a detailed explanation.
 * ctrl + click various input widgets (like sliders) and you'll be able to enter values using your keyboard.
 
 # Input tabs (Buttons, Analogs)
