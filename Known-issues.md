@@ -134,7 +134,8 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * SpiceCompanion subscreen mirroring does not register touches if you are using windowed mode.
  * If your game crashes with `EXCEPTION_INT_DIVIDE_BY_ZERO` when a webcam is connected, try enabling `SDVX Disable Cameras`. VR headsets and capture cards can also cause this.
  * On some AMD GPUs, game may crash in certain circumstances (e.g., after Arena mode). Your log will be spammed with `afputils: CTexture::set_texture_image テクスチャの取得に失敗` or `W:CTexture: no such texture: id` and the game will eventually crash.
- * If you get "Server Busy" error after picking certain modes (Standard) or continuing the game, see https://github.com/22vv0/asphyxia_plugins/releases/tag/kfc-6.1.0b on how to fix your ea3-config.xml.
+ * If you see this message in the log, `W:ea3-pos: ea3_report_posev: no such node: /coin/kfc_game_s_standard_plus` and get "Server Busy" error in certain modes or continuing the credit:
+    * See https://github.com/22vv0/asphyxia_plugins/releases/tag/kfc-6.1.0b on how to fix your ea3-config.xml.
 
 ### Server-side graphics settings (SUBMONITOR_VSYNC_ENABLE and USE_CUDA_VIDEO_PRESENTER)
 
