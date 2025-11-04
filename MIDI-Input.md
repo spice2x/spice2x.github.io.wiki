@@ -102,7 +102,7 @@ There are some important things to note:
 
 * Some low end instruments do not support velocity sensitivity at all. What value they send for velocity is up to the device.
 * Nostalgia does use velocity data, and used for gameplay purposes (yellow and blue zones in recital mode). You can check the velocity in test menu. Read below for binding.
-* drummania does **not** use velocity data, only digital on/off input.
+* drummania does **not** use velocity data for gameplay, only digital on/off input.
 * FutureTomTom shows velocity data in test menu, but not used in gameplay (maybe loudness?)
 
 #### Nostalgia key binding
