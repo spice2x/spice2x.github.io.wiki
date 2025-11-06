@@ -291,6 +291,11 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
  * Implementation is incomplete. It boots to test menu, but fails I/O check and does not boot to title screen. Serial I/O needs work. [Issue 114](https://github.com/spice2x/spice2x.github.io/issues/114)
 
+## Mahjong Fight Club
+
+ * If you get unexpected networking errors, try enabling `-netfixdisable`. Spice's built-in network fixes may be interfering with cab-to-cab local network that the game requires.
+ * Not all cab types are supported.
+
 ## Busou Shinki: Armored Princess Battle Conductor
 
  * Busou Shinki is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
