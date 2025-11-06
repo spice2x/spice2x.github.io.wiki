@@ -314,7 +314,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * Polaris Chord is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
  * If the game fails be detected or crashes on boot, it's almost certainly because you need to fix your XML files in prop folder. (e.g., `execexe: failed to load library libaio.dll` is actually caused by bad prop files).
  * The game requires your CPU to support AVX2 instructions.
- * The game is picky about audio; it runs in exclusive WASAPI. You will need to find a patched DLL if you want to use shared mode WASAPI.
+ * The game is picky about audio; it runs in exclusive WASAPI. If you see messages like `[WASAPI EXCLUSIVE] Failed to initialize` you will need to find a patched DLL so you can use shared mode WASAPI. Patching cannot be performed via Patches tab for Unity games.
 
 ## Otoca Doll
 
