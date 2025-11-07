@@ -1,3 +1,5 @@
+# THIS IS NOT THE FAQ PAGE
+
 > [!CAUTION]
 > Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and failures.
 
