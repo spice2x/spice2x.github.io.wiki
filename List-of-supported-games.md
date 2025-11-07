@@ -81,7 +81,7 @@
 
 ### Mahjong Fight Club
 
-⚠️ `KK9` games should work but not well documented on how. I/O should work but launching the game will require some game file modifications (mostly XML) and obscure spice options.
+⚠️ `KK9` games should work but not well documented on how. I/O should work but launching the game will require some game file modifications (mostly XML) and obscure spice options. See [Issue 417](https://github.com/spice2x/spice2x.github.io/issues/417)
 
 ### Future Tom Tom
 
