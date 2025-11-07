@@ -1,3 +1,5 @@
+> [!CAUTION]
+> Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting.
 
 ### Bishi Bashi Channel
 
