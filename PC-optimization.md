@@ -1,7 +1,7 @@
 # THIS IS NOT THE FAQ PAGE
 
 > [!CAUTION]
-> This is just a list of support status for games to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and failures.
+> Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and failures.
 
 # General advice
 * Having a powerful PC with expensive CPU and GPU will not automatically let you run these games better. In fact, it can actually run worse - read below on how to set things up to avoid issues.
