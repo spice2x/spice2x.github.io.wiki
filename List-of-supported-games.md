@@ -1,5 +1,9 @@
+## THIS IS NOT THE FAQ PAGE
+
 > [!CAUTION]
 > This is just a list of support status for games to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and failures.
+
+## Support status
 
 ### Bishi Bashi Channel
 
