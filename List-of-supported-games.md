@@ -81,7 +81,7 @@
 
 ### Mahjong Fight Club
 
-✅
+⚠️ Should work but not well documented on how. I/O should work but launching the game will require some game file modifications (mostly XML) and obscure spice options.
 
 ### Future Tom Tom
 
