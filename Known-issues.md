@@ -201,7 +201,9 @@ This section only applies to LDJ mode, and not to TDJ mode.
 
 This section only applies to TDJ mode, and not to LDJ mode.
 
- * Note that a touch screen is **not** required to play TDJ mode. In windowed mode, two windows will launch. In full screen, press Page Up (`Toggle Sub Screen` button) and use your mouse to click.
+ * Note that a touch screen is **not** required to play TDJ mode.
+    * In windowed mode, two windows will launch by default. Click on the second window.
+    * In full screen, press Page Up (`Toggle Sub Screen` button) and use your mouse to click. You cannot click on the second monitor; you must use the overlay.
  * TDJ mode doesn't play nice with `-monitor` option. As a workaround, change the primary monitor before launching.
  * If a game mysteriously hangs & shuts down when starting certain songs, with no stack trace in the log, it's most likely a failure in NVENC trying to enable Play Record function. Try playing a song that doesn't have the record icon, or try disabling play record support on the server side, and see if it helps.
     * To fix, update GPU drivers, ensure you are not using stub files if you have NVIDIA GPU, and don't use any third party graphics hooks (d3d9.dll, etc)
