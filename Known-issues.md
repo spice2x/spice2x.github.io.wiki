@@ -220,6 +220,10 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * For first boot, backup data initialization may hang the game or end up with a crash. Backup data should still be created, so a restart should fix it.
     * If backup data still fails to create, run the game once in full screen, or with `-iidxnosub` enabled.
 
+#### Physical touchscreen for subscreen
+
+ * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for instructions on how to set up your touch screen.
+
 #### The following can happen if you have the wrong DLL type and you're using `-iidxtdj`:
  * Game shuts down immediately with no obvious crashes in the log
  * USB I/O Error on boot
