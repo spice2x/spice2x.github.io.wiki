@@ -131,21 +131,20 @@
 
 ### Busou Shinki: Armored Princess Battle Conductor
 
-⚠️ Unity engine game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#busou-shinki-armored-princess-battle-conductor).
+⚠️ Unity engine game - has limited support.
 
 ### Chase Chase Jokers
 
-⚠️ Unity engine  game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#chase-chase-jokers).
+⚠️ Unity engine  game - has limited support.
 
 ### QuizKnock STADIUM
 
-⚠️ Unity engine  game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#unity-based-games).
+⚠️ Unity engine  game - has limited support.
 
 ### Mahjong Fight Girl
 
-⚠️ Unity engine game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#mahjong-fight-girl).
+⚠️ Unity engine game - has limited support. 
 
 ### Polaris Chord
 
-⚠️ Unity engine game - has limited support. See [Known Issues page](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues#polaris-chord).
-
+⚠️ Unity engine game - has limited support.
