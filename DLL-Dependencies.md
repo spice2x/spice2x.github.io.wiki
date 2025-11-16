@@ -11,7 +11,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
  * https://www.microsoft.com/en-us/download/details.aspx?id=35
 
 ### Microsoft Visual C++ Redistributable Runtimes
- * https://github.com/spice2x/spice2x.github.io/wiki/Visual-C---Redistributable-Runtimes
+ * https://github.com/spice2x/spice2x.github.io/wiki/Visual-Cpp-Redistributable-Runtimes
 
 ### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update (Embedded SKU)
 
