@@ -14,6 +14,7 @@ Make sure you **reboot** after installing them, even if you're not prompted to d
  * https://github.com/abbodi1406/vcredist/releases/latest (recommended All-In-One installer)
     * Download and install `VisualCppRedist_AIO_x86_x64.exe`
     * In some rare cases, some of the runtimes may fail to install. If that happens, try running the AIO installer multiple times, rebooting after each attempt.
+    * Backup link: https://www.majorgeeks.com/files/details/visual_c_redistributable_runtimes_aio_repack.html
 
 ### UCRT for older Windows versions (Win7, Win8) that do not receive Windows Update (Embedded SKU)
 
