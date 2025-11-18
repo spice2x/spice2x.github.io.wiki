@@ -378,8 +378,8 @@ Spicetools was never designed to provide support for games based on the Unity en
 
 Note that SpiceCompanion apps are not part of the spice2x project (not forked). Unfortunately, they are also not being updated.
 
- * As of 2025, the iOS app has been delisted from the App Store. 
- * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side.
+ * Downloads are archived [here](https://github.com/spice2x/spicecompanion_archive/releases). As of 2025, the iOS app has been delisted from the App Store. 
+ * Mirroring display - main or subscreen - is very resource-intensive, on both server and client side. Reduce the image quality to work around this.
  * On Windows and Android apps, multi-touch does not seem to work properly.
  * If your touches don't register on the subscreen and instead only moves the mouse cursor around on the main screen, make sure the overlay is hidden. This includes the FPS counter - hide that too, by pressing F12.
 
