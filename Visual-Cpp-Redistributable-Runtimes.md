@@ -1,6 +1,6 @@
 ## Downloads
 
-Main download link https://github.com/abbodi1406/vcredist/releases/latest
+Main download link https://gitlab.com/stdout12/vcredist/-/releases
 
 Backup download link (if above link is not available): https://www.majorgeeks.com/files/details/visual_c_redistributable_runtimes_aio_repack.html
 
