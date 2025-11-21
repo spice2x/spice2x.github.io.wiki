@@ -5,7 +5,7 @@ Main download link https://gitlab.com/stdout12/vcredist/-/releases
 ## Instructions 
 
  * Download `VisualCppRedist_AIO_x86_x64...zip` and extract.
- * Double click to run, wait a while until it completes.
+ * Double click `VisualCppRedist_AIO_x86_x64.exe` to run, wait a while until it completes.
  * In some rare cases, some of the runtimes may fail to install. If that happens, try running the AIO installer multiple times, rebooting after each attempt.
 
 ## Backup links
