@@ -102,6 +102,7 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 1. Plug in speakers to `Front`.
 1. Plug in headphones to `Rear`.
 1. In SpiceCfg, bind any unused key to `Headphone` in the Buttons tab. Press Edit, and enable `Invert`. This effectively tells the game that headphones are always plugged in, without having you press a key down the whole time.
+    * Alternatively, you may be able to find `Force enable headphones` patch for your game version.
 1. To adjust headphone volume in-game:
     * For KFC, press `7` to increase the volume and `1` to decrease the volume - the same keys you bound for entering the PIN. This only works after you selected a mode.
     * For UFC, on the subscreen, go to Options, and tap on the volume adjust buttons.
