@@ -5,6 +5,8 @@
 
 # Support status
 
+Spice2x supports every game that the mainline spicetools supports, in addition to some new games.
+
 ### Bishi Bashi Channel
 
 ✅
