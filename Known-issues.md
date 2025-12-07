@@ -331,6 +331,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 ## QuizKnock STADIUM
 
  * QuizKnock STADIUM is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
+ * This game requires two screens. Top screen (secondary monitor), and bottom touch screen (main monitor); but your mouse can be used.
  * Booting the game takes a couple minutes - you will be on the black screen for a while, initially with `Credit 99...`, before the attract loop.
 
 ## Otoca Doll
