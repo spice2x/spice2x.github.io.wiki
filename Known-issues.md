@@ -335,7 +335,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * Ensure both monitors are set to 1080p@60Hz before launching the game. If the resolution is wrong, your touch/mouse input may be off.
  * Booting the game takes a couple minutes. The game may appear frozen and may even trigger the Windows "application is not responding" dialog - but wait patiently.
     * If you only see a black screen with `Credit 99...` message, as mentioned above, you need two monitors...
- * Some keys are hard wired (e.g., S for service).
+ * Some keys are hard wired (e.g., S for service, C for coin) - avoid using these.
 
 ## Otoca Doll
 
