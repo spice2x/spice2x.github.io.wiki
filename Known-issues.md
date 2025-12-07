@@ -328,6 +328,11 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * The game requires your CPU to support AVX2 instructions.
  * The game is picky about audio; it runs in exclusive WASAPI. If you see messages like `[WASAPI EXCLUSIVE] Failed to initialize` you will need to find a patched DLL so you can use shared mode WASAPI. Patching cannot be performed via Patches tab for Unity games; you'll need to download it elsewhere.
 
+## QuizKnock STADIUM
+
+ * QuizKnock STADIUM is based on Unity. See [section on Unity Games](#Unity-based-Games) for various limitations.
+ * Booting the game takes a couple minutes - you will be on the black screen for a while, initially with `Credit 99...`, before the attract loop.
+
 ## Otoca Doll
 
  * If you get a camera error, disable / unplug all webcams on your PC, including any VR headsets.
