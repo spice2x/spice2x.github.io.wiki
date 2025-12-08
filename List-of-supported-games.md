@@ -137,23 +137,23 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Busou Shinki: Armored Princess Battle Conductor
 
-⚠️ Unity engine game - has limited support.
+⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
 
 ### Chase Chase Jokers
 
-⚠️ Unity engine  game - has limited support.
+⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
 
 ### QuizKnock STADIUM
 
-⚠️ Unity engine  game - has limited support.
+⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
 
 ### Mahjong Fight Girl
 
-⚠️ Unity engine game - has limited support. 
+⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
 
 ### Polaris Chord
 
-⚠️ Unity engine game - has limited support.
+⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
 
 # THIS IS NOT THE FAQ PAGE
 
