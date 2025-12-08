@@ -33,9 +33,9 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### GITADORA
 
-⚠️ XG2, XG3: playable
+⚠️ XG2, XG3: playable. MIDI supported.
 
-✅ GITADORA and up: all versions are well tested & should work.
+✅ GITADORA and up: all versions are well tested & should work. MIDI supported.
 
 ### beatmania IIDX
 
@@ -59,7 +59,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Nostalgia
 
-✅ All versions
+✅ All versions. MIDI supported.
 
 ### Pop'n Music
 
