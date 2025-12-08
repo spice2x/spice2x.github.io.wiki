@@ -5,7 +5,11 @@
 
 # Support status
 
-Spice2x supports **every** game that the mainline spicetools supports; there are no known regressions. In addition, spice2x supports some new games that mainline spicetools did not support.
+Spice2x supports **every** game that the mainline spicetools supports; there are no known regressions.
+
+In addition, spice2x supports some new games that mainline spicetools did not support.
+
+We regularly perform tests to ensure all of these games have accurate status below. If you suspect a regression, please file a bug.
 
 ### Bishi Bashi Channel
 
