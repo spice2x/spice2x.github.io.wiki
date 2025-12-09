@@ -2,8 +2,8 @@ Starting with IIDX28, TDJ cabinets can record your plays and upload videos to th
 
 > [!CAUTION]
 > NVIDIA's latest drivers (591.44) broke NVENC SDK compatibility and will cause a crash. See:
-> https://forums.developer.nvidia.com/t/drivers-591-44-broke-nvenc-getencodepresetconfig-no-longer-works/353613
-> https://www.nvidia.com/en-us/geforce/forums/game-penad-drivers/13/578689/geforce-grd-59144-feedback-thread-released-12425
+> [this thread](https://forums.developer.nvidia.com/t/drivers-591-44-broke-nvenc-getencodepresetconfig-no-longer-works/353613)
+> [and this thread](https://www.nvidia.com/en-us/geforce/forums/game-penad-drivers/13/578689/geforce-grd-59144-feedback-thread-released-12425)
 
 ## Requirements 
 * Requires IIDX28+ and **TDJ DLL (010)**, and game booted in **TDJ mode**.
