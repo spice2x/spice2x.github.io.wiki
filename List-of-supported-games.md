@@ -33,7 +33,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### GITADORA
 
-⚠️ XG2, XG3: barely playable. May have graphical issues on modern OS. Wailing with buttons not working. MIDI supported.
+⚠️ XG2, XG3: barely playable. May have graphical issues on modern OS. I/O is fully implemented, but wailing with buttons not working. MIDI supported.
 
 ✅ GITADORA and up: all versions are well tested & should work. MIDI supported.
 
