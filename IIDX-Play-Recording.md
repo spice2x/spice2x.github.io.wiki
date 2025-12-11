@@ -3,7 +3,7 @@ Starting with IIDX28, TDJ cabinets can record your plays and upload videos to th
 > [!CAUTION]
 > NVIDIA's latest drivers (591.44, December 2025) broke NVENC SDK compatibility and will cause a crash. See:
 > [this thread](https://forums.developer.nvidia.com/t/drivers-591-44-broke-nvenc-getencodepresetconfig-no-longer-works/353613)
-> [and this thread](https://www.nvidia.com/en-us/geforce/forums/game-penad-drivers/13/578689/geforce-grd-59144-feedback-thread-released-12425)
+> and [this thread](https://www.nvidia.com/en-us/geforce/forums/game-penad-drivers/13/578689/geforce-grd-59144-feedback-thread-released-12425).
 > Workaround is to downgrade the driver or disable play recording.
 
 ## Requirements 
