@@ -29,12 +29,9 @@ This is like this at the arcades as well. Some cannot be recorded due to licensi
 
 To forcibly enable recording for all songs, find and apply a patch named `Disable Recording Lock`.
 
-### Someone told me I need a touch screen to enable recording? (What is -nod3d9devhook?)
-tl;dr - this used to be the case, but not anymore.
+### Game errors out and locks me out of recording
 
-Starting with `spice2x-24-08-03`, this flag is no longer required; play record should "just work" without disabling graphics features. This means touch screens are no longer required.
-
-Prior to `spice2x-24-08-03`, the game would crash when play record is enabled, unless `-nod3d9devhook` flag was enabled. The flag disables all Direct3D hooks, which also disabled a lot of features (like subscreen overlay, touch emulation, screenshot, etc) - which means a touch screen was required to enable play record in the past.
+After a song, you go to the play record menu, and try to purchase the video, but it mysteriously errors out, and then you get locked out of the menu (with a red warning icon on the subscreen). This means the recording function failed. The most common cause is that you are using a 012 DLL instead of 010 DLL.
 
 ### Game started to crash after I enabled play recording feature
 First of all, you **need** an NVIDIA GPU that supports NVENC. If you don't have one, then it simply will not work; turn play record feature off.
