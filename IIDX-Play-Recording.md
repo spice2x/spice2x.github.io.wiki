@@ -19,7 +19,7 @@ Start the game and go into song select. Bring up the subscreen, and click on the
 
 Once the feature is enabled, play a song, and on the result screen, click on Videos icon again. It'll prompt you to pay extra for this, accept and a video will start uploading to the server.
 
-Uploading to the server will automatically happen in the background while the game is running; it can take a while. You can check on the progress by going to the test menu, `Lightning Model Settings`, `Play Video`, and then `Video Upload Progress`.
+Uploading to the server will automatically happen in the background while the game is running; it can take a while. You can check on the progress by going to the test menu, `Lightning Model Settings`, `Play Video`, and then `Video Upload Progress`. If your server allows it, you can enable `Faster Video Uploads` patch which significantly speeds things up.
 
 ## FAQ
 
