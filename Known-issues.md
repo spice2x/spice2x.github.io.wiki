@@ -41,6 +41,8 @@
 
 ## Network
 
+ * Make sure you have at least one working network adapter (wireless or wired), successfully connected to some **IPv4** network. The adapter must have a valid IPv4 address.
+    * Some games like older GITADORA and Hello! pop'n music have internal block list on certain IP ranges; patches exist to nullify those checks.
  * Using Windows network sharing (mobile hotspot feature) is known to break EA functionality.
  * Virtual network adapters installed by some VPN services are known to break EA connections as well.
 
