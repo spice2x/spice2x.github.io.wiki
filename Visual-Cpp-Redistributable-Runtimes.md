@@ -1,6 +1,8 @@
 ## Downloads
 
-Main download link https://gitlab.com/stdout12/vcredist/-/releases
+Main download link: https://github.com/abbodi1406/vcredist/releases/latest
+
+Backup link: https://gitlab.com/stdout12/vcredist/-/releases
 
 ## Instructions 
 
