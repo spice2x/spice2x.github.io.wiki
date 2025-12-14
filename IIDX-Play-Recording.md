@@ -11,7 +11,7 @@ Starting with IIDX28, TDJ cabinets can record your plays and upload videos to th
     * Other DLL types (e.g., 003, 012) will not work as the DLLs are missing the ability to record, no matter how hard you try.
 * **Requires server side support**
     * Check with server operator on how to correctly configure your account and game install.    
-* Requires NVENC compatible NVIDIA GPU.
+* Requires NVENC compatible NVIDIA GPU and driver.
     * It is not clearly known what GPU is supported. Cabs use `GTX 1650` (not Super), so 1650 and above should work. For older cards, YMMV. For mobile (laptop) versions, YMMV as well, some 1650 **mobile** GPUs can't seem capture video.
 
 ## How to use
