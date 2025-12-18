@@ -81,8 +81,6 @@ When using `-sdvxnativetouch`, the game expects the primary monitor to be in `Po
 
 When using the touch screen, make sure the overlay is off (hidden). You don't need to disable the overlay feature entirely, just make sure it's not on the screen. This includes the FPS counter. The overlay can mess with touch coordinates on some configurations.
 
-DXVK is known to be incompatible with native touch options and will end up with a crash. Avoid using DXVK.
-
 ## Compatible monitors
 
 TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your monitor doesn't support these resolutions, the game will fail to boot, or boot but with white windows. There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
