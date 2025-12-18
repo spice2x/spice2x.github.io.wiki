@@ -79,7 +79,7 @@ For SDVX, if your sub monitor display does not seem to be refreshing (instead re
 
 When using `-sdvxnativetouch`, the game expects the primary monitor to be in `Portrait` and the subscreen in `Landscape`. If your primary monitor is set to `Portrait (flipped)` then your touch coordinates may be upside down. As a workaround you can flip the subscreen to `Landscape (flipped)`. Alternatively, some touch monitors have a built-in option to rotate touch coordinates. In any case, this is the game's logic, not a bug in spice.
 
-When using the touch screen, make sure the overlay is off (hidden). This includes the FPS counter.
+When using the touch screen, make sure the overlay is off (hidden). You don't need to disable the overlay feature entirely, just make sure it's not on the screen. This includes the FPS counter. The overlay can mess with touch coordinates on some configurations.
 
 ## Compatible monitors
 
