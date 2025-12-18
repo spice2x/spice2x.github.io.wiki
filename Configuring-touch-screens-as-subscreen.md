@@ -40,7 +40,7 @@ If not, or if you are using any combination of adapters, your mileage may vary.
 
 It's helpful to understand that Windows doesn't know if your second display has touch capabilities. They are seen as two entirely different devices: a display, and a touch sensor. Normally, you would want the touch input to be tied to the screen it's on; however, for TDJ and VM, you want touch input to be on the primary monitor. **It's just the way the game is programmed, unrelated to spicetools**. Please stop filing bugs about it.
 
-### What resolution/refresh rate?
+### What resolution/refresh rate/size?
 
 * You must run in full screen, NOT windowed
 * Main monitor must be 1080p (rotated 90 degrees for SDVX)
@@ -49,6 +49,8 @@ It's helpful to understand that Windows doesn't know if your second display has 
 > [!TIP]
 > Your touch screen does **NOT** need to support 120hz - this is a common misconception. You can definitely have the primary screen at 120Hz and the secondary screen at 60Hz. If you are somehow unable to do this, it usually means you messed up your V-Sync settings for your GPU.
 
+* Size of the touch screen doesn't matter, but you probably want at least 7" for the PIN pad entry to be big enough for your fingers
+* Aspect ratio must be 16:9; if not, your touch coordinates will be off
 
 ## Step by step instructions
 
