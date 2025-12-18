@@ -51,6 +51,7 @@ It's helpful to understand that Windows doesn't know if your second display has 
 
 > [!CAUTION]
 > This assumes that you are running in full screen. Windowed mode is considered a hack, and will not work perfectly well with touch monitors.
+> It's also assumed that you did not forcibly overrode the resolution or rotate options of your monitors; you should stick to the default.
 
 1. Connect your touch screen (usually, HDMI for display, USB for touch input, and power)
 1. Make sure it can display things, and touching on the screen results in input. Confirm by dragging around on the Windows desktop. You probably see the selection lasso on the touch screen, right underneath your fingers.
