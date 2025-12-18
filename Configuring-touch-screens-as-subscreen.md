@@ -85,6 +85,8 @@ When using the touch screen, make sure the overlay is off (hidden). You don't ne
 
 TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your monitor doesn't support these resolutions, the game will fail to boot, or boot but with white windows. There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
 
+As mentioned above, stick to 16:9 ratio monitors; otherwise, your touch coordinates will be off.
+
 The secondary display does **NOT** need to support 120Hz. This has never been the case.
 
 Displays using HDMI or DisplayPort are usually safe and preferred. DisplayPort protocol over USB-C should work as well. Devices using USB Video as the protocol may have issues - YMMV.
