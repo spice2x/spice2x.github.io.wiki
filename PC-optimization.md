@@ -144,7 +144,7 @@ difference between LDJ and TDJ.
 * Enabling [triple buffering](https://github.com/spice2x/spice2x.github.io/issues/259) using `-vsyncbuffer 3` may help with microstutters.
 
 ### IIDX version-specific issues
-* For iidx24 and below, try [hypersonik](https://github.com/decafcode/hypersonik). 
+* For iidx24 and below, try [hypersonik](https://github.com/decafcode/hypersonik) to reduce audio latency.
 * For iidx27-29, LDJ patched to run at 120Hz tends to use less resources than TDJ. iidx30 is a mix of both, depending on DLL type. For iidx31+, not a huge 
 * In IIDX32 and above, thumbnail feature in song select screen may cause significant CPU and disk usage. If this bothers you, thumbnails can be turned off in the in-game menu.
 
