@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > Audio settings are highly dependent on your audio driver and audio hardware.
-> What is written below is true *in general*, but there are some odd audio hardware where things are different; e.g., some DACs have higher latency with ASIO than Exclusive WASAPI.
+> What is written below is true *in general*, but there are some situations where things are not as you expect; e.g., some DACs have higher latency with ASIO than Exclusive WASAPI.
 
 ### DirectSound (DSound)
 
