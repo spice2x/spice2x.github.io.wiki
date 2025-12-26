@@ -1,6 +1,6 @@
 # THIS IS NOT THE FAQ PAGE
 
-> [!TIP]
+> [!IMPORTANT]
 > Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and error messages.
 
 This page documents various features of spice2x, including new functionality added in spice2x and what was in original branch of spicetools.
