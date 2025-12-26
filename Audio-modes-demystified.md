@@ -1,5 +1,9 @@
 # Audio output method from games supported by spice
 
+> [!NOTE]
+> Audio settings are highly dependent on your audio driver and audio hardware.
+> What is written below is true *in general*, but there are some odd audio hardware where things are different; e.g., some DACs have higher latency with ASIO than Exclusvie WASAPI.
+
 ### DirectSound (DSound)
 
 DDR, popn, etc, including many older versions of games (IIDX24 and below, gfdm XG3 and below, older SDVX...).
