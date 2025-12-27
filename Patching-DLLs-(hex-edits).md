@@ -35,8 +35,8 @@ If you are using batch scripts to launch games, make sure you are using the same
 
 Visit the following pages for instructions.
 
-* [BemaniPatcher for spice2x](https://djtrackers.github.io/BemaniPatcher) - for n-1
-* [two-torial patcher](https://github.com/two-torial/sp2xpatcher) - for more recent versions
+* BemaniPatcher for spice2x - https://djtrackers.github.io/BemaniPatcher
+* two-torial patcher - https://sp2x.two-torial.xyz/
 
 These are maintained by separate entities and **not** associated with spice2x developers.
 
