@@ -48,7 +48,7 @@
 
 ## Graphics
 
- * If you're trying to capture the game with OBS, make sure you launch OBS as an administrator. Spice always run as admin, so the broadcast software must also be running at the same privilege level.
+ * If you're trying to capture the game with OBS, make sure you launch OBS as an administrator. Spice always runs as admin, so the broadcast software must also be running at the same privilege level.
  * Almost all of the supported games are meant to run in exclusive full screen. Running in windowed mode is a hack done on per-game basis. Things may not work as expected in windowed mode. Namely:
     * Some multi-monitor games will fail to display more than one window.
     * For most touch screen games, game will launch as borderless window. Touch coordinates may not be aligned if resized or moved.
