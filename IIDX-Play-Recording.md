@@ -49,6 +49,10 @@ An mp4 file gets saved to `dev/vfs/drive_f/videos2` but it's not in a format tha
 
 If you are using an offline server, try this project to retrieve video files locally: https://github.com/bookqaq/010-record-api
 
+### I'm using a private server and Video icon doesn't show up
+
+Ask your server operator.
+
 ### I'm using Asphyxia with 010-record-api and Video icon doesn't show up
 
 Carefully read the instructions on https://github.com/bookqaq/010-record-api, don't forget to apply the patch using the built-in web patcher inside 010-record-api (`Disable Server Region Check for Premium Area Functions` patch), and try again.
