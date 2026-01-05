@@ -31,7 +31,11 @@ To forcibly enable recording for all songs, find and apply a patch named `Disabl
 
 ### Game errors out and locks me out of recording
 
-After a song, you go to the play record menu, and try to purchase the video, but it mysteriously errors out, and then you get locked out of the menu (with a red warning icon on the subscreen). This means the recording function failed. The most common cause is that you are using a 012 DLL instead of 010 DLL.
+After a song, you go to the play record menu, and try to purchase the video, but it mysteriously errors out, and then you get locked out of the menu (with a red warning icon on the subscreen). This means the recording function failed. To fix:
+
+* Ensure you are using 010 DLL. Patching a 012 DLL to force enable TDJ is not good enough.
+* Ensure you have an NVIDIA GPU, recent GPU drivers installed
+* Double check that you do **not** have spice-provided NVIDIA stubs (`nvcuda.dll`, `nvcuvid.dll`, `nvEncodeAPI64.dll`) in modules directory. Those stubs are only for AMD / Intel GPU, and they cannot work with recording functionality.
 
 ### Game started to crash after I enabled play recording feature
 First of all, you **need** an NVIDIA GPU that supports NVENC. If you don't have one, then it simply will not work; turn play record feature off.
