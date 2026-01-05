@@ -1,6 +1,6 @@
 This page is about `IIDX Cam Hook (-iidxcamhook)` option for IIDX 27+.
 
-For IIDX25/26, information on this page does not apply. Instead, just plug in your webcam, enable `IIDX Use Official AC Cams (-iidxcabcams)`, and see if the game will detect your cameras. Very few the shelf webcams will work, YMMV.
+For IIDX25/26, information on this page does not apply. Instead, just plug in your webcam, enable `IIDX Use Official AC Cams (-iidxcabcams)`, and see if the game will detect your cameras. Very few shelf webcams will work, YMMV.
 
 ## Requirements
 
