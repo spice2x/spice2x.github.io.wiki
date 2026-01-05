@@ -47,7 +47,7 @@ If you are using an offline server, try this project to retrieve video files loc
 
 ### I'm using Asphyxia with 010-record-api and Video icon doesn't show up
 
-Carefully read the instructions on https://github.com/bookqaq/010-record-api, don't forget to patch your game, and try again.
+Carefully read the instructions on https://github.com/bookqaq/010-record-api, don't forget to apply the patch using the built-in web patcher inside 010-record-api, and try again.
 
 ### Camera shows as blank (black image) in Play Recording video
 
