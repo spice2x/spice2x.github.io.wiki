@@ -65,6 +65,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 * Do **not** put an artificial FPS cap using tools like RTSS, AfterBurner, or in GPU settings. You should be using V-Sync instead, as described above.
 * DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU and the game you are trying to run. Generally, try leaving it off first (use DX9), and only if you have graphical corruption or crashing issues, switch to DX9on12.
 * Forcing triple buffering (using `-vsyncbuffer 3`) will reduce stuttering at the cost of slight visual latency.
+* Image Resize function (F11 menu) will use more of your GPU resources as it needs to render larger size textures. If you are on a low-end GPU, disable this.
 
 # Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
