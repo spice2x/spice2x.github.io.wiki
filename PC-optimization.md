@@ -163,7 +163,7 @@ difference between LDJ and TDJ.
 
 ### SDVX Live2D frame drops
 * Live2D workload is almost entirely CPU bound; make sure you have a good enough CPU.
-* Disable Image Resize feature (press F11 and uncheck `Enable` under `Image Resize`); this seems to have a significant impact on Live2D performance.
+* Try disabling `Image Resize` feature (press F11 and uncheck `Enable` under `Image Resize`) if it is enabled.
 * It's often solved by turning on XMP in BIOS, if it isn't on already.
 * Turning off VBS helps a lot as well, just make sure it's *actually* disabled and not just setting some registry keys someone on reddit told you to do. (open Task Manager and look for `Secure System`)
 * One user has reported that shared mode WASAPI patch may also cause FPS drops with heavy Live2D, and was able to resolve by enabling low latency audio setting in spice. It may be worthwhile to try other audio devices (e.g., see if exclusive WASAPI helps).
