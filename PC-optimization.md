@@ -148,7 +148,6 @@ difference between LDJ and TDJ.
 ### IIDX version-specific issues
 * For iidx24 and below, try [hypersonik](https://github.com/decafcode/hypersonik) to reduce audio latency.
 * For iidx27-29, LDJ patched to run at 120Hz tends to use less resources than TDJ. iidx30 is a mix of both, depending on DLL type. For iidx31+, not a huge 
-* In IIDX32 and above, thumbnail feature in song select screen may cause significant CPU and disk usage. If this bothers you, thumbnails can be turned off in the in-game menu.
 
 ## Gitadora
 * Gitadora tends to stutter and not scroll the notes smoothly when Full Screen Optimizations is enabled. Right click on spice64.exe, Properties, Compatibility tab, Change settings for all users, and check `Disable fullscreen optimizations`.
