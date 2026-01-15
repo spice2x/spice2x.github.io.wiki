@@ -32,6 +32,10 @@ Launch `spicecfg.exe`. Open the patches tab. Make sure that the datecode and mod
 
 If you are using batch scripts to launch games, make sure you are using the same `-modules` parameter when you launch `spicecfg.exe` as you would for `spice.exe` or `spice64.exe`.
 
+You can also open the overlay in-game and apply patches on the fly. Make sure you press the `Save` button and restart the game as needed.
+
+This is often an issue for GITADORA players as they switch between two sets of prop XML files (one set for guitar, another for drums).
+
 ## Option 3) Reading from custom JSON files on disk
 
 Spice2x looks for specific files to fetch the patches from. It looks for patches in the following files, in order:
