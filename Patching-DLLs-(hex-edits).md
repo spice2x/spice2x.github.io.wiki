@@ -1,4 +1,4 @@
-## Using Built-in Patches
+## Option 1) Using Built-in Patches
 
 Spice2x can apply patches to the DLL using the Patches tab in the UI.
 
@@ -6,7 +6,7 @@ For a handful of old game versions, some useful patches are build into spice and
 
 However, as you can see below, you can use other sources online to obtain newer patches.
 
-## Importing patches from a URL
+## Option 2) Importing patches from a URL
 
 > [!CAUTION]
 > You are downloading code from an online source. It is theoretically possible for patches to contain malware. Only use trusted sites and use at your own risk!
