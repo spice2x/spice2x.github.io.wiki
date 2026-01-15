@@ -8,7 +8,7 @@ However, as you can see below, you can use other sources online to obtain newer 
 
 ## Importing patches from a URL
 
-**WARNING: Using a remote source may facilitate remote code execution attacks, for instance when the remote source is compromised. Use at your own risk!**
+**WARNING: You are downloading code from an online source. It is theoretically possible for patches to contain malware. Use at your own risk!**
 
 1. Open `spicecfg.exe`
 1. Go to `Patches` tab
