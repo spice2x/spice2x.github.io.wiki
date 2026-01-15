@@ -31,15 +31,6 @@ Launch `spicecfg.exe`. Open the patches tab. Make sure that the datecode and mod
 
 If you are using batch scripts to launch games, make sure you are using the same `-modules` parameter when you launch `spicecfg.exe` as you would for `spice.exe` or `spice64.exe`.
 
-### Available patch sources
-
-Visit the following pages for instructions.
-
-* BemaniPatcher for spice2x - https://djtrackers.github.io/BemaniPatcher
-* two-torial patcher - https://sp2x.two-torial.xyz/
-
-These are maintained by separate entities and **not** associated with spice2x developers.
-
 ### Hard Apply Patches
 
 While not required, patches may need to be written to the module in certain circumstances. With the `Hard Apply` option, spice2x writes the patches to the module after making a backup to `{module}.bak`. 
