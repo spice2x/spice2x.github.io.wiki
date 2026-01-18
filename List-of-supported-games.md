@@ -143,7 +143,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### QuizKnock STADIUM
 
-❓ I/O works but unconfirmed as to how playable this is as there is no server (Unity engine game -  many options will not work, as described in FAQ page)
+❓ I/O seems to work but unconfirmed as to how playable this is as there is no server (Unity engine game -  many options will not work, as described in FAQ page)
 
 ### Mahjong Fight Girl
 
