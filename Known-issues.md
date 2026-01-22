@@ -74,7 +74,6 @@
     * GITADORA series uses WASAPI Exclusive @ 48khz (excludes XG series). There are no shared mode audio patches (except Delta).
     * Check for `W:audio::wasapi: WrappedIAudioClient::IsFormatSupported failed` in the log.
     * If your DAC supports ASIO, you can try that instead following [this guide](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#exclusive-wasapi---asio-conversion).
- * Galaxy Wave: launching the game in windowed mode and resizing the window mode results in the game soft-locking on the transition screen while trying to card in. To fix this, press F11 and click on `Reset`, and restart the game. Moving the window is OK, resizing is not.
 
 ### XG2 / XG3
 
