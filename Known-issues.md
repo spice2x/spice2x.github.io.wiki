@@ -74,6 +74,7 @@
     * GITADORA series uses WASAPI Exclusive @ 48khz (excludes XG series). There are no shared mode audio patches (except Delta).
     * Check for `W:audio::wasapi: WrappedIAudioClient::IsFormatSupported failed` in the log.
     * If your DAC supports ASIO, you can try that instead following [this guide](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#exclusive-wasapi---asio-conversion).
+ * There have been cases where resizing the window in windowed mode results in the game hanging while trying to card in. To prevent this, press F11 and click on `Reset`, and restart the game.
 
 ### XG2 / XG3
 
