@@ -78,6 +78,7 @@
 
 ### XG2 / XG3
 
+ * General stability issues on modern OS (Win10/11) - game shutting down after a song, graphical glitches, etc.
  * Getting UI background videos to work can be finicky. Hopefully, wherever you obtain the data, they also provided the right codec DLLs and told you how to register them; spice won't do that for you.
  * If you get SECURITY ERROR during boot, make sure the game code is set correctly. Even if it's slightly off, the game will refuse to boot.
     * XG2 Drum: K32 J:A:A
