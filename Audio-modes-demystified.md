@@ -121,6 +121,8 @@ For Guitar, you'll probably want to use cab type 3 (white cab, single guitar) so
 
 You'll most likely want to apply the 2 channel audio patch by setting `-2ch` option.
 
+For GITADORA, there are no patches to make things shared WASAPI - except Arena Model versions (Delta).
+
 ## Popn
 
 All versions of Popn use DirectSound.
