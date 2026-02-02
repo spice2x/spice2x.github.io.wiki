@@ -227,3 +227,5 @@ For most games, there are also patches that can be applied.
 [hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) and pop'n music to output exclusive WASAPI instead of DSound, which significantly reduces latency. Can be used as an alternative to `-lowlatencysharedaudio`.
 
 [win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application.
+
+If you want to force the game to use a different audio device, you can use the Windows volume mixer and change the default output device on Windows 10/11. If you can't figure that out, you can look into [EarTrumpet](https://apps.microsoft.com/detail/9nblggh516xp?hl=en-US&gl=US).
