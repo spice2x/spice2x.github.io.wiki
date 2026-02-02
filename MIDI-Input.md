@@ -133,6 +133,8 @@ It's possible for another application to open exclusive access to your MIDI devi
 #### My pads have multiple trigger zones, how do I bind them?
 You can map multiple pad zones to a single button. Just press the `<` `>` buttons you see at the bottom left to move to a different page, and map each zone on a different page.
 
+This would apply to: any drum brains that register `Tom Rim` separately from `Tom`, any `Hi-Hat` variations (`Hi-Hat Open`, `Hi-Hat Half-open`, `Hi-Hat Closed`, etc).
+
 #### OK then why the hell does spicecfg have separate options for Hi-Hat, Hi-Hat Closed, and Hi-Hat Half-Open?
 Because these were added in 2018, and then ability to map multiple bindings was added later.
 
