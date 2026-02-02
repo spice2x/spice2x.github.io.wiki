@@ -228,4 +228,4 @@ For most games, there are also patches that can be applied.
 
 [win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application.
 
-If you want to force the game to use a different audio device, you can use the Windows volume mixer and change the default output device on Windows 10/11. If you can't figure that out, you can look into [EarTrumpet](https://apps.microsoft.com/detail/9nblggh516xp?hl=en-US&gl=US).
+If you want to force the game to use a different audio device, you can use the Windows volume mixer and change the default output device on Windows 10/11. If that's too difficult for you to figure out, you can try [EarTrumpet](https://apps.microsoft.com/detail/9nblggh516xp?hl=en-US&gl=US).
