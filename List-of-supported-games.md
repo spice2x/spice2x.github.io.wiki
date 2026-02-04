@@ -135,11 +135,11 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Busou Shinki: Armored Princess Battle Conductor
 
-⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
+⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page.
 
 ### Chase Chase Jokers
 
-⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
+⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page.
 
 ### QuizKnock STADIUM
 
@@ -147,11 +147,11 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Mahjong Fight Girl
 
-⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
+⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page.
 
 ### Polaris Chord
 
-⚠️ Unity engine game - perfectly playable, but many options will not work, as described in FAQ page.
+⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page.
 
 # THIS IS NOT THE FAQ PAGE
 
