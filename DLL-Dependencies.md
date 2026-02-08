@@ -79,10 +79,24 @@ Ensure you have `cpusbxpkm.dll`. You can grab a copy from spice2x archive - chec
 
 #### Registering codecs (mandatory)
 
-> [!TIP]
-> Update to `spice2x-25-08-17` or newer, and spice will automatically register these codecs on every launch, which means you won't have to manually register them using regsvr32 anymore.
+Almost all DDR issues - crashes, black background video, freezing - are caused by failure to properly register codecs before launching the game.
 
-If your game crashes on boot, if videos don't play in the menu, if game crashes during attract / demo loop / tutorial, or if some songs cause the game to freeze, make sure you registered the all codecs in the `com` folder. Run a command prompt window **as administrator**, navigate to the `com` directory, and use `regsvr32` for each file:
+##### Automatic codec installation
+
+In `spice2x-25-08-17` or newer, spice will automatically register these codecs on every launch, which means you won't have to manually register them using regsvr32 anymore. You should see messages like this in the log:
+```
+I:ddr: looking for codecs in this directory: C:\ddr\world\modules\..\com
+I:ddr: found DLL: k-clvsd.dll, size: 882440 bytes
+I:ddr: `regsvr32.exe /s "C:\ddr\world\modules\..\com\k-clvsd.dll"` returned 0
+I:ddr: found DLL: xactengine2_10.dll, size: 259736 bytes
+I:ddr: `regsvr32.exe /s "C:\ddr\world\modules\..\com\xactengine2_10.dll"` returned 0
+```
+
+If you *don't* see this, or see failures,  then you need to find the codec files and manually register them.
+
+##### Manual codec registration
+
+Run a command prompt window **as administrator**, navigate to the `com` directory in the game data, and use `regsvr32` for each file:
 
 * `regsvr32 xactengine2_10.dll`
 * `regsvr32 k-clvsd.dll` (if the file exists)
