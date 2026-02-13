@@ -16,6 +16,8 @@ Please note that a touch screen is not *required* to play, you can use the subsc
 
 For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen.
 
+This page assumes that you are running the game in full screen, NOT windowed mode.
+
 ### Can wireless display / projection to other tablets/phones work?
 
 This page is about physical touchscreen monitors connected over HDMI/DisplayPort, so you're in the wrong place if you are asking about that.
@@ -39,18 +41,6 @@ If not, or if you are using any combination of adapters, your mileage may vary.
 ### Windows Touch
 
 It's helpful to understand that Windows doesn't know if your second display has touch capabilities. They are seen as two entirely different devices: a display, and a touch sensor. Normally, you would want the touch input to be tied to the screen it's on; however, for TDJ and VM, you want touch input to be on the primary monitor. **It's just the way the game is programmed, unrelated to spicetools**. Please stop filing bugs about it.
-
-### What resolution/refresh rate/size?
-
-* You must run in full screen, NOT windowed
-* Main monitor must support 1080p (rotated 90 degrees for SDVX)
-* By default, secondary touch screen will boot to 1280x720@60Hz (TDJ) or 1920x1080@60Hz (VM). (There are options in spice to override these values if your touch monitor doesn't support them.)
-
-> [!TIP]
-> Your touch screen does **NOT** need to support 120hz - this is a common misconception. You can definitely have the primary screen at 120Hz and the secondary screen at 60Hz. If you are somehow unable to do this, it usually means you messed up your V-Sync settings for your GPU.
-
-* Size of the touch screen doesn't matter, but you probably want at least 7" for the PIN pad entry to be big enough for your fingers
-* Aspect ratio of 16:9 should be preferred, otherwise you will end up with squished image. Adding black borders will make touch targets misaligned.
 
 ## Step by step instructions
 
