@@ -43,14 +43,14 @@ It's helpful to understand that Windows doesn't know if your second display has 
 ### What resolution/refresh rate/size?
 
 * You must run in full screen, NOT windowed
-* Main monitor must be 1080p (rotated 90 degrees for SDVX)
-* Secondary touch screen must support 1280x720@60Hz (TDJ) or 1920x1080@60Hz (VM).
+* Main monitor must support 1080p (rotated 90 degrees for SDVX)
+* By default, secondary touch screen will boot to 1280x720@60Hz (TDJ) or 1920x1080@60Hz (VM). (There are options in spice to override these values if your touch monitor doesn't support them.)
 
 > [!TIP]
 > Your touch screen does **NOT** need to support 120hz - this is a common misconception. You can definitely have the primary screen at 120Hz and the secondary screen at 60Hz. If you are somehow unable to do this, it usually means you messed up your V-Sync settings for your GPU.
 
 * Size of the touch screen doesn't matter, but you probably want at least 7" for the PIN pad entry to be big enough for your fingers
-* Aspect ratio must be 16:9; if not, your touch coordinates may be off.
+* Aspect ratio of 16:9 should be preferred, otherwise you will end up with squished image. Adding black borders will make touch targets misaligned.
 
 ## Step by step instructions
 
@@ -83,13 +83,13 @@ When using the touch screen, make sure the overlay is off (hidden). You don't ne
 
 ## Compatible monitors
 
-TDJ **requires** 1280x720@60Hz, and VM **requires** 1920x1080@60Hz. If your monitor doesn't support these resolutions, the game will fail to boot, or boot but with white windows. There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
+IIDX will use 1280x720@60Hz by default, and SDVX, 1920x1080@60Hz.
 
-As mentioned above, stick to 16:9 ratio monitors; otherwise, your touch coordinates will be off.
+If your monitor doesn't support these resolutions, the game will fail to boot, or boot but with white windows. If your monitor is incompatible, there are options to override the resolution and refresh rate - see below.
+
+There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
 
 7" or bigger is recommended. Any smaller than that, you will have trouble entering the PIN.
-
-The secondary display does **NOT** need to support 120Hz. This has never been the case.
 
 Displays using HDMI or DisplayPort are usually safe and preferred. DisplayPort protocol over USB-C should work as well. Devices using USB Video as the protocol may have issues - YMMV.
 
