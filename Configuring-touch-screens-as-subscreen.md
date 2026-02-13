@@ -50,7 +50,7 @@ It's helpful to understand that Windows doesn't know if your second display has 
 > Your touch screen does **NOT** need to support 120hz - this is a common misconception. You can definitely have the primary screen at 120Hz and the secondary screen at 60Hz. If you are somehow unable to do this, it usually means you messed up your V-Sync settings for your GPU.
 
 * Size of the touch screen doesn't matter, but you probably want at least 7" for the PIN pad entry to be big enough for your fingers
-* Aspect ratio must be 16:9; if not, your touch coordinates will be off
+* Aspect ratio must be 16:9; if not, your touch coordinates may be off.
 
 ## Step by step instructions
 
