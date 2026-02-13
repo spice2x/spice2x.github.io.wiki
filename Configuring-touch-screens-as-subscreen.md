@@ -97,10 +97,12 @@ Most displays that support the standard HID API for touch input - recognized by 
 
 You may need to tweak your GPU settings to stretch images (e.g., scaling options in NVIDIA Control Panel). You may also need to experiment with [CRU](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) - again, YMMV if it will help.
 
-### Workaround for submonitors that can't do 60Hz
+### Workaround for submonitors that can't do correct resolution or refresh rate
 
-As mentioned above, the game will end up with a white screen if the subscreen does not properly support 60Hz.
+As mentioned above, the game will end up with a white screen if the subscreen does not properly support 1080p@60Hz (SDVX) or 720p@60Hz (IIDX).
 
 If you bought a touchscreen monitor and it can't do 60Hz properly (instead can only do 70Hz, for example), you can try the new `-graphics-force-refresh-sub` option, and enter the desired refresh rate of your monitor. This will force the game to launch the subscreen display adpater in that refresh rate instead of 60Hz.
+
+If your touchscreen can't support the correct resolution, then you can try `-forceressub` option and enter your submonitor resolution there. Make sure you turn on GPU-side resolution scaling and set it to "stretch" if the image is squished. Touch targets should still align correctly.
 
 This has not been well tested so YMMV in terms of display or timing issues.
