@@ -93,6 +93,15 @@
  * Game may crash if running in windowed mode & focus is taken away while the game is booting.
  * Ensure you do not have non-Latin (Unicode) path to your game folder; codecs will fail to register properly and cause your game to crash.
 
+## DANCERUSH Stardom
+
+ * If you see errors like this when video recording: `W:CVideoUploadGameData::Boot: ディレクトリ作成失敗:0x80070002`
+    * Try adding this to your AVS mounts in avs-config.xml:
+
+```
+<vfs name="boot" fstype="fs" src="./dev/raw/zdrive/videos" dst="/dev/raw/zdrive/videos" opt="vf=1,posix=1"/>
+```
+
 ## SDVX
 
 ### Booth
