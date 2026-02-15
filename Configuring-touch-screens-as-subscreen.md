@@ -1,7 +1,7 @@
 ## Compatibility notes
 
 > [!CAUTION]
-> Gaming laptops with integrated GPU + dedicated GPU combinations are frequently known to have major issues when subscreens are enabled (white screen, random crashes, graphical corruptions, etc).
+> Gaming laptops with integrated GPU + dedicated GPU combinations are frequently known to have major issues when subscreens are enabled (white screen, random crashes, graphical corruptions, etc). This includes NVIDIA products.
 
 > [!WARNING]
 > Systems with non-NVIDIA GPUs (such as Intel, AMD) also tend to have random issues when a physical subscreen is enabled - white screen, random crashes, graphical corruptions, etc. YMMV. Stick to NVIDIA GPUs.
