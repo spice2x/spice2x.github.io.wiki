@@ -53,8 +53,6 @@ It's helpful to understand that Windows doesn't know if your second display has 
 1. Follow instructions on the screen. "Lie" so that Windows thinks the primary screen is a touch screen.
 1. To confirm that things were set up correctly, try touching again. The selection lasso should now appear on your primary screen.
 
-You may also want to disable the little circles that Windows draws as touch indicators. Spice should be disabling them automatically when the game is in fullscreen, but that might not happen for windowed mode. Follow these instructions to manually disable them: in Windows 11, this is in `Settings app > Accessibility > Mouse pointer and touch > Touch indicator`. In Windows 10, this is in `Settings app > Ease of Access > Cursor & pointer size > Change touch feedback`.
-
 ## Troubleshooting
 
 Touch monitors are finicky things, and a lot of the times, devices do not properly implement the correct touch API needed, resulting in missed touches, duplicated touches, inability to use multi-touch, not recognizing taps, not recognizing swipes, etc. It's the wild wild west out there, but Spice has a few options to deal with them.
