@@ -57,7 +57,7 @@ It's helpful to understand that Windows doesn't know if your second display has 
 
 Touch monitors are finicky things, and a lot of the times, devices do not properly implement the correct touch API needed, resulting in missed touches, duplicated touches, inability to use multi-touch, not recognizing taps, not recognizing swipes, etc. It's the wild wild west out there, but Spice has a few options to deal with them.
 
-For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-iidxnativetouch)` or `SDVX native touch handling (-sdvxnativetouch)` options. As a side effect, mouse support will be disabled; i.e., clicking with your mouse will no longer register as touches.
+For IIDX and SDVX, if you have issues with touches not registering properly, use `IIDX native touch handling (-iidxnativetouch)` or `SDVX native touch handling (-sdvxnativetouch)` options. As a side effect, mouse support will be disabled; i.e., clicking with your mouse will no longer register as touches. Not all monitors need this, but turning it on is safe for all monitors.
 
 If your game fails to boot, you may need to ensure only two monitors are connected, and disconnect all other monitors, including VR headsets and capture cards.
 
