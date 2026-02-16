@@ -16,7 +16,7 @@
 
 ### I/O
 
- * `Insert Coin` action is not implemented in all I/O. Some older systems omit this; you should just be using the `Service` button anyway.
+ * `Insert Coin` action is not implemented in all I/O emulation modules. Some older systems omit this; you should just be using the `Service` button anyway.
  * `Insert Coin` and `Service` may be prevented due to "coin strip" - some data release groups in the past ripped out the code that handles coins to discourage people from running data in real arcades. Get a clean DLL to fix this, or enable Free Play instead.
  * In a real arcade, a "coin blocker" physically prevents coins from being inserted. This would be enabled by the game if you set shop closing hours in the test menu.
 
