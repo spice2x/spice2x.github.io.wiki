@@ -154,6 +154,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * On some AMD GPUs, game may crash in certain circumstances (e.g., after Arena mode). Your log will be spammed with `afputils: CTexture::set_texture_image テクスチャの取得に失敗` or `W:CTexture: no such texture: id` and the game will eventually crash.
  * If you see this message in the log, `W:ea3-pos: ea3_report_posev: no such node: /coin/kfc_game_s_standard_plus` and get "Server Busy" error in certain modes or continuing the credit:
     * See https://github.com/22vv0/asphyxia_plugins/releases/tag/kfc-6.1.0b on how to fix your ea3-config.xml.
+ * If your controller's analog knobs work fine in test menu and in-game but not in song select, your game might be running at the wrong speed. Check FPS overlay (F12) and ensure that it's running at 120 FPS. If that still doesn't fix the issue, your controller's encoder resolution may be too low and may need to be compensated (analog sensitivity in spice).
 
 ### Server-side graphics settings (SUBMONITOR_VSYNC_ENABLE and USE_CUDA_VIDEO_PRESENTER)
 
