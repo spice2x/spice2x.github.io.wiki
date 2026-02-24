@@ -103,4 +103,4 @@ If you bought a touchscreen monitor and it can't do 60Hz properly (instead can o
 
 If your touchscreen can't support the correct resolution, then you can try `-forceressub` option and enter your submonitor resolution there. Make sure you turn on GPU-side resolution scaling and set it to "stretch" if the image is squished. Touch targets should still align correctly.
 
-This has not been well tested so YMMV in terms of display or timing issues.
+This has not been well tested so YMMV in terms of display or timing issues, but from initial testing this does not seem to affect gameplay.
