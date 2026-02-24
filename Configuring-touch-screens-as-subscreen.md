@@ -95,7 +95,7 @@ Most displays that support the standard HID API for touch input - recognized by 
 
 You may need to tweak your GPU settings to stretch images (e.g., scaling options in NVIDIA Control Panel). You may also need to experiment with [CRU](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) - again, YMMV if it will help.
 
-### Workaround for submonitors that can't do correct resolution or refresh rate
+### Workaround for submonitors that can't do correct resolution or refresh rate (white screen issue)
 
 As mentioned above, the game will end up with a white screen if the subscreen does not properly support 1080p@60Hz (SDVX) or 720p@60Hz (IIDX).
 
