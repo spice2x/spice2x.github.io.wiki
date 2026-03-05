@@ -41,7 +41,7 @@ Audio cannot be directly captured by another application, so a workaround is nee
 So far, only IIDX and SDVX have native support for ASIO. By default, the games look for a specific sound card in the registry, [Asus Xonar AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE), which is what the arcade cabs use - read that page if you have the card.
 
 > [!IMPORTANT]
-> Please update to spice2x-26-03-05 (or newer) as it contains updates to how backend conversion options are presented.
+> Please update to spice2x-26-03-05 (or newer) as it contains updates to how ASIO options are presented.
 
 Alternatively, you can try to convince the game to use your ASIO-compatible device:
 
