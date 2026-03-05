@@ -192,7 +192,6 @@ Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following
 
 1. Ensure the game is outputting to WASAPI Exclusive
 1. Set `WASAPI Exclusive to ASIO Conversion (-asioconvert)` option to your ASIO driver by clicking on `Pick` button and choosing your driver.
-in the example above, the user has two ASIO devices. If they want to use Realtek ASIO, then `-asiodriverid 1` should be used.
 
 For example, this technique can be used with IIDX 25-26 to output shared WASAPI audio. The game would output as exclusive WASAPI, spice converts that to ASIO and pipes to FlexASIO, and FlexASIO converts to shared WASAPI. (Consult FlexASIO documentation on how to accomplish this).
 
