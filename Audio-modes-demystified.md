@@ -182,35 +182,20 @@ Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL),
 
 Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO.
 
+> [!IMPORTANT]
+> Please update to spice2x-26-03-05 (or newer) as it contains updates to how backend conversion options are presented.
+
 ### Exclusive WASAPI -> ASIO conversion
 
 Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following:
 
 1. Ensure the game is outputting to WASAPI Exclusive
-1. Set `-audiobackend asio`
-1. Set `-asiodriverid <index>` to change your ASIO output device used by the audio hook. For most people with just one ASIO device, index should be 0. If you have multiple ASIO devices, open up `log.txt` and look for a section that looks like the following
-
-```
-audio::asio: initializing ASIO thread
-audio::asio: Driver 0
-audio::asio: ... Name : FlexASIO
-audio::asio: ... Path : C:\Program Files\FlexASIO\x64\FlexASIO.dll
-audio::asio: Driver 1
-audio::asio: ... Name : Realtek ASIO
-audio::asio: ... Path : c:\windows\system32\rthdasio64.dll
-```
-
+1. Set `WASAPI Exclusive to ASIO Conversion (-asioconvert)` option to your ASIO driver by clicking on `Pick` button and choosing your driver.
 in the example above, the user has two ASIO devices. If they want to use Realtek ASIO, then `-asiodriverid 1` should be used.
-
-If you're *not* getting this, it means you didn't set up the game to output WASAPI Exclusive.
 
 For example, this technique can be used with IIDX 25-26 to output shared WASAPI audio. The game would output as exclusive WASAPI, spice converts that to ASIO and pipes to FlexASIO, and FlexASIO converts to shared WASAPI. (Consult FlexASIO documentation on how to accomplish this).
 
 Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add a bit of latency.  
-
-### Exclusive WASAPI -> waveout conversion
-
-Please don't bother with `-audiobackend waveout` option. It doesn't really work and even if it did, it's not practical.
 
 ## Volume change prevention
 
