@@ -40,13 +40,14 @@ Audio cannot be directly captured by another application, so a workaround is nee
 
 So far, only IIDX and SDVX have native support for ASIO. By default, the games look for a specific sound card in the registry, [Asus Xonar AE](https://github.com/spice2x/spice2x.github.io/wiki/Asus-Xonar-AE), which is what the arcade cabs use - read that page if you have the card.
 
+> [!IMPORTANT]
+> Please update to spice2x-26-03-05 (or newer) as it contains updates to how backend conversion options are presented.
+
 Alternatively, you can try to convince the game to use your ASIO-compatible device:
 
-1. First, make sure your ASIO device is compatible with the game. Read the game-specific section below.
-1. Open `regedit`
-1. Browse to `HKEY_LOCAL_MACHINE\SOFTWARE\ASIO` and expand.
-1. Take a note of the exact string under `ASIO` - e.g., `Realtek ASIO`
-1. Type it into `-iidxasio` or `-sdvxasio` option in spicecfg.
+1. Open spicecfg.
+1. Find `IIDX ASIO Driver (-iidxasio)` or `SDVX ASIO Driver (-sdvxasio)` option in Options tab.
+1. Click on `Pick` and choose your desired ASIO Driver.
 
 > [!WARNING]  
 > Software ASIO drivers, such as ASIO4ALL, ASIO4ALL v2, FlexASIO are **not** going to provide you with better latency in most cases. They are receiving ASIO and then converting them to WASAPI Exclusive or Shared in the back end (on your CPU). If your hardware does not natively support ASIO, avoid these software solutions, and instead try to change spice options and/or patch the game to use **WASAPI Exclusive** for best performance. These are only really needed in case where the game is incompatible with your audio device; e.g., for games that cannot be patched to output to your desired audio mode.
