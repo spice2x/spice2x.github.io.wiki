@@ -195,7 +195,26 @@ in the example above, the user has two ASIO devices. If they want to use Realtek
 
 For example, this technique can be used with IIDX 25-26 to output shared WASAPI audio. The game would output as exclusive WASAPI, spice converts that to ASIO and pipes to FlexASIO, and FlexASIO converts to shared WASAPI. (Consult FlexASIO documentation on how to accomplish this).
 
-Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add a bit of latency.  
+To check if it's working properly, look for log messages like this:
+
+```
+ I:audio::asio: Device Info:
+ I:audio::asio: ... Name               : FlexASIO
+ I:audio::asio: ... Version            : 0
+ I:audio::asio: ... Inputs             : 0 channels
+ I:audio::asio: ... Outputs            : 2 channels
+ I:audio::asio: ... Buffer Minimum     : 48 samples
+ I:audio::asio: ... Buffer Maximum     : 48000 samples
+ I:audio::asio: ... Buffer Preferred   : 960 samples
+ I:audio::asio: ... Buffer Granularity : 1 samples
+ I:audio::asio: Channel Info:
+ I:audio::asio: ... Channel 0: OUT 0 FL (Front Left) (group: 0, type: ASIOSTFloat32LSB)
+ I:audio::asio: ... Channel 1: OUT 1 FR (Front Right) (group: 0, type: ASIOSTFloat32LSB)
+ I:audio::asio: ASIO thread entering main loop
+```
+
+
+Whenever possible, you should use the native audio output from the game, instead of going through the Spice audio backend conversion, as it will add a bit of latency.
 
 ## Volume change prevention
 
