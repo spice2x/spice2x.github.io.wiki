@@ -111,7 +111,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Otoca D'or
 
-✅ (Print-to-file supported)
+✅ (Compatible webcam required, print-to-file supported)
 
 ### Winning Eleven Arcade Championship 2012
 
