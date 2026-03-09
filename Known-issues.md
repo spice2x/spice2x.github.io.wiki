@@ -364,6 +364,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
  * If you get a camera error:
     * This game requires one compatible webcam to be connected.
     * Disable / unplug all other webcams except one on your PC, including any capture cards and VR headsets.
+    * If you don't have any compatible camera, enable `Otoca Camera Check Bypass (-otocacamhook)` option.
 
 ## Scotto
 
