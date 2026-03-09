@@ -361,7 +361,9 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Otoca Doll
 
- * If you get a camera error, disable / unplug all webcams on your PC, including any capture cards and VR headsets.
+ * If you get a camera error:
+    * This game requires one compatible webcam to be connected.
+    * Disable / unplug all other webcams except one on your PC, including any capture cards and VR headsets.
 
 ## Scotto
 
