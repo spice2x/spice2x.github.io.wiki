@@ -79,7 +79,7 @@ For SDVX, if your sub monitor display does not seem to be refreshing (instead re
 
 When using the touch screen, make sure the overlay is off (hidden). You don't need to disable the overlay feature entirely, just make sure it's not on the screen. This includes the FPS counter. The overlay can mess with touch coordinates on some configurations.
 
-## Compatible monitors
+## Compatible monitors, white screen issue
 
 IIDX will use 1280x720@60Hz by default, and SDVX, 1920x1080@60Hz.
 
