@@ -8,7 +8,7 @@
 
 If any of the conditions apply to you, don't spend a bunch of money on a touchscreen only to realize later that it doesn't work.
 
-## Important notes before we begin
+## Background
 
 This page explains how to properly set up a touch screen for TDJ and VM. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
 
