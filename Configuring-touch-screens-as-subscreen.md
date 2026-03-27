@@ -1,5 +1,3 @@
-## Compatibility notes
-
 # Before reading rest of the page, please read these warnings:
 
 > [!CAUTION]
