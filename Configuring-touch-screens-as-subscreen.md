@@ -16,7 +16,7 @@ Please note that a touch screen is not *required* to play, you can use the subsc
 
 For other touch-enabled games (RB, JB, BS...), these steps are not necessary, as touch screen is already the primary screen.
 
-This page assumes that you are running the game in full screen, NOT windowed mode.
+This page assumes that you are running the game in **full screen**, NOT windowed mode.
 
 ### Can wireless display / projection to other tablets/phones work?
 
