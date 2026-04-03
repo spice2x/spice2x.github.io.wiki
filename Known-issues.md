@@ -280,7 +280,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
     * It should be fine once you're in the game, check for touch "glow" animation that shows up in the menu. Do note that only one of these touch indicators show up in the menu, even when you're pressing with multiple fingers. This is normal.
  * When launched in windowed mode, the game must stay in borderless & fixed on top left corner of the primary monitor in order for touch emulation to work correctly. This is really only meant for debugging (with a mouse). For best experience, connect a touch screen and play in full screen mode.
  * Game crashes if it loses window focus during boot. Keep the window at the front while the game is booting.
- * Game may fail to launch in windowed mode with `CTexture::create_texture テクスチャの作成に失敗しました。` Either run in full screen mode, or try enabling compatibility mode in Windows for spice.exe (set to Windows 7).
+ * On Windows 11, game may fail to launch in windowed mode with `CTexture::create_texture テクスチャの作成に失敗しました。` Either run in full screen mode, or try enabling compatibility mode in Windows for spice.exe (set to Windows 7).
 
 ## Jubeat
 
