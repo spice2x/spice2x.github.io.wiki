@@ -183,6 +183,7 @@ When you would need to toggle flag(s) :
  * AMD GPUs may see a crash after certain battle modes, such as Arena or Single Battle (crash on top of d3d9on12 module). Not enough data to determine exact configuration that causes this issue. Workaround is to use DXVK.
     * If you're on NVIDIA GPU, simply don't use dx9on12.
  * If you see `F:GraphicUtility: Timeout AddLoadBuff` during boot, then disk I/O is timing out in the game due to slow disk read speed. Add folder exception in anti-virus and move to an SSD.
+ * DXVK may cause the subscreen to launch as a white screen if you are running on a second monitor.
 
 ### Physical touchscreen for subscreen
 
