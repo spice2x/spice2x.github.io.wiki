@@ -4,7 +4,7 @@
 > Gaming laptops with integrated GPU + dedicated GPU combinations are frequently known to have major issues when subscreens are enabled (white screen, random crashes, graphical corruptions, etc). This includes NVIDIA products.
 
 > [!WARNING]
-> Systems with non-NVIDIA GPUs (such as **Intel Arc**, **AMD GPU**) also tend to have random issues when a physical subscreen is enabled - white screen, random crashes, graphical corruptions, etc. YMMV. **Stick to NVIDIA GPUs**.
+> Systems with non-NVIDIA GPUs (such as **Intel Arc**, **AMD GPU**) also tend to have random issues when a physical subscreen is enabled - white screen, random crashes, graphical corruptions, etc. YMMV. **Stick to NVIDIA GPUs**. Third party DirectX re-implementations such as DXVK are also known to cause white screen issue.
 
 If any of the conditions apply to you, don't spend a bunch of money on a touchscreen only to realize later that it doesn't work.
 
