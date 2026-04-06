@@ -242,15 +242,6 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
  * See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Configuring-touch-screens-as-subscreen) for instructions on how to set up your touch screen.
 
-#### The following can happen if you have the wrong DLL type and you're using `-iidxtdj`:
- * Game shuts down immediately with no obvious crashes in the log
- * USB I/O Error on boot
- * Subscreen overlay is blank/transparent
- * Crash with `nvd3dumx` on the stack shortly after `CreateWindowA`
- * Game booting with 60Hz
-
-... to fix this, get the right DLL type for TDJ, or ensure your game is patched correctly to "force TDJ mode".
-
 ## Beatstream
 
  * Beatstream uses native Windows Touch APIs, but makes a lot of assumption about how often touch events are sent. If your touch screen doesn't poll enough, it'll end up with holds not working in the game (instead it will be flickering on and off). You can try using `Force Touch Emulation (-touchemuforce)` option to work around it.
