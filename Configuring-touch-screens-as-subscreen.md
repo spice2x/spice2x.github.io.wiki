@@ -1,4 +1,4 @@
-# Before reading rest of the page, please read these warnings:
+## Before reading rest of the page, please read these warnings:
 
 > [!CAUTION]
 > If any of these apply to you, displaying subscreen on a second monitor may not work properly (white screen, crashes, graphical corruption, etc)
