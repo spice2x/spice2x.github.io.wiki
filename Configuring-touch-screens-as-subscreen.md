@@ -1,10 +1,12 @@
 # Before reading rest of the page, please read these warnings:
 
 > [!CAUTION]
-> Gaming laptops with integrated GPU + dedicated GPU combinations are frequently known to have major issues when subscreens are enabled (white screen, random crashes, graphical corruptions, etc). This includes NVIDIA products.
+> If any of these apply to you, displaying subscreen on a second monitor may not work properly (white screen, crashes, graphical corruption, etc)
 
-> [!WARNING]
-> Systems with non-NVIDIA GPUs (such as **Intel Arc**, **AMD GPU**) also tend to have random issues when a physical subscreen is enabled - white screen, random crashes, graphical corruptions, etc. YMMV. **Stick to NVIDIA GPUs**. Third party DirectX re-implementations such as DXVK are also known to cause white screen issue.
+* Intel or AMD GPU will likely not work, especially with SDVX (NVIDIA is recommended)
+* PCs with Multiple GPUs (monitors connected to different GPUs)
+* Laptops with hybrid GPU (iGPU + dGPU)
+* Using DX9 re-implementations such as DXVK, DX9on12
 
 If any of the conditions apply to you, don't spend a bunch of money on a touchscreen only to realize later that it doesn't work.
 
