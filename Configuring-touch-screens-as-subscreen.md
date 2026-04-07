@@ -4,10 +4,10 @@
 > If any of these apply to you, displaying subscreen on a second monitor may not work properly (white screen, crashes, graphical corruption, etc)
 
 * Intel or AMD GPU will likely not work, especially with SDVX (NVIDIA is recommended)
-* PCs with Multiple GPUs (monitors connected to different GPUs)
-* Laptops with hybrid GPU (iGPU + dGPU)
-* Monitors connected over USB Video protocol
-* Using DX9 re-implementations such as DXVK, DX9on12
+* PCs with Multiple GPUs will only use monitors connected to the main GPU
+* Laptops with hybrid GPU will likely have white screen issue (iGPU + dGPU)
+* Monitors connected over USB Video protocol likely won't work
+* Using DX9 re-implementations such as DXVK, DX9on12 are known to be problematic
 
 If any of the conditions apply to you, don't spend a bunch of money on a touchscreen only to realize later that it doesn't work.
 
