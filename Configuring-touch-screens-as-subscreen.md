@@ -6,6 +6,7 @@
 * Intel or AMD GPU will likely not work, especially with SDVX (NVIDIA is recommended)
 * PCs with Multiple GPUs (monitors connected to different GPUs)
 * Laptops with hybrid GPU (iGPU + dGPU)
+* Monitors connected over USB / USB-C
 * Using DX9 re-implementations such as DXVK, DX9on12
 
 If any of the conditions apply to you, don't spend a bunch of money on a touchscreen only to realize later that it doesn't work.
