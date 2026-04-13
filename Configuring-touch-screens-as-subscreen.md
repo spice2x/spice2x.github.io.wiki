@@ -13,7 +13,7 @@ If any of the conditions apply to you, don't spend a bunch of money on a touchsc
 
 ## Background
 
-This page explains how to properly set up a touch screen for TDJ and VM. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
+This page explains how to properly set up a touch screen for IIDX Lightning Model (TDJ), SDVX Valkyerie Model (UFC), and Pop'n Pikapika Pop-kun model. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
 
 Please note that a touch screen is not *required* to play, you can use the subscreen overlay (Page Up button by default) and use your mouse. You can also use the SpiceCompanion app.
 
@@ -68,6 +68,8 @@ If you have issues with touches not registering properly (e.g., requiring "doubl
 
 When using `-sdvxnativetouch`, the game expects the primary monitor to be in `Portrait` and the subscreen in `Landscape`. If your primary monitor is set to `Portrait (flipped)` then your touch coordinates may be upside down. As a workaround you can flip the subscreen to `Landscape (flipped)`. Alternatively, some touch monitors have a built-in option to rotate touch coordinates. In any case, this is the game's logic, not a bug in spice.
 
+You shouldn't need this for Pop'n; file a bug if it doesn't work for you.
+
 ### Failing to boot due to too many monitors
 
 If your game fails to boot, you may need to ensure only two monitors are connected, and disconnect all other monitors, including VR headsets and capture cards.
@@ -84,7 +86,9 @@ When using the touch screen, make sure the overlay is off (hidden). You don't ne
 
 ## Compatible monitors, white screen issue
 
-IIDX will use 1280x720@60Hz by default, and SDVX, 1920x1080@60Hz.
+* IIDX: 1280x720@60Hz
+* SDVX: 1920x1080@60Hz
+* Pop'n: 1280x800@60Hz
 
 If your monitor doesn't support these resolutions, the game will fail to boot, or boot but with white windows. If your monitor is incompatible, there are options to override the resolution and refresh rate - see below.
 
@@ -100,7 +104,7 @@ You may need to tweak your GPU settings to stretch images (e.g., scaling options
 
 ### Workaround for submonitors that can't do correct resolution or refresh rate (white screen issue)
 
-As mentioned above, the game will end up with a white screen if the subscreen does not properly support 1080p@60Hz (SDVX) or 720p@60Hz (IIDX).
+As mentioned above, the game will end up with a white screen if the subscreen does not properly support the required resolution + refresh rate.
 
 If you bought a touchscreen monitor and it can't do 60Hz properly (instead can only do 70Hz, for example), you can try the new `-graphics-force-refresh-sub` option, and enter the desired refresh rate of your monitor. This will force the game to launch the subscreen display adpater in that refresh rate instead of 60Hz.
 
