@@ -90,7 +90,7 @@ When using the touch screen, make sure the overlay is off (hidden). You don't ne
 * SDVX: 1920x1080@60Hz
 * Pop'n: 1280x800@60Hz
 
-If your monitor doesn't support these resolutions, the game will fail to boot, or boot but with white windows. If your monitor is incompatible, there are options to override the resolution and refresh rate - see below.
+If your monitor doesn't support these resolutions, the game may fail to boot, or boot but with white windows. If your monitor is incompatible, there are options to override the resolution and refresh rate - see below.
 
 There are many cheap Chinese monitors that advertise to be 60Hz but actually use weird refresh rates like 53Hz, 62Hz, 75Hz, and so on, so watch out for those.
 
