@@ -39,7 +39,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### beatmania IIDX
 
-⚠️ 18 RA: partial support (game boots & is playable on most PCs, [no card reader support](https://github.com/spice2x/spice2x.github.io/issues/121))
+✅ 18 RA: card reader support [recently added](https://github.com/spice2x/spice2x.github.io/pull/642)
 
 ✅ 19 Lincle and up: well tested & supported
 
