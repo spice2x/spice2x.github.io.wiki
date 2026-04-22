@@ -83,7 +83,7 @@ Almost all DDR issues - crashes, black background video, freezing - are caused b
 
 ##### Automatic codec installation
 
-In `spice2x-25-08-17` or newer, spice will automatically register these codecs on every launch, which means you won't have to manually register them using regsvr32 anymore. You should see messages like this in the log:
+In `spice2x-25-08-17` or newer, spice will automatically register codecs in `com` directory on every launch, which means you won't have to manually register them using regsvr32 anymore. You should see messages like this in the log:
 ```
 I:ddr: looking for codecs in this directory: C:\ddr\world\modules\..\com
 I:ddr: found DLL: k-clvsd.dll, size: 882440 bytes
