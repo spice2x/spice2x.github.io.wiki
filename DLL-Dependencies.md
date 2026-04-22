@@ -96,7 +96,7 @@ If you *don't* see this, or see failures,  then you need to find the codec files
 
 ##### Manual codec registration
 
-Run a command prompt window **as administrator**, navigate to the `com` directory in the game data, and use `regsvr32` for each file:
+Run a command prompt window **as administrator**, navigate to the directory where the codecs are located (usually `com`, if not, `modules`, if not, next to `ddr.dll`) and then use `regsvr32` for each file:
 
 * `regsvr32 xactengine2_10.dll`
 * `regsvr32 k-clvsd.dll` (if the file exists)
