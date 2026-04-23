@@ -111,7 +111,7 @@
 ## SDVX
 
 ### Booth
- * sdvx1 (BOOTH) has some audio issues ([Issue #186](https://github.com/spice2x/spice2x.github.io/issues/186)) and very minor graphical glitches on Windows10/11. Try Win7, or try btools as some claim it runs this better.
+ * sdvx1 (BOOTH) has some audio issues ([Issue #186](https://github.com/spice2x/spice2x.github.io/issues/186)) and very minor graphical glitches on Windows10/11. Try WinXP or Win7 - unconfirmed.
 
 ### II
 
