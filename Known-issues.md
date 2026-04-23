@@ -126,7 +126,8 @@ W:signal: exception raised: EXCEPTION_BREAKPOINT
 I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
 ```
  * ...
-    * then you got the bad HH data from a certain site. You need to get better prop files.
+    * then you got the bad HH data from a certain site. You need to get better prop files. You can try to fix it yourself:
+    * Open `prop\avs-config.xml`, and change `<enable_console __type="bool">0</enable_console>` `0` to `1`.
  * If your game crashes when you switch regions (changing `<spec>J</spec>` to A or K), it means you have the Japanese region data and therefore missing the region graphic files.
     * You'll likely see this message: `W:BM2D: CreateLayer() 指定したレイヤーは存在しません shutter2`
 
