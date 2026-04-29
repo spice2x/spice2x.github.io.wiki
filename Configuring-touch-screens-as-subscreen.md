@@ -86,9 +86,9 @@ When using the touch screen, make sure the overlay is off (hidden). You don't ne
 
 ## Compatible monitors, white screen issue
 
-* IIDX: 1280x720@60Hz
-* SDVX: 1920x1080@60Hz
-* Pop'n: 1280x800@60Hz
+* IIDX: 1280x720@60Hz (16:9 ratio)
+* SDVX: 1920x1080@60Hz (16:9 ratio)
+* Pop'n: 1280x800@60Hz (16:10 ratio)
 
 If your monitor doesn't support these resolutions, the game may fail to boot, or boot but with white windows. If your monitor is incompatible, there are options to override the resolution and refresh rate - see below.
 
