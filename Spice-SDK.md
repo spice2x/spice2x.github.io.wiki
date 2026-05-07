@@ -48,7 +48,8 @@ spice_sdk_entry_point(
     }
 
     // after this point, you can call into the functions in "spice_sdk" function table
-    // spin up a worker thread here
+    // spin up a worker thread here and do work there
+    // you must return from this routine; otherwise the game won't boot
     return 1;
 }
 
