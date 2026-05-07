@@ -8,7 +8,7 @@ For example, you could write a DLL that communicates to your custom controller o
 
 It could also be used by DLL hooks that act as game mods. While you might not need most of the functionality that the SDK provides, you could still make use of the logging functions and skip the part where you previously had to attach AVS hooks.
 
-The goal of writing this in C was so that it could be used in C++ (which is what most DLL hooks are written in) but also you could write wrappers in other languages such as Rust.
+The goal of writing this in C was so that it could be used in C++ (which is what most DLL hooks are written in) but also you could write wrappers in other languages such as Rust and C#, though we don't plan on providing that within this project.
 
 Currently, the SDK does not implement everything the API has. They are not meant to be in sync; two surfaces will diverge.
 
