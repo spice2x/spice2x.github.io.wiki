@@ -4,7 +4,7 @@ Once initialized, you can call directly into helper routines provided by Spiceto
 
 This is meant to be an alternative to writing applications over Spice API; as the API uses JSON objects over the network (or serial), there are issues with performance, latency, and reliability.
 
-For example, you could write an I/O module for a custom controller over COM, knowing that if you call `set_button` from your DLL, it will be consumed by Spice the next time the game polls for I/O.
+For example, you could write a DLL that communicates to your custom controller over COM, knowing that if you call `set_button` from your DLL, it will be consumed by Spice the next time the game polls for I/O.
 
 It could also be used by DLL hooks that act as game mods. While you might not need most of the functionality that the SDK provides, you could still make use of the logging functions and skip the part where you previously had to attach AVS hooks.
 
