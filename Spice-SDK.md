@@ -34,6 +34,7 @@ spice_sdk_entry_point(
         return 0;
     }
 
+    // after this point, you can call into the functions in "spice" function table
     // spin up a worker thread here
     return 1;
 }
