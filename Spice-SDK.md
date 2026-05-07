@@ -6,6 +6,8 @@ This is meant to be an alternative to writing applications over Spice API; as th
 
 For example, you could write an I/O module for a custom controller over COM, knowing that if you call `set_button` from your DLL, it will be consumed by Spice the next time the game polls for I/O.
 
+It could also be used by DLL hooks that act as game mods. While you might not need most of the functionality that the SDK provides, you could still make use of the logging functions and skip the part where you previously had to attach AVS hooks.
+
 Currently, the SDK does not implement everything the API has. They are not meant to be in sync; two surfaces will diverge.
 
 ## Instructions
