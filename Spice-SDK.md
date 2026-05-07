@@ -58,7 +58,7 @@ destroy_callback(
     void
 )
 {
-    // unload
+    // signal the worker thread to stop, unload
 }
 
 ```
