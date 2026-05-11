@@ -278,11 +278,6 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
     1. Rotate desktop 90 degrees to portrait mode, using `-autoorientation` option
     1. Set resolution to 768x1360 using `-changeres` option (if that doesn't work with your monitor, try 768x1366, though it'll leave empty space at the bottom)
     1. If playing on touch screen, move task bar to the top of screen and enable auto-hide
-* The game will occasionally stutter every couple minutes due to network timeout; the recommended fix is to add the following to your HOSTS file, replacing k***** with the correct word, and then either reboot or run `ipconfig /flushdns`.
-```
-127.0.0.1 eamuse.k*****.fun
-127.0.0.1 eamuse.k*****.com
-```
 * If you see a failure to load `kws.dll`, just rename the file to something else (`kws.bak`) to prevent it from loading.
 * There is a bad dump of Knit that is commonly shared that has the game code set to `KDZ`. This is a bad dump, please don't bother with it.
 
