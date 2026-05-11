@@ -274,11 +274,10 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 * Older versions of Jubeat (Copious and below?) tend to launch at the wrong FPS (41FPS instead of 30FPS). Supposedly, running it on Windows 7 (and below) fixes this problem.
 * The game **always** launches in a window without any decorations.
 * The recommended set up is the following. This way, you can have an experience close to full screen.
-    1. Set the screen as main monitor, if you have multiple
-    1. Rotate desktop 90 degrees to portrait mode
-    1. Set resolution to 768x1360 (if that doesn't work with your monitor, try 768x1366, though it'll leave empty space at the bottom)
-    1. If playing on touch screen, move task bar to the top of screen
-    1. Set task bar to auto-hide
+    1. Set the screen as main monitor, if you have multiple, using `-mainmonitor` option
+    1. Rotate desktop 90 degrees to portrait mode, using `-autoorientation` option
+    1. Set resolution to 768x1360 using `-changeres` option (if that doesn't work with your monitor, try 768x1366, though it'll leave empty space at the bottom)
+    1. If playing on touch screen, move task bar to the top of screen and enable auto-hide
 * The game will occasionally stutter every couple minutes due to network timeout; the recommended fix is to add the following to your HOSTS file, replacing k***** with the correct word, and then either reboot or run `ipconfig /flushdns`.
 ```
 127.0.0.1 eamuse.k*****.fun
