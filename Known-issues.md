@@ -246,7 +246,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
  * RB cabinets use high-frequency polling of IR sensor grid. Which means:
     * You may see dropped inputs when holding two or more fingers! If you use two fingers to hold touch points [X1, Y1] and [X2, Y2], game cannot recognize another touch point near [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
-    * Spice will attempt to translate touch events received through raw input API to emulate the IR touch grid for the game. Unfortunately, due to how capacitive touch screens work, it may be difficult to register flicks. You may need to do more exaggerated swipe motion to compensate for it.
+    * Doing "flicks" for Just Reflec can be a challenge on capacitive touch screens (it's easier on IR grids) - there is not much that can be done for that. In later versions you can do the downward flick which is much easier to pull off.
     * You can try using `Force Touch Emulation (-touchemuforce)` option to work around touch screen issues (and make sure `Show Cursor (-c)` is off) - [Issue 100](https://github.com/spice2x/spice2x.github.io/issues/100)
  * In test menu, in touch screen test option where it shows the touch points, the lines may seem misaligned near the edges. This is actually normal and happens on the cab too for some reason.
     * It should be fine once you're in the game, check for touch "glow" animation that shows up in the menu. Do note that only one of these touch indicators show up in the menu, even when you're pressing with multiple fingers. This is normal.
