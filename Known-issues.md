@@ -143,7 +143,7 @@ I:stackwalker: 74664880 (libavs-win32): (unknown): XCd229cc000099
  * Some songs with heavy Live2D effects may result in lowered framerate.
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least Intel 9400F or better.
     * Please see [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization) for potential solutions.
-      * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, setting `loglevel` to `fatal`, and disable VBS and the hypervisor.
+      * The most impactful tweaks are: disable graphics scaling (F11 menu in overlay), ensure XMP is enabled in BIOS, and disable VBS and the hypervisor.
   * Game crashes with `W:BM2D: CreateLayer() 指定したレイヤーは存在しません touch_effect` (or instead of `touch_effect`, the name of any other game resource), and then a crash later with `EXCEPTION_ACCESS_VIOLATION`.
     * You have bad / incomplete data.
     * Either you are missing the texture file mentioned, or your DLLs are outdated (missed DLL updates) or mismatched.
