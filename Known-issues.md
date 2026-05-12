@@ -99,6 +99,7 @@
     * For instructions on setting up DirectX and codecs, follow [this page](https://github.com/spice2x/spice2x.github.io/wiki/DLL-Dependencies), especially the section specifically about DDR.
  * Game may crash if running in windowed mode & focus is taken away while the game is booting.
  * Ensure you do not have non-Latin (Unicode) path to your game folder; codecs will silently fail to register properly and cause your game to crash.
+ * Common pitfall with dance pads is failing to recognize Left+Right or Up+Down simultaneous presses. Carefully read the text at the top of Buttons tab to determine how you can fix this.
 
 ## DANCERUSH Stardom
 
