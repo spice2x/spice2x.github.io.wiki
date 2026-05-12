@@ -46,7 +46,7 @@ spice_sdk_entry_point(
     // ask spice to fill out the function table (spice_sdk v0)
     status = init(0, destroy_callback, &spice_sdk);
 
-    // always check the return status since the underlying executable might not implement the SDK
+    // always check the return status since the underlying executable might not implement the SDK version
     if (status != SPICE_SDK_STATUS_SUCCESS) {
         return 0;
     }
