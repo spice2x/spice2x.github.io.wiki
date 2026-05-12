@@ -91,6 +91,10 @@ See comments in the [header file](https://github.com/spice2x/spice2x.github.io/b
 * https://github.com/spice2x/spice2x.github.io/blob/main/src/spice2x/sdk/sample/v0/flat_c/v0_flat_c.c
 * https://github.com/spice2x/spice2x.github.io/blob/main/src/spice2x/sdk/sample/v0/flat_c/v0_flat_c.def
 
+## Limitations
+
+Currently, DLL hooks are not loaded in `spicecfg.exe`. This means we can't do things like DLL adding a new device that can be bound in the UI. This is by design (for stability reasons) but perhaps we can think of a better way to solve this.
+
 ## Contributing, suggestions
 
 Please file an issue or a pull request.
