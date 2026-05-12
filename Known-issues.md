@@ -404,6 +404,7 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
 
  * `Always Show Cursor (-s)` option force enables WinTouch hooks. This is usually **not** what you want if you're using a touch screen, so leave it off.
  * In some rare cases, the overlay may interfere with touch input. Toggle it off, or use `Disable Spice Overlay (-overlaydisable)`.
+ * Overlay widgets don't respond well to touch in most cases, requiring two taps in a row. This is due to a quirk of spice using rawinput for touch and unlikely it'll ever get fixed.
 
 # Physical NFC Card Readers
 
