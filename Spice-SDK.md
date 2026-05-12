@@ -1,6 +1,6 @@
 Spice SDK is a flat C, header-only library that can be included in your hook DLL.
 
-Once initialized, you can call directly into helper routines provided by Spicetools executable, making low-latency and high-throughput interactions possible.
+Once initialized, you can call directly into helper routines provided by Spicetools executable, making low-latency and high-throughput interactions possible. There is no network packets or JSON marshalling; it's just function pointers.
 
 This is meant to be an alternative to writing applications over Spice API; as the API uses JSON over the network (or serial), there are issues with performance, latency, and reliability.
 
