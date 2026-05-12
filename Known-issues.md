@@ -81,6 +81,7 @@
     * Check for `W:audio::wasapi: WrappedIAudioClient::IsFormatSupported failed` in the log.
     * If your DAC supports ASIO, you can try that instead following [this guide](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#exclusive-wasapi---asio-conversion).
  * In windowed mode, when the window size is changed, GITADORA seems to react poorly; this can range from game taking a long time between scene transitions, background not showing in UI, etc. Try to stick to the original resolution if possible (720p).
+ * To bind wailing for the official guitar controller, [see this issue](https://github.com/spice2x/spice2x.github.io/issues/688) and bind using Buttons tab.
 
 ### XG2 / XG3
 
