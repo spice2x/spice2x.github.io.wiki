@@ -212,6 +212,7 @@ This section only applies to TDJ mode, and not to LDJ mode.
     * In full screen, press Page Up (`Toggle Sub Screen` button) and use your mouse to click. You cannot click on the second monitor; you must use the overlay.
  * If a game mysteriously hangs & shuts down when starting certain songs, with no stack trace in the log, it's most likely a failure in NVENC trying to enable Play Record function. Try playing a song that doesn't have the record icon, or try disabling play record support on the server side, and see if it helps.
     * To fix, update GPU drivers, ensure you are not using stub files if you have NVIDIA GPU, and don't use any third party graphics hooks (d3d9.dll, etc)
+    * You can also disable recording by using `-iidxnorec` option.
  * iidx28-29 may mysteriously crash during boot when using `-iidxtdj` option on 003 DLL. As a fix, enable `Lightning Mode camera crash fix for spicetools` patch, or just use 010 DLL.
  * DXVK may cause the subscreen to launch as a white screen if you are running on a second monitor.
 
