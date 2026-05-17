@@ -12,7 +12,7 @@ Cabinet requires the following:
 
 The port number depends on your GPU so YMMV.
 
-We currently do not provide hooks to make the fullscreen experience better than the default.
+We currently do not provide hooks to make the fullscreen experience better than the cabinet default.
 
 ## Windowed
 
