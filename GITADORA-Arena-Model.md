@@ -1,5 +1,7 @@
 
-## Fullscreen:
+Currently, unless you have the exact monitor requirements, the recommended way to play is via windowed + `Arena Single Window` option.
+
+## Fullscreen
 
 Cabinet requires the following:
 
@@ -12,7 +14,7 @@ The port number depends on your GPU so YMMV.
 
 We currently do not provide hooks to make the fullscreen experience better than the default.
 
-## Windowed:
+## Windowed
 
 By default, the game will enable debug mode that lays out 4 windows on a single monitor.
 
