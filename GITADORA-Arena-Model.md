@@ -21,7 +21,7 @@ Cabinet requires the following:
 * DP port 1 -> RIGHT monitor @ 1080p portrait
 * DP port 2 -> SMALL monitor (subscreen / touch screen) @ 800x1280 portrait
 
-The port number depends on your GPU so YMMV.
+The port number depends on your GPU so you'll need to experiment.
 
 ### Windowed
 
