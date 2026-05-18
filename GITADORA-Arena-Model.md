@@ -19,6 +19,8 @@ The port number depends on your GPU so YMMV.
 
 ## Windowed
 
+You don't need a 4K monitor for this one; 1080p is enough (even smaller if you adjust the window size)
+
 ### Option A) 4 windows
 
 By default, the game will enable debug mode that lays out 4 windows on a single monitor.
