@@ -12,7 +12,7 @@ Cabinet requires the following:
 
 The port number depends on your GPU so YMMV.
 
-We currently do not provide hooks to make the fullscreen experience better than the cabinet default.
+In nightly builds with [this change](https://github.com/spice2x/spice2x.github.io/pull/696): adds a new option `GitaDora Arena Disable Subscreens` which allows you to boot with a single 4K monitor. This option will be turned on automatically if you have fewer than 4 monitors.
 
 ## Windowed
 
