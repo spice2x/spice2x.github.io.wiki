@@ -1,3 +1,7 @@
+# Getting it to boot
+
+You'll need the `Allow 192.168.x.x ip range` patch otherwise the game will fail to boot with a network error.
+
 # Graphics options
 
 ## Fullscreen
