@@ -2,10 +2,10 @@
 
 Cabinet requires the following:
 
-* HDMI -> 4K landscape
-* DP port 0 -> LEFT monitor, 1080p portrait (set as primary monitor in Windows)
-* DP port 1 -> RIGHT monitor, 1080p portrait
-* DP port 2 -> SMALL monitor (subscreen / touch screen), 800x1280 portrait
+* HDMI -> main gameplay monitor @ 4K 
+* DP port 0 -> LEFT monitor @ 1080p portrait (this is set as primary monitor in Windows)
+* DP port 1 -> RIGHT monitor @ 1080p portrait
+* DP port 2 -> SMALL monitor (subscreen / touch screen) @ 800x1280 portrait
 
 The port number depends on your GPU so YMMV.
 
