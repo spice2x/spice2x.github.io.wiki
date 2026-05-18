@@ -1,6 +1,6 @@
 ## Fullscreen
 
-### Option A) with a single 4K monitor
+### Option A) with a single 4K monitor with subscreen overlay
 
 In nightly builds with [this change](https://github.com/spice2x/spice2x.github.io/pull/696): adds a new option `GitaDora Arena Disable Subscreens` which allows you to boot with a single 4K monitor, regardless of what port the monitor is plugged in. This also enables the subscreen overlay for the touch panel. This option will be turned on automatically if you have fewer than 4 monitors.
 
@@ -19,9 +19,12 @@ The port number depends on your GPU so YMMV.
 
 ## Windowed
 
+### Option A) 4 windows
+
 By default, the game will enable debug mode that lays out 4 windows on a single monitor.
+
+### Option B) 1 window with subscreen overlay
 
 If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
 
 You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen.
-
