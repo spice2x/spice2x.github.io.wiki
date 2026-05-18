@@ -3,7 +3,7 @@
 Cabinet requires the following:
 
 * HDMI -> 4K landscape
-* DP port 0 -> LEFT monitor, 1080p portrait (primary monitor)
+* DP port 0 -> LEFT monitor, 1080p portrait (set as primary monitor in Windows)
 * DP port 1 -> RIGHT monitor, 1080p portrait
 * DP port 2 -> SMALL monitor (subscreen / touch screen), 800x1280 portrait
 
