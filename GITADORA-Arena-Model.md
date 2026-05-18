@@ -39,3 +39,5 @@ You can use scaling options in spicecfg - such as `Window Border Style` and `Win
 By default, WASAPI Exclusive @ 48kHz.
 
 Patches exist for shared mode WASAPI. Patches exist for forcing 2-channel audio.
+
+`GitaDora Two Channel Audio` option doesn't work.
