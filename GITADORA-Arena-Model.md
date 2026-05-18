@@ -1,6 +1,3 @@
-
-Currently, unless you have the exact monitor requirements, the recommended way to play is via windowed + `Arena Single Window` option.
-
 ## Fullscreen
 
 Cabinet requires the following:
