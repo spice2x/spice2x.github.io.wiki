@@ -1,6 +1,6 @@
 ## Fullscreen
 
-### With a single monitor
+### With a single 4K monitor
 
 In nightly builds with [this change](https://github.com/spice2x/spice2x.github.io/pull/696): adds a new option `GitaDora Arena Disable Subscreens` which allows you to boot with a single 4K monitor, regardless of what port the monitor is plugged in. This also enables the subscreen overlay for the touch panel. This option will be turned on automatically if you have fewer than 4 monitors.
 
