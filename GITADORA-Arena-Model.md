@@ -21,11 +21,11 @@ The port number depends on your GPU so YMMV.
 
 You don't need a 4K monitor for this one; 1080p is enough (even smaller if you adjust the window size)
 
-### Option A) 4 windows
+### Option C) 4 windows
 
 By default, the game will enable debug mode that lays out 4 windows on a single monitor.
 
-### Option B) 1 window with subscreen overlay
+### Option D) 1 window with subscreen overlay
 
 If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
 
