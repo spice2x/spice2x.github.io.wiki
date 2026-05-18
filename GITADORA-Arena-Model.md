@@ -38,6 +38,10 @@ If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice 
 You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen.
 
 
+### What doesn't work
+
+`Force Full Screen Resolution (-forceres)` doesn't work. Even if it did, the game would render things assuming 4K anyway.
+
 ## Audio
 
 By default, WASAPI Exclusive @ 48kHz.
