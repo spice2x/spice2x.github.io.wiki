@@ -1,3 +1,5 @@
+# Graphics options
+
 ## Fullscreen
 
 ### Option A) with a single 4K monitor with subscreen overlay
@@ -30,3 +32,10 @@ By default, the game will enable debug mode that lays out 4 windows on a single 
 If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
 
 You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen.
+
+
+# Audio
+
+By default, WASAPI Exclusive @ 48kHz.
+
+Patches exist for shared mode WASAPI. Patches exist for forcing 2-channel audio.
