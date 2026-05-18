@@ -1,18 +1,18 @@
-# Getting it to boot
+## Getting it to boot
 
 You'll need the `Allow 192.168.x.x ip range` patch otherwise the game will fail to boot with a network error.
 
-# Graphics options
+## Graphics options
 
-## Fullscreen
+### Fullscreen
 
-### Option A) with a single 4K monitor with subscreen overlay
+#### Option A) with a single 4K monitor with subscreen overlay
 
 In nightly builds with [this change](https://github.com/spice2x/spice2x.github.io/pull/696): adds a new option `GitaDora Arena Disable Subscreens` which allows you to boot with a single 4K monitor, regardless of what port the monitor is plugged in. This also enables the subscreen overlay for the touch panel. This option will be turned on automatically if you have fewer than 4 monitors.
 
 The monitor MUST support 4K. Any smaller than that, the game will not render properly.
 
-### Option B) with 4 monitors (AC configuration)
+#### Option B) with 4 monitors (AC configuration)
 
 Cabinet requires the following:
 
@@ -23,22 +23,22 @@ Cabinet requires the following:
 
 The port number depends on your GPU so YMMV.
 
-## Windowed
+### Windowed
 
 You don't need a 4K monitor for this one; 1080p is enough (even smaller if you adjust the window size)
 
-### Option C) 4 windows
+#### Option C) 4 windows
 
 By default, the game will enable debug mode that lays out 4 windows on a single monitor. You can click on the small subscreen window to interact with it.
 
-### Option D) 1 window with subscreen overlay
+#### Option D) 1 window with subscreen overlay
 
 If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
 
 You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen.
 
 
-# Audio
+## Audio
 
 By default, WASAPI Exclusive @ 48kHz.
 
