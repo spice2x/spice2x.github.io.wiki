@@ -23,7 +23,7 @@ You don't need a 4K monitor for this one; 1080p is enough (even smaller if you a
 
 ### Option C) 4 windows
 
-By default, the game will enable debug mode that lays out 4 windows on a single monitor.
+By default, the game will enable debug mode that lays out 4 windows on a single monitor. You can click on the small subscreen window to interact with it.
 
 ### Option D) 1 window with subscreen overlay
 
