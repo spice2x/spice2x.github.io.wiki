@@ -18,7 +18,7 @@ In nightly builds with [this change](https://github.com/spice2x/spice2x.github.i
 
 By default, the game will enable debug mode that lays out 4 windows on a single monitor.
 
-If you turn on `GITADORA Arena Single Window (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
+If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
 
 You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen.
 
