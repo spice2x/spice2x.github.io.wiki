@@ -27,6 +27,8 @@ The port number depends on your GPU so you'll need to experiment.
 
 You don't need a 4K monitor for this one; 1080p is enough (even smaller if you adjust the window size)
 
+You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen. F11 menu does work but some of the options can't be changed while the game is running as resizing tends to lock up the game.
+
 #### Option C) 4 windows
 
 By default, the game will enable debug mode that lays out 4 windows on a single monitor. You can click on the small subscreen window to interact with it.
@@ -34,9 +36,6 @@ By default, the game will enable debug mode that lays out 4 windows on a single 
 #### Option D) 1 window with subscreen overlay
 
 If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
-
-You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen.
-
 
 ### What doesn't work
 
