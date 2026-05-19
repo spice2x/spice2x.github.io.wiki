@@ -17,7 +17,7 @@ The monitor MUST support 4K. Any smaller than that, the game will not render pro
 Cabinet requires the following:
 
 * HDMI -> main gameplay monitor @ 4K 
-* DP port 0 -> LEFT monitor @ 1080p portrait (this is set as primary monitor in Windows)
+* DP port 0 -> LEFT monitor @ 1080p portrait
 * DP port 1 -> RIGHT monitor @ 1080p portrait
 * DP port 2 -> SMALL monitor (subscreen / touch screen) @ 800x1280 portrait
 
