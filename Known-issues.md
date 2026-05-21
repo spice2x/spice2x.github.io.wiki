@@ -244,6 +244,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Reflec Beat
 
+ * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697)
  * RB cabinets use high-frequency polling of IR sensor grid. Which means:
     * You may see dropped inputs when holding two or more fingers! If you use two fingers to hold touch points [X1, Y1] and [X2, Y2], game cannot recognize another touch point near [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
     * Doing "flicks" for Just Reflec can be a challenge on capacitive touch screens (it's easier on IR grids) - there is not much that can be done for that. In later versions you can do the downward flick which is much easier to pull off.
@@ -256,6 +257,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Jubeat
 
+ * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697)
 * Jubeat is unique in that it's the only OpenGL game.
 * Your GPU must support OpenGL; some old integrated GPUs have trouble with this. If your GPU doesn't support it, the game will fail to launch.
   * Older Intel HD Graphics (integrated) **will** fail to launch. You can tell if the game disappears after `CreateWindowExA hook hit` in the log.
