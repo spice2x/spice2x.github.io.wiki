@@ -23,7 +23,7 @@ If you have trouble getting your touchscreen to work, try enabling `-wintouch` w
 As mentioned in the known issues pages, there are couple quirks to keep in mind:
 * For whatever reason, touch screen test in I/O test menu doesn't properly align the touch; they come off on the edges. You can ignore it.
 * On the title screen and menus, you'll only see a "glow" animation on the first touch point (i.e., menus don't support multi-touch).
- * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697)
+ * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697). This may or may not work, depending on what graphics scaling option is in use.
 
 ### BeatStream, Nostalgia
 These cabs have 32" capacitive touch screens, although they're perfectly playable on smaller ones.
@@ -39,7 +39,7 @@ If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordin
 
 `JB Legacy Touch Targets (-jubeatlegacytouch)` option can be used to change the behavior when the gaps between buttons are touched. By default (when the legacy option is off), touching the gaps will be ignored. When the option is turned on (legacy mode is on), gaps will be divided evenly and register as a button press. For large monitors (22" and higher) leave the option off to prevent mistouches, but for smaller touch monitors (19" and lower) use the legacy option to avoid "dropped" inputs.
 
-If you have trouble getting your touchscreen to work, try enabling `-wintouch` which disables touch over raw input API and instead relies on Windows pointer window messages.
+ * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697). This may or may not work, depending on what graphics scaling option is in use.
 
 ### DANCERUSH
 
