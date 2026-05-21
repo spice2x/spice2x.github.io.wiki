@@ -250,7 +250,8 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
     * Doing "flicks" for Just Reflec can be a challenge on capacitive touch screens (it's easier on IR grids) - there is not much that can be done for that. In later versions you can do the downward flick which is much easier to pull off.
     * You can try using `-wintouch` option to work around issues with some touch screens (and make sure `Show Cursor (-c)` is off) - [Issue 100](https://github.com/spice2x/spice2x.github.io/issues/100)
  * In test menu, in touch screen test option where it shows the touch points, the lines may seem misaligned near the edges. This is actually normal and happens on the cab too for some reason.
-    * It should be fine once you're in the game, check for touch "glow" animation that shows up in the menu. Do note that only one of these touch indicators show up in the menu, even when you're pressing with multiple fingers. This is normal.
+    * You should instead look at the white circle. It should be noted that only one circle is shown even if you are touching with multiple fingers - this is just a quirk of the test menu.
+    * It should be fine once you're in the game.
  * When launched in windowed mode, the game must stay in borderless & fixed on top left corner of the primary monitor in order for touch emulation to work correctly. This is really only meant for debugging (with a mouse). For best experience, connect a touch screen and play in full screen mode.
  * Game crashes if it loses window focus during boot. Keep the window at the front while the game is booting.
  * On Windows 11, game may fail to launch in windowed mode with `CTexture::create_texture テクスチャの作成に失敗しました。` Either run in full screen mode, or try enabling compatibility mode in Windows for spice.exe (set to Windows 7).
