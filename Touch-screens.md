@@ -23,6 +23,7 @@ If you have trouble getting your touchscreen to work, try enabling `-wintouch` w
 As mentioned in the known issues pages, there are couple quirks to keep in mind:
 * For whatever reason, touch screen test in I/O test menu doesn't properly align the touch; they come off on the edges. You can ignore it.
 * On the title screen and menus, you'll only see a "glow" animation on the first touch point (i.e., menus don't support multi-touch).
+ * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697)
 
 ### BeatStream, Nostalgia
 These cabs have 32" capacitive touch screens, although they're perfectly playable on smaller ones.
@@ -33,6 +34,8 @@ The games will use Windows touch API directly, and makes some assumptions about 
 Jubeat cabs are **not** touch screens, rather 16 acrylic squares that act as buttons, hovering above a monitor.  However, spice will let you play the game with a touch screen by translating touches into button presses.
 
 Cab monitor is about 26-27 inches, and each acrylic button is 65mm x 65mm. The game is still perfectly playable on smaller screens.
+
+If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697)
 
 `JB Legacy Touch Targets (-jubeatlegacytouch)` option can be used to change the behavior when the gaps between buttons are touched. By default (when the legacy option is off), touching the gaps will be ignored. When the option is turned on (legacy mode is on), gaps will be divided evenly and register as a button press. For large monitors (22" and higher) leave the option off to prevent mistouches, but for smaller touch monitors (19" and lower) use the legacy option to avoid "dropped" inputs.
 
