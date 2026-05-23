@@ -108,5 +108,5 @@ Additional information:
   * For 32-bit DDR, you need the 32-bit codecs, and for 64-bit you need the 64-bit codecs.
   * 32-bit xactengine2_10.dll is 254KB. 64-bit version of 395KB.
 * You must do this again if you move or rename your game directory.
-* You may need to *unregister* the DLLs when you want to run older DDR versions, as incompatibility across versions may lead to a crash. (`regsvr32 /u ...`)
+* You may need to *unregister* the DLLs when you want to run older IIDX or DDR versions, as incompatibility across versions may lead to a crash. (run `regsvr32 /u ...` as admin)
 * Ensure that the path to your codecs directory do not contain any non-Latin characters (Unicode). regsvr32 may seem to succeed in this case but the codecs will fail to create registry entries.
