@@ -6,11 +6,11 @@ You'll need the `Allow 192.168.x.x ip range` patch otherwise the game will fail 
 
 ### Fullscreen
 
-#### Option A) with a single 4K monitor with subscreen overlay
+#### Option A) with a single 4K@60Hz monitor with subscreen overlay
 
 In nightly builds with [this change](https://github.com/spice2x/spice2x.github.io/pull/696): adds a new option `GitaDora Arena Disable Subscreens` which allows you to boot with a single 4K monitor, regardless of what port the monitor is plugged in. This also enables the subscreen overlay for the touch panel. This option will be turned on automatically if you have fewer than 4 monitors.
 
-The monitor MUST support 4K. Any smaller than that, the game will start with a black screen, and when it does occasionally render (alt+tab) you'll see a monitor error.
+The monitor MUST support 4K@60Hz. Any smaller than that, the game will start with a black screen, and when it does occasionally render (alt+tab) you'll see a monitor error.
 
 #### Option B) with 4 monitors (AC configuration)
 
