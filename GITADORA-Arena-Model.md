@@ -48,3 +48,11 @@ By default, WASAPI Exclusive @ 48kHz.
 Patches exist for shared mode WASAPI. Patches exist for forcing 2-channel audio.
 
 `GitaDora Two Channel Audio` option doesn't work.
+
+On a real cabinet, things are wired up like this:
+
+* Xonar AE Front port - top speakers for BGM
+* Xonar AE Rear port - center speakers for SE
+* Xonar AE Center port - center woofer (BGM, SE)
+* Xonar AE Side port - bottom speakers (BGM, SE)
+* Onboard audio green port - headphones
