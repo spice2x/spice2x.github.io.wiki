@@ -28,7 +28,7 @@ The monitor MUST support 4K@60Hz. Any smaller than that, the game will start wit
 
 Cabinet requires the following:
 
-* HDMI -> main gameplay monitor @ 4K 
+* HDMI -> main gameplay monitor @ 4K (and it *must* be 4K otherwise things will not render properly)
 * DP port 0 -> LEFT monitor @ 1080p portrait
 * DP port 1 -> RIGHT monitor @ 1080p portrait
 * DP port 2 -> SMALL monitor (subscreen / touch screen) @ 800x1280 portrait
