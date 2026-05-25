@@ -10,6 +10,10 @@ If the patch doesn't work, most likely you have a bad patch.
 
 Disable all network adapters except one that you are using. No patches for this yet.
 
+### Monitor error
+
+While you can continue past it, but it likely means you configured something incorrectly. Read graphics options below.
+
 ## Graphics options
 
 ### Fullscreen
