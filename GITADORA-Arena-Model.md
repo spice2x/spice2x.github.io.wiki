@@ -59,7 +59,7 @@ By default, WASAPI Exclusive @ 48kHz.
 
 Patches exist for `shared mode WASAPI`. Patches exist for `force 2-channel audio`. Go find them.
 
-`GitaDora Two Channel Audio` option doesn't work.
+`GitaDora Two Channel Audio` option in `spicecfg` does nothing (has zero effect whatsoever).
 
 On a real cabinet, things are wired up like this:
 
