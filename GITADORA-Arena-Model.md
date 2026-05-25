@@ -57,7 +57,7 @@ If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice 
 
 By default, WASAPI Exclusive @ 48kHz.
 
-Patches exist for shared mode WASAPI. Patches exist for forcing 2-channel audio.
+Patches exist for `shared mode WASAPI`. Patches exist for `force 2-channel audio`. Go find them.
 
 `GitaDora Two Channel Audio` option doesn't work.
 
