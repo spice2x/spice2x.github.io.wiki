@@ -60,7 +60,7 @@ Shows the primary menu, which shows a list of other overlay windows that you can
 
 Takes a screenshot. By default, files are saved to Screenshots folder next to Spice. You can change the path using `Screenshot Folder Path (-screenshotpath)`.
 
-Overlay is not captured in the image.
+Overlay is also captured in the image.
 
 ## Subscreen overlay (Page Up)
 
