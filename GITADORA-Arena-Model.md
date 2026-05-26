@@ -75,3 +75,10 @@ On a real cabinet, things are wired up like this:
 Therefore, without 2ch patches, if you only have front speakers connected, you get the BGM and no sound effects.
 
 If none of the above works for you, you should look into using ASIO via `WASAPI Exclusive to ASIO Conversion` option in spice. Try your DAC's ASIO driver first, and if that doesn't work, try FlexASIO or Voicemeeter.
+
+## Touch
+
+If touch doesn't work, this is usually caused by bad prop files in NVRAM (bad touch calibration data).
+
+Option A) delete NVRAM folder to reset calibration, or
+Option B) go to Test Menu, navigate to `I/O Check` - `Touch Panel Check` by pressing test / service buttons, and press test + service to perform calibration
