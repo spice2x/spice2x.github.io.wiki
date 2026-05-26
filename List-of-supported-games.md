@@ -37,7 +37,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ✅ GITADORA (first game in reboot) to GITADORA Galaxy Wave: all versions are well tested & should work. MIDI supported.
 
-✅ GITADORA GW Delta (arena model): should work fine in windowed mode, getting full screen requires perfectly accurate 4-monitor setup with 4K main monitor and a touch screen
+✅ GITADORA GW Delta (arena model)
 
 ### beatmania IIDX
 
