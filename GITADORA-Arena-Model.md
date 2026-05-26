@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Updates to the latest beta (pre-release) version to get support for Arena Model.
+> Update to the [latest beta (pre-release) version](https://github.com/spice2x/spice2x.github.io/releases) to get support for Arena Model.
 
 ## Getting it to boot
 
