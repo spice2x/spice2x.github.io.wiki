@@ -81,4 +81,5 @@ If none of the above works for you, you should look into using ASIO via `WASAPI 
 If touch doesn't work, this is usually caused by bad prop files in NVRAM (bad touch calibration data).
 
 Option A) delete NVRAM folder to reset calibration, or
+
 Option B) go to Test Menu, navigate to `I/O Check` - `Touch Panel Check` by pressing test / service buttons, and press test + service to perform calibration
