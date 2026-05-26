@@ -2,7 +2,7 @@
 > Update to the [latest beta (pre-release) version](https://github.com/spice2x/spice2x.github.io/releases) to get support for Arena Model.
 
 > [!CAUTION]
-> Do not reuse prop XML files from older Gitadora versions. Things will break if you do that. You will need new files.
+> Do not reuse prop XML files from older Gitadora versions. Things will break if you do that and end up with corrupt NVRAM. You will need new XML files.
 
 ## Getting it to boot
 
