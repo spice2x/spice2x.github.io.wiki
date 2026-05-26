@@ -71,4 +71,4 @@ On a real cabinet, things are wired up like this:
 
 Therefore, without 2ch patches, if you only have front speakers connects, you get the BGM and no sound effects.
 
-If none of the above works for you, you should look into using ASIO via `WASAPI Exclusive to ASIO Conversion`. Try your DAC's ASIO driver first, and if that doesn't work, try FlexASIO.
+If none of the above works for you, you should look into using ASIO via `WASAPI Exclusive to ASIO Conversion` option in spice. Try your DAC's ASIO driver first, and if that doesn't work, try FlexASIO.
