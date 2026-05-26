@@ -59,9 +59,7 @@ If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice 
 
 By default, WASAPI Exclusive @ 48kHz.
 
-Patches exist for `shared mode WASAPI`. Patches exist for `force 2-channel audio`. Go find them.
-
-`GitaDora Two Channel Audio` option in `spicecfg` does nothing (has zero effect whatsoever).
+Patches exist for `shared mode WASAPI`. Patches exist for `force 2-channel audio`. Go find them. `GitaDora Two Channel Audio` option in `spicecfg` does nothing (has zero effect whatsoever).
 
 On a real cabinet, things are wired up like this:
 
@@ -70,3 +68,7 @@ On a real cabinet, things are wired up like this:
 * Xonar AE Center port - center woofer (BGM, SE)
 * Xonar AE Side port - bottom speakers (BGM, SE)
 * Onboard audio green port - headphones
+
+Therefore, without 2ch patches, if you only have front speakers connects, you get the BGM and no sound effects.
+
+If none of the above works for you, you should look into using ASIO via `WASAPI Exclusive to ASIO Conversion`. Try your DAC's ASIO driver first, and if that doesn't work, try FlexASIO.
