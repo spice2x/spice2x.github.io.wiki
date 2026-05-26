@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Updates to the latest beta (pre-release) version to get support for Arena Model.
+
 ## Getting it to boot
 
 ### Network error
