@@ -113,10 +113,6 @@ Removed in spice2x.
 ## Camera Control (no default shortcut)
 This is for TDJ camera hook in IIDX. Adjust various knobs for your webcam (brightness, focus, exposure, pan/tilt, etc). See [this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-TDJ-Camera-Hook-and-Play-Recording) for more details.
 
-## Navigator keys (no default shortcut)
-
-These are gamepad bindings for navigating ImGui. `Activate` is a confirm (like A button on a controller) and `Cancel` is cancel (like B button on a controller). The rest are directional navigation. These are so seldomly used that they may be removed in the near future.
-
 ## Hotkeys
 
 By default, overlay keys will just work (e.g., if you bound F7 to `Toggle Card Manager`, a single press of F7 will show you the Card Manager window).
