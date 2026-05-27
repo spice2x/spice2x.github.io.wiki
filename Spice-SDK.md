@@ -96,6 +96,15 @@ See comments in the [header file](https://github.com/spice2x/spice2x.github.io/b
 
 Currently, DLL hooks are not loaded in `spicecfg.exe`. This means we can't do things like DLL adding a new device that can be bound in the UI. This is by design (for stability reasons) but perhaps we can think of a better way to solve this.
 
+## Forward / Backwards compatibility
+
+You can assume that all future versions of spice2x will implement previously published SDK functions. There may be cases where an implementation is turned into a stub (i.e., does nothing) though, so check for status codes.
+
+Do watch out for situations where a hook DLL compiled against a future version is running on a past version of spice2x. Two things may happen:
+
+1. When you call `init()`, it may fail because the underlying spice2x doesn't implement the version you are requesting. In this case, you can fall back to a lower SDK version, or fail to load the DLL.
+1. The function table you receive from `init()` may not be fully implemented; i.e., some of the function pointers may be `nullptr`.
+
 ## Contributing, suggestions
 
 Please file an issue or a pull request.
