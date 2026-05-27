@@ -119,7 +119,7 @@ Build against SDK published in the latest stable version of spice2x. Indicate to
 
 Encourage users to update to the latest stable version of spice2x.
 
-If `init()` fails, fallback gracefully to older version, or refuse to load the DLL. If `init()` succeeds but the function you need is `nullptr`, fail to load the DLL.
+If `init()` fails, fallback gracefully to older SDK version, or refuse to load the DLL. If `init()` succeeds but the function you need is `nullptr`, fail to load the DLL.
 
 ## Contributing, suggestions
 
