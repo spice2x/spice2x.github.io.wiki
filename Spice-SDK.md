@@ -110,7 +110,7 @@ When you call `init()`, it may fail because the underlying spice2x doesn't imple
 
 The function table you receive from `init()` may not be fully implemented; i.e., some of the function pointers may be `nullptr`, if the underlying spice2x does not support the minor version you were expecting.
 
-## How to address compatibility problems
+### How to address compatibility problems
 
 Build against SDK published in the latest stable version of spice2x.
 
