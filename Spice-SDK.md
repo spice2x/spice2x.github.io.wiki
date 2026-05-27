@@ -100,7 +100,10 @@ Currently, DLL hooks are not loaded in `spicecfg.exe`. This means we can't do th
 
 You can assume that all future versions of spice2x will implement previously published SDK functions. There may be cases where an implementation is turned into a stub (i.e., does nothing) though, so check for status codes.
 
-Do watch out for situations where a hook DLL compiled against a future version is running on a past version of spice2x. Two things may happen:
+Do watch out for situations where a hook DLL compiled against a future version is running on a past version of spice2x:
+
+### SDK not available
+Your `spice_sdk_entry_point` DLL export may never be called because the underlying spice2x does not implement the SDK.
 
 ### Major version not implemented
 
