@@ -112,7 +112,7 @@ The function table you receive from `init()` may not be fully implemented; i.e.,
 
 ### How to address compatibility problems
 
-Build against SDK published in the latest stable version of spice2x. Indicate which version of spice2x you tested with.
+Build against SDK published in the latest stable version of spice2x. Indicate to users which version of spice2x you tested with.
 
 Encourage users to update to the latest stable version of spice2x.
 
