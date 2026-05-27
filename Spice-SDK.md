@@ -102,8 +102,13 @@ You can assume that all future versions of spice2x will implement previously pub
 
 Do watch out for situations where a hook DLL compiled against a future version is running on a past version of spice2x. Two things may happen:
 
-1. When you call `init()`, it may fail because the underlying spice2x doesn't implement the version you are requesting. In this case, you can fall back to a lower SDK version, or fail to load the DLL.
-1. The function table you receive from `init()` may not be fully implemented; i.e., some of the function pointers may be `nullptr`.
+### Major version not implemented
+
+When you call `init()`, it may fail because the underlying spice2x doesn't implement the version you are requesting. In this case, you can fall back to a lower SDK version, or fail to load the DLL.
+
+### Minor version mismatch (struct size mismatch)
+
+The function table you receive from `init()` may not be fully implemented; i.e., some of the function pointers may be `nullptr`, if the underlying spice2x does not support the minor version you were expecting.
 
 ## Contributing, suggestions
 
