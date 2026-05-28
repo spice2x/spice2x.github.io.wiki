@@ -81,7 +81,7 @@ If none of the above works for you, you should look into using ASIO via `WASAPI 
 
 ### Erm, things used to work just fine in Galaxy Wave, but now I hear crackling in Delta, what gives?
 
-The game updated for an entirely new arcade cabinet so the audio engine changed.
+The game updated for an entirely new arcade cabinet so the audio engine changed. Workarounds that used to work will now give different results.
 
 ## Touch
 
