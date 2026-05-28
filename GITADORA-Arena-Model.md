@@ -79,6 +79,10 @@ Therefore, without 2ch patches, if you only have front speakers connected, you g
 
 If none of the above works for you, you should look into using ASIO via `WASAPI Exclusive to ASIO Conversion` option in spice. Try your DAC's ASIO driver first, and if that doesn't work, try FlexASIO or Voicemeeter.
 
+### Erm, things used to work just fine in Galaxy Wave, but now I hear crackling in Delta, what gives?
+
+The game updated for an entirely new arcade cabinet so the audio engine changed.
+
 ## Touch
 
 If touch doesn't work, this is usually caused by bad prop files in NVRAM (bad touch calibration data).
