@@ -10,8 +10,6 @@
 
 You'll need the `Allow 192.168.x.x ip range` patch otherwise the game will fail to boot with a network error. 
 
-If the patch doesn't work, most likely you have a bad patch.
-
 ### IP address error
 
 Disable all network adapters except one that you are using. No patches for this yet.
