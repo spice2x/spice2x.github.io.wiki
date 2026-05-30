@@ -73,13 +73,9 @@ On a real cabinet, things are wired up like this:
 * Xonar AE Side port - bottom speakers (BGM, SE)
 * Onboard audio green port - headphones
 
-Therefore, without 2ch patches, if you only have front speakers connected, you get the BGM and no sound effects.
+Therefore, without 2ch patches, if you only have front speakers connected, you may the BGM and no sound effects. Or your sound card (or in the case of shared WASAPI, Windows) may also attempt to downmix 7.1 to stereo. This really depends on your setup.
 
 If none of the above works for you, you should look into using ASIO via `WASAPI Exclusive to ASIO Conversion` option in spice. Try your DAC's ASIO driver first, and if that doesn't work, try FlexASIO or Voicemeeter.
-
-### Erm, things used to work just fine in Galaxy Wave, but now I hear crackling in Delta, what gives?
-
-The game updated for an entirely new arcade cabinet so the audio engine changed. Workarounds that used to work will now give different results.
 
 ## Touch
 
