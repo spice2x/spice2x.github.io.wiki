@@ -75,7 +75,10 @@ On a real cabinet, things are wired up like this:
 
 Therefore, without 2ch patches, if you only have front speakers connected, you may hear the BGM and no sound effects. Or your sound card (or in the case of shared WASAPI, Windows) may also attempt to downmix 7.1 to stereo. This really depends on your setup.
 
-If none of the above works for you, you should look into using ASIO via `WASAPI Exclusive to ASIO Conversion` option in spice. Try your DAC's ASIO driver first, and if that doesn't work, try FlexASIO or Voicemeeter.
+If none of the above works for you, you can try:
+
+* `GitaDora Arena ASIO Driver` option (nightly builds)
+* `WASAPI Exclusive to ASIO Conversion` option in spice
 
 ## Touch
 
