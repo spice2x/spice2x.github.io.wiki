@@ -352,6 +352,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
  * You need to install Kinect v1.x SDK, Kinect Developer Tools, and DirectX SDK, otherwise the game will fail to launch with DLL load error.
  * Kinect v1 hardware (Xbox 360 Kinect or Kinect for Windows, not Xbox One Kinect, not Azure Kinect) is needed for the game to be fully playable with video feed and motion sensing; however, it is not required.
+ * Game requires 4-channel audio. If you don't have that, enable `WASAPI Stereo Downmix` option.
 
 ## Winning Eleven 2012
 
