@@ -71,7 +71,7 @@ For 1 window, use the subscreen overlay to access the touch screen with your mou
 
 ## Audio
 
-By default, the game tries ASIO on Xonar, but falls back to WASAPI Exclusive @ 48kHz.
+By default, the game tries ASIO (with 7.1 channel) on Xonar driver, but falls back to WASAPI Exclusive @ 48kHz.
 
 ### How it works on the cab
 
