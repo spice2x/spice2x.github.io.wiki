@@ -58,13 +58,18 @@ You don't need a 4K monitor for this one; 1080p is enough (even smaller if you a
 
 You can use scaling options in spicecfg - such as `Window Border Style` and `Window Size` options to make the window borderless fullscreen. F11 menu does work but some of the options can't be changed while the game is running as resizing tends to lock up the game.
 
-#### Option C) windowed with 4 windows
+#### Option A) windowed with 4 windows
 
 By default, the game will enable debug mode that lays out 4 windows on a single monitor. You can click on the small subscreen window to interact with it.
 
-#### Option D) windowed with 1 window, subscreen overlay
+#### Option B) windowed with 1 window, subscreen overlay
 
-If you turn on `GitaDora Arena Disable Subscreens (-gdonewindow)` option, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
+If you set `GitaDora Arena Layout` option to 1, spice will launch only the main window. Subscreen can be accessed via the overlay. LEFT and RIGHT windows are not shown.
+
+#### Option C) windowed with 2 windows
+
+If you set `GitaDora Arena Layout` option to 2, spice will launch the main window and the subscreen window. LEFT and RIGHT windows are not shown.
+
 
 ### What doesn't work
 
