@@ -79,8 +79,6 @@ If you have a Xonar then the game will attempt to use it. If you want to use ano
 
 ### Using WASAPI
 
-Patches exist for `shared mode WASAPI`.
-
 If you don't have a 7.1 surround system, you won't hear any sound effects (drum / guitar key sounds). In this case, you should turn on `GitaDora Two Channel Audio` option which downmixes everything to stereo. Avoid using 2-channel patches if possible as they often result in buzzing noise.
 
 On a real cabinet, things are wired up like this:
@@ -97,6 +95,8 @@ If none of the above works for you, you can try:
 
 * `GitaDora Arena ASIO Driver` option (nightly builds)
 * `WASAPI Exclusive to ASIO Conversion` option in spice
+
+If you need shared WASAPI, look for patches.
 
 ## Touch
 
