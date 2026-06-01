@@ -16,7 +16,7 @@ You'll need the `Allow 192.168.x.x ip range` patch otherwise the game will fail 
 
 ### IP address error (5-1506-0000)
 
-Disable all network adapters except one that you are using. No patches for this yet.
+For now, disable all network adapters except one that you are using. A [fix](https://github.com/spice2x/spice2x.github.io/pull/724) is in the nightly builds.
 
 ### Monitor error
 
