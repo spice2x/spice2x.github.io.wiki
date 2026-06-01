@@ -16,7 +16,7 @@ You'll need the `Allow 192.168.x.x ip range` patch otherwise the game will fail 
 
 ### IP address error (5-1506-0000)
 
-You shouldn't see this anymore as of the latest data. If you still do, disable all network adapters except one that you are using.
+You shouldn't see this anymore as of the latest beta. If you still do, disable all network adapters except one that you are using.
 
 ### Monitor error
 
