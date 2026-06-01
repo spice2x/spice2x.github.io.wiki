@@ -334,11 +334,10 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Otoca Doll
 
+ * This game does not use EA cards, but instead **requires** one compatible webcam to be connected to scan QR codes on printed cards.
  * If you get a camera error:
-    * This game requires one compatible webcam to be connected.
     * Disable / unplug all other webcams except one on your PC, including any capture cards and VR headsets.
-    * If you don't have any compatible camera, enable `Otoca Camera Check Bypass (-otocacamhook)` option.
- * Attempting to print a holographic version of a card hangs the game ([Issue #154](https://github.com/spice2x/spice2x.github.io/issues/154)). Workaround: don't pick the option for holographic.
+    * If you don't have any compatible camera, enable `Otoca Camera Check Bypass (-otocacamhook)` option, but obviously, you won't be able to scan the QR code.
 
 ## Scotto
 
