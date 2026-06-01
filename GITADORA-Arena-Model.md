@@ -73,7 +73,9 @@ For 1 window, use the subscreen overlay to access the touch screen with your mou
 
 By default, the game tries ASIO on Xonar, but falls back to WASAPI Exclusive @ 48kHz.
 
-Patches exist for `shared mode WASAPI`. Patches exist for `force 2-channel audio`. Go find them. `GitaDora Two Channel Audio` option in `spicecfg` does nothing (has zero effect whatsoever).
+Patches exist for `shared mode WASAPI`.
+
+If you don't have a 7.1 surround system, you won't hear any sound effects (drum / guitar key sounds). In this case, you should turn on `GitaDora Two Channel Audio` option which downmixes everything to stereo. Avoid using 2-channel patches if possible as they often result in buzzing noise.
 
 On a real cabinet, things are wired up like this:
 
@@ -83,7 +85,7 @@ On a real cabinet, things are wired up like this:
 * Xonar AE Side port - bottom speakers (BGM, SE)
 * Onboard audio green port - headphones
 
-Therefore, without 2ch patches, if you only have front speakers connected, you may hear the BGM and no sound effects. Or your sound card (or in the case of shared WASAPI, Windows) may also attempt to downmix 7.1 to stereo. This really depends on your setup.
+Therefore, without 2ch option, if you only have front speakers connected, you may hear the BGM and no sound effects. Or your sound card (or in the case of shared WASAPI, Windows) may also attempt to downmix 7.1 to stereo. This really depends on your setup.
 
 If none of the above works for you, you can try:
 
