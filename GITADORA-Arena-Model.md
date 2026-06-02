@@ -2,7 +2,7 @@
 > Update to the [latest beta (pre-release) version](https://github.com/spice2x/spice2x.github.io/releases) to get support for Arena Model.
 
 > [!CAUTION]
-> GW Delta is a new version and not a slight upgrade over GW; it requires a whole new cabinet I/O. Do not reuse prop XML files or DLLs from older Gitadora versions. Things will break if you do that and end up with corrupt NVRAM or fail to boot.
+> GW Delta is a new version and not a slight upgrade over GW; it requires a whole new cabinet I/O. Do not reuse prop XML files or DLLs from older Gitadora versions. If you do that, game will crash, boot with missing features, or end up with corrupt NVRAM or fail to boot.
 
 ## Getting it to boot
 
