@@ -4,7 +4,7 @@
 # DO NOT USE OLD PROP XMLs FROM GALAXY WAVE!
 
 > [!CAUTION]
-> GW Delta is a new version and not a slight upgrade over GW; it requires a whole new cabinet I/O. Do not reuse prop XML files or DLLs from older Gitadora versions. If you do that, game will crash, boot with missing features, or end up with corrupt NVRAM.
+> GW Delta is a new version and not a slight upgrade over GW; it requires a whole new cabinet I/O. Do not reuse prop XML files or DLLs from older Gitadora versions. If you do that, game will crash, boot with missing features, or end up with corrupt NVRAM. You may also get banned from EA servers for sending invalid requests.
 
 ## Getting it to boot
 
