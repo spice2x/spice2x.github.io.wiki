@@ -109,6 +109,10 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 > [!NOTE] 
 > According to the VM cabinet manual, `side` out is used for lower left/right speakers, and `center` out for the woofer.
 
+## GITADORA Arena Model
+
+See [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/GITADORA-Arena-Model)
+
 # Troubleshooting
 
 ## Headphones become quieter / muted when I card in
