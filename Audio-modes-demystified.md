@@ -229,7 +229,7 @@ Some games require surround sound setup. For example, FutureTomTom wants 4 chann
 
 ## WASAPI Boost Audio Volume (-volumeboost)
 
-Exactly what it says; boosts the volume by a constant decibel value. You can use this if the game is too quiet (IIDX, SDVX tend to be fairly quiet)
+Exactly what it says; boosts the volume by a constant decibel value. You can use this if the game is too quiet (IIDX, SDVX tend to be fairly quiet). Not responsible for any hearing damage or broken speakers and headphones.
 
 ## WASAPI Exclusive Mode Resampling (-resample)
 
