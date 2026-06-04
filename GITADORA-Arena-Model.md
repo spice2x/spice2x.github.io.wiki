@@ -87,9 +87,11 @@ On a real cabinet, things are wired up like this:
 
 ### Using ASIO
 
-If you have a Xonar then the game will attempt to use it. Make sure it's in speakers mode, not headphones, and set the `Playback Configuration` to `7.1`.
+If you have a Xonar then the game will attempt to use it. Make sure it's in speakers mode, not headphones, and set the `Playback Configuration` to `7.1`, `48 kHz` and `16 bits`.
 
 If you want to use another ASIO driver, use `GitaDora Arena ASIO Driver` option. Check the log to ensure that the game didn't fail to open ASIO and silently failed over to WASAPI.
+
+If the game crashes, you might need to add a **second** audio device because the game tries to look for one.
 
 ### Using WASAPI
 
