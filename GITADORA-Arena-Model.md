@@ -93,7 +93,7 @@ If you have a Xonar then the game will attempt to use it. Make sure it's in `Spe
 
 If you want to use another ASIO driver, use `GitaDora Arena ASIO Driver` option. Check the log to ensure that the game didn't fail to open ASIO and silently failed over to WASAPI.
 
-If the game crashes, you might need to add a **second** audio device because the game tries to look for one.
+If the game crashes shortly after ASIO initialization, turn on `-gdafakerealtek` option.
 
 ### Using WASAPI
 
