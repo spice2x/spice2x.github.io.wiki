@@ -93,7 +93,7 @@ If you have a Xonar then the game will attempt to use it. Make sure it's in `Spe
 
 If you want to use another ASIO driver, use `GitaDora Arena ASIO Driver` option. Check the log to ensure that the game didn't fail to open ASIO and silently failed over to WASAPI.
 
-If the game crashes shortly after ASIO initialization, turn on `-gdafakerealtek` option.
+If the game crashes shortly after ASIO initialization, turn on `GitaDora Arena Fake Realtek Device (-gdafakerealtek)` option. The crash happens because the game is looking for a Realtek audio to output headphones; this option pretends that you have one.
 
 ### Using WASAPI
 
