@@ -93,8 +93,6 @@ If you have a Xonar then the game will attempt to use it. Make sure it's in `Spe
 
 If you want to use another ASIO driver, use `GitaDora Arena ASIO Driver` option. Check the log to ensure that the game didn't fail to open ASIO and silently failed over to WASAPI.
 
-If the game crashes shortly after ASIO initialization, turn on `GitaDora Arena Fake Realtek Device (-gdafakerealtek)` option. The crash happens because the game is looking for a Realtek audio to output headphones; this option pretends that you have one.
-
 ### Using WASAPI
 
 If you don't have a 7.1 surround system, you won't hear any sound effects (drum / guitar key sounds). In this case, you should turn on `GitaDora Two Channel Audio` option which downmixes everything to stereo. If you need to adjust the volume ratio between BGM vs. sound effects, go to the test menu and adjust volume level. Avoid using 2-channel patches if possible as they often result in buzzing noise.
