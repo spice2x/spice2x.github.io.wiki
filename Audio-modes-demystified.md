@@ -227,7 +227,7 @@ For most games, there are also patches that can be applied.
 
 Some games require surround sound setup. For example, FutureTomTom wants 4 channels, and GitaDora Arena Cabinet requires a 7.1 setup. If you turn on `-downmix` option, you can play these games with just a stereo system; spice will lie to the game engine that surround system is available, internally perform a downmix to stereo, and output to your audio device with just two channels.
 
-## WASAPI Boost Audio Volume (-volumeboost)
+## WASAPI/ASIO Boost Audio Volume (-volumeboost)
 
 Exactly what it says; boosts the volume by a constant decibel value. You can use this if the game is too quiet (IIDX, SDVX tend to be fairly quiet). Not responsible for any hearing damage or broken speakers and headphones.
 
