@@ -1,3 +1,6 @@
+
+This page explains how to properly set up a touch screen for IIDX Lightning Model (TDJ), SDVX Valkyerie Model (UFC), and Pop'n Pikapika Pop-kun model. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
+
 ## Before reading rest of the page, please read these warnings:
 
 > [!CAUTION]
@@ -12,8 +15,6 @@
 If any of the conditions apply to you, don't spend a bunch of money on a touchscreen only to realize later that it doesn't work.
 
 ## Background
-
-This page explains how to properly set up a touch screen for IIDX Lightning Model (TDJ), SDVX Valkyerie Model (UFC), and Pop'n Pikapika Pop-kun model. For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
 
 Please note that a touch screen is not *required* to play, you can use the subscreen overlay (Page Up button by default) and use your mouse. You can also use the SpiceCompanion app.
 
