@@ -50,7 +50,7 @@ Alternatively, you can try to convince the game to use your ASIO-compatible devi
 1. Click on `Pick` and choose your desired ASIO Driver.
 
 > [!WARNING]  
-> Software ASIO drivers, such as ASIO4ALL, ASIO4ALL v2, FlexASIO are **not** going to provide you with better latency in most cases. They are receiving ASIO and then converting them to WASAPI Exclusive or Shared in the back end (on your CPU). If your hardware does not natively support ASIO, avoid these software solutions, and instead try to change spice options and/or patch the game to use **WASAPI Exclusive** for best performance. These are only really needed in case where the game is incompatible with your audio device; e.g., for games that cannot be patched to output to your desired audio mode.
+> Software ASIO drivers, such as ASIO4ALL, ASIO4ALL v2, FlexASIO are **not** going to provide you with better latency in most cases. They are receiving ASIO and then converting them to WASAPI Exclusive or Shared in the back end (on your CPU). If your hardware does not natively support ASIO, avoid these software solutions, and instead try to change spice options and/or patch the game to use **WASAPI Exclusive** for best performance.
 
 # What should I use then?
 
