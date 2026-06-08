@@ -135,7 +135,7 @@ All versions of Popn use DirectSound.
 
 Uses Exclusive WASAPI.
 
-# Spice audio hook for WASAPI
+# Spice audio hooks
 
 ## Low latency audio mode for DSound and Shared Mode WASAPI
 
