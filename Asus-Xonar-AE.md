@@ -90,7 +90,7 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 
 ### Option 2) Standard PC setup with headphones
 
-1. Enable `ASIO 2 Channels Mode` patch for the game. If you can't find it, use Option 1 instead.
+1. Enable `SDVX ASIO Two Channel Audio (-sdvxasio2ch)` option.
 1. Put Sonic Studio into Headphones mode.
 1. Right click on Sonic Studio, and click on `Open ASIO`. Set `Bit-Depth` to **24** bits. [Issue 122](https://github.com/spice2x/spice2x.github.io/issues/122).
 1. Plug in headphones to `Headphones`.
