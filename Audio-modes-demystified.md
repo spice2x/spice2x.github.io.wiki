@@ -131,10 +131,12 @@ For info about [Arena Model, see this page](https://github.com/spice2x/spice2x.g
 
 ## Popn
 
-All versions of Popn use DirectSound.
+All versions of Popn before High Cheers use DirectSound.
 
 * See Hypersonik DLL hook (linked below) to output audio via exclusive WASAPI to reduce latency.
 * Alternatively, use `-lowlatencysharedaudio`.
+
+For High Cheers, the game uses WASAPI Exclusive.
 
 ## FutureTomTom
 
