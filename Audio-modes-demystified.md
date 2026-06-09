@@ -127,6 +127,8 @@ You'll most likely want to apply the 2 channel audio patch by setting `-2ch` opt
 
 For GITADORA, there are no patches to make things shared WASAPI - except Arena Model versions (Delta).
 
+For info about [Arena Model, see this page](https://github.com/spice2x/spice2x.github.io/wiki/GITADORA-Arena-Model) as things have completely changed.
+
 ## Popn
 
 All versions of Popn use DirectSound.
