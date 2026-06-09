@@ -111,7 +111,7 @@ Uses exclusive WASAPI. Patches exist to use shared mode WASAPI.
 ### SDVX EG/Nabla
  * The game will look for ASIO device first (use `SDVX ASIO Driver (-sdvxasio)` to override device).
     * It requires 8 channels, 44.1kHz and 24-bit depth.
-    * If you only have 2 audio channels for ASIO, enable `-sdvxasio2ch` option to force the game to use 2 channels instead of 8.
+    * If you only have 2 audio channels for ASIO, enable `-sdvxasio2ch` option.
     * If bit-depth is 16 bit, you can garbled audio.
  * If ASIO initialization fails, it automatically switches over to exclusive WASAPI
     * You'll see `M:BMSoundLib: Failed to Open Asio device.` in the log if this happens
