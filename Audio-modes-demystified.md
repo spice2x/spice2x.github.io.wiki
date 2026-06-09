@@ -140,7 +140,7 @@ For High Cheers, the game uses WASAPI Exclusive.
 
 ## FutureTomTom
 
-Uses Exclusive WASAPI.
+Uses Exclusive WASAPI @ 4 channels. Use WASAPI downmix option to reduce to 2 channels as needed.
 
 # Spice audio hooks
 
