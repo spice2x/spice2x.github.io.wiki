@@ -108,7 +108,7 @@ Uses DirectSound.
 ### SDVX VW
 Uses exclusive WASAPI. Patches exist to use shared mode WASAPI.
 
-### SDVX EG
+### SDVX EG/Nabla
  * The game will look for ASIO device first (use `SDVX ASIO Driver (-sdvxasio)` to override device). It seems to require 8 channels, 44.1kHz and 24-bit depth.
     * If you only have 2 audio channels for ASIO, initialization fails. Enable `-sdvxasio2ch` option to force the game to use 2 channels instead of 8.
     * If bit-depth is 16 bit, you can garbled audio.
