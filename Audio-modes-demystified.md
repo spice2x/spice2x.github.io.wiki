@@ -188,9 +188,12 @@ Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL),
 
 ## Backend conversion
 
-### Exclusive WASAPI -> Shared WASAPI (WASAPI Force Shared Mode & Auto-Resample / -wasapishared)
+### Exclusive WASAPI -> Shared WASAPI (-wasapishared)
 
 Converts exclusive mode to shared mode.
+
+1. Ensure the game is outputting to exclusive WASAPI
+1. Enable `WASAPI Force Shared Mode & Auto-Resample (-wasapishared`) option
 
 It's the same idea as shared WASAPI patches, except that this will result in more compatible streams;
 
