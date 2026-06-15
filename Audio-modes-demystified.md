@@ -188,12 +188,19 @@ Basically, it's the same as running [REAL](https://github.com/miniant-git/REAL),
 
 ## Backend conversion
 
-Spice has an audio hook that can accept **WASAPI exclusive mode** as input, and output as ASIO.
+### Exclusive WASAPI -> Shared WASAPI (WASAPI Force Shared Mode & Auto-Resample / -wasapishared)
 
-> [!IMPORTANT]
-> Backend conversion should only be used as last resort.
+Converts exclusive mode to shared mode.
+
+It's the same idea as shared WASAPI patches, except that this will result in more compatible streams;
+
+* scratch buffer is used to prevent buffer overrun/underrun issues (reduced crackling noise)
+* instructs the OS to automatically perform sample rate / channel conversion (no need to change sample rate before booting up the game)
 
 ### Exclusive WASAPI -> ASIO conversion (-asioconvert)
+
+> [!IMPORTANT]
+> ASIO conversion should only be used as last resort.
 
 Configuring Spice to convert Exclusive WASAPI to ASIO backend, use the following:
 
