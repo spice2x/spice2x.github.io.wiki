@@ -8,10 +8,6 @@
 
 ## Getting it to boot
 
-### Backup Data Error
-
-Press the key bound to Test button and navigate through the menu to address issues. If you can't read Japanese, use a translator app on your phone.
-
 ### Network error (5-2000-0000)
 
 You'll need the `Allow 192.168.x.x ip range` patch otherwise the game will fail to boot with a network error. 
