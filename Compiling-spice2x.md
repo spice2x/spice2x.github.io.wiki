@@ -22,9 +22,9 @@ If you're on Windows, WSL with Ubuntu should also work in theory.
 
 Not supported; specifically, MSVC on Windows is not supported due to incompatibility and cost of maintenance. We do occasionally accept PRs that fix compilations in such environments, but don't expect every release to build in unsupported environments.
 
-### Compiling for WinXP
+### Compiling WinXP variants
 
-WinXP uses an [entirely separate toolchain](https://github.com/mon/llvm-mingw-xp). It runs as part of the main build script.
+WinXP variants use an [entirely separate toolchain](https://github.com/mon/llvm-mingw-xp). It runs as part of the main build script.
 
 ## Help! spice2x suddenly stopped compiling!
 
