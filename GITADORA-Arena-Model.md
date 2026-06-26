@@ -45,7 +45,7 @@ If the requirements are not met, the game will show monitor error on boot, but y
 
 #### What **DOESN'T** work in full screen
 
-Unfortunately, you cannot have one main monitor + second touch screen for the subscreen. The main screen needs to be adapter 0, and the subscreen to be adapter 3 (the last one), and it requires a lot more hacks in DirectX layer to fake a display adapter to fill the gaps.
+Unfortunately, at this time, you cannot have one main monitor + second touch screen for the subscreen. The main screen needs to be adapter 0, and the subscreen to be adapter 3 (the last one), and it requires a lot more hacks in DirectX layer to fake a display adapter to fill the gaps.
 
 ### Windowed
 
