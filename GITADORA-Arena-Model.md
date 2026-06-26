@@ -43,6 +43,10 @@ The port number depends on your GPU so you'll need to experiment.
 
 If the requirements are not met, the game will show monitor error on boot, but you can continue past it. You can probably plug in dummy DP cables for the monitors you don't have?
 
+#### What **DOESN'T** work in full screen
+
+Unfortunately, you cannot have one main monitor + second touch screen for the subscreen. The main screen needs to be adapter 0, and the subscreen to be adapter 3 (the last one), and it requires a lot more hacks in DirectX layer to fake a display adapter to fill the gaps.
+
 ### Windowed
 
 You don't need a 4K monitor for this one; 1080p is enough (even smaller if you adjust the window size)
