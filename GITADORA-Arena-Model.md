@@ -26,7 +26,7 @@ While you can continue past it, but it likely means you configured something inc
 
 #### Option A) fullscreen with a single 4K@60Hz monitor with subscreen overlay
 
-In the latest beta builds: adds a new option `GitaDora Arena Disable Subscreens` which allows you to boot with a single 4K monitor, regardless of what port the monitor is plugged in. This also enables the subscreen overlay for the touch panel. This option will be turned on automatically if you have fewer than 4 monitors.
+This should work by default; spice will scan for number of monitors connected to the PC, and if you don't have four monitors, it will default to this mode.
 
 The monitor MUST support 4K@60Hz. Any smaller than that, the game will start with a black screen, and when it does occasionally render (alt+tab) you'll see a monitor error.
 
