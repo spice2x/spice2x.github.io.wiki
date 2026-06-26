@@ -32,7 +32,7 @@ The monitor MUST support 4K@60Hz. Any smaller than that, the game will start wit
 
 #### Option B) fullscreen with 4 monitors (AC configuration)
 
-Cabinet requires the following:
+Requires the following, which is the same as what an arcade cab uses:
 
 * HDMI -> main gameplay monitor @ 4K (and it *must* be 4K otherwise things will not render properly)
 * DP port 0 -> LEFT monitor @ 1080p portrait
