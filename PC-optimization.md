@@ -162,12 +162,12 @@ difference between LDJ and TDJ.
 * If running UFC (Valk) mode on multiple monitors result in low frame rate, see the [section on Multiple Monitors](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#multiple-monitors)
 
 ### SDVX Live2D frame drops
-* Live2D workload is almost entirely CPU bound; make sure you have a good enough CPU.
 * Try disabling `Image Resize` feature (press F11 and uncheck `Enable` under `Image Resize`) if it is enabled.
 * It's often solved by turning on XMP in BIOS, if it isn't on already.
 * Turning off VBS helps a lot as well, just make sure it's *actually* disabled and not just setting some registry keys someone on reddit told you to do. (open Task Manager and look for `Secure System`)
 * One user has reported that shared mode WASAPI patch may also cause FPS drops with heavy Live2D, and was able to resolve by enabling low latency audio setting in spice. It may be worthwhile to try other audio devices (e.g., see if exclusive WASAPI helps).
 * One user with AMD GPU reported that enabling `Disable subscreen` patch solved the performance issue, though you would completely lose the subscreen functionality this way.
+* If none of this helps, use `Disable Live2D` option to skip drawing them entirely.
 
 ## Nostalgia
 * Strongly recommended that you try `Low Latency Shared Audio` option for lower audio latency.
