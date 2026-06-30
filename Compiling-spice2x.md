@@ -4,7 +4,7 @@ Use Docker scripts included with source (`build_docker.sh` / `build_docker.bat`)
 
 If you notice that the Docker method stopped compiling, please file a bug. Occasionally the images on Docker repository get updated and break the build.
 
-If you fork the repo, you will also inherit Github Actions configuration that will run the Docker build scripts as part of CI.
+If you fork the repo, you will also inherit Github Actions configuration that will run the Docker build scripts as part of CI. You can also manually invoke a build by running `Draft Release` action.
 
 ### Arch
 
