@@ -1,10 +1,11 @@
-> [!IMPORTANT]
-> Update to the [latest beta (pre-release) version](https://github.com/spice2x/spice2x.github.io/releases) to get support for Arena Model.
-
 # DO NOT USE OLD PROP XMLs FROM GALAXY WAVE!
 
 > [!CAUTION]
 > GW Delta is a new version and not a slight upgrade over GW; it requires a whole new cabinet I/O. Do not reuse prop XML files or DLLs from older Gitadora versions. If you do that, game will crash, boot with missing features, or end up with corrupt NVRAM. You may also get banned from EA servers for sending invalid requests.
+
+# DO NOT USE OLD PROP XMLs FROM GALAXY WAVE!
+# DO NOT USE OLD PROP XMLs FROM GALAXY WAVE!
+# DO NOT USE OLD PROP XMLs FROM GALAXY WAVE!
 
 ## Getting it to boot
 
