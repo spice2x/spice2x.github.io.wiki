@@ -8,6 +8,10 @@ Starting with IIDX28, TDJ cabinets can record your plays and upload videos to th
 * Requires NVENC compatible NVIDIA GPU and driver.
     * It is not clearly known what GPU is supported. Cabs use `GTX 1650` (not Super), so 1650 and above should work. For older cards, YMMV. For mobile (laptop) versions, YMMV as well, some 1650 **mobile** GPUs can't seem capture video.
 
+## For AMD GPUs
+
+See https://github.com/OffbeatDX/nvencoder-amf
+
 ## How to use
 Start the game and go into song select. Bring up the subscreen, and click on the Videos icon. Go through the menu, agree to Terms & Services, and enable the feature.
 
