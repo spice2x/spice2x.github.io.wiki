@@ -266,7 +266,6 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ### Touch issues
 
- * While the game always launches in borderless windowed mode, you **MUST** change the resolution to fit the game on your monitor. See below in the graphics section on how to do that.
  * It is strongly recommend that you stick to a 16:9 monitor.
  * If your touchscreen is not 16:9, then the game will not fit perfectly, and touch coordinates will be off. You **MUST ENSURE** to turn on `-wintouch` option to fix this. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697).
     * Because you disabled raw input, you're now using Windows touch API, it may end up being less responsive, prone to double-taps being ignored, and swipes delayed. You should look up online how to disable those.
