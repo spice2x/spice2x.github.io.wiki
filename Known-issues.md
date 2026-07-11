@@ -243,7 +243,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 
 ## Reflec Beat
 
- * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697). This may or may not work, depending on what graphics scaling option is in use.
+ * If your touchscreen is not 16:9, turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697). This may or may not work, depending on what graphics scaling option is in use. There is **no** way for a game on Windows to figure out if you set your GPU to stretch or maintain aspect ratio, so we can't magically fix up your coordinates.
  * RB cabinets use high-frequency polling of IR sensor grid. Which means:
     * You may see dropped inputs when holding two or more fingers! If you use two fingers to hold touch points [X1, Y1] and [X2, Y2], game cannot recognize another touch point near [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
     * You can try using `-wintouch` option to work around issues with some touch screens (and make sure `Show Cursor (-c)` is off) - [Issue 100](https://github.com/spice2x/spice2x.github.io/issues/100)
