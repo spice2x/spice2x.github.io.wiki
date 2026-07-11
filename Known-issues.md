@@ -260,7 +260,7 @@ If running TDJ in windowed mode with subscreen in a separate window (`-w` on, `-
 ### Touch issues
 
  * While the game always launches in borderless windowed mode, you **MUST** change the resolution to fit the game on your monitor. See below in the graphics section on how to do that.
- * If your touchscreen is not 16:9, then the game will not fit perfectly. You **must** turn on `-wintouch` option to fix touch coordinates not matching up with the screen. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697).
+ * If your touchscreen is not 16:9, then the game will not fit perfectly, and touch coordinates will be off. You **MUST ENSURE** to turn on `-wintouch` option to fix this. [Issue 697](https://github.com/spice2x/spice2x.github.io/issues/697).
 
 ### Graphics issues
 * Jubeat is unique in that it's the only OpenGL game.
