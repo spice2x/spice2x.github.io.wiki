@@ -63,10 +63,6 @@
     * Some multi-monitor games will fail to display more than one window.
     * For most touch screen games, game will launch as borderless window. Touch coordinates may not be aligned if resized or moved.
     * Games may launch in incorrect refresh rate.
- * When in windowed mode, resizing the window also resizes the overlay, which may cause it to be difficult to use.
-   * As a workaround, use ctrl+mouse wheel to use the zoom function of ImGUI.
-   * Additionally, there is also no linear filtering that can be enabled in windowed mode.
-   * You can also try applying `Window Forced Render Scaling (-windowscale)` option which causes games to render at the window's resolution. This may or may not have good results, depending on the game.
  * DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU.
    * Generally, NVIDIA handles games in DX9 mode fairly well, while AMD suffers from lower framerate, and other GPUs like Intel may flat out not support DX9. With 9on12 enabled, NVIDIA might actually perform slightly worse, while AMD will tend to be better than DX9.
    * 9on12 can also cause games to hang or crash - e.g., SDVX VW, IIDX32+, etc
