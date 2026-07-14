@@ -96,7 +96,7 @@ If you have a Xonar then the game will attempt to use it. Make sure it's in `Spe
 
 If you want to use another ASIO driver, use `GitaDora Arena ASIO Driver` option. Check the log to ensure that the game didn't fail to open ASIO and silently failed over to WASAPI.
 
-If you only have stereo channels (2 channels), try using the `-2ch` option. This routes the center (mono) channel to your front speakers.
+If you only have stereo channels (2 channels), try using the `-2ch` option. This routes the center (mono) channel to your front speakers so you can hear keysounds.
 
 ### Using WASAPI
 
