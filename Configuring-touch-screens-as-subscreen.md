@@ -67,10 +67,6 @@ If you have issues with touches not registering properly (e.g., requiring "doubl
   * As a side effect, mouse support will be disabled; i.e., clicking with your mouse will no longer register as touches.
   * Not all monitors need this, but turning it on is safe for all monitors.
 
-### Failing to boot due to too many monitors
-
-If your game fails to boot, you may need to ensure only two monitors are connected, and disconnect all other monitors, including VR headsets and capture cards.
-
 ### Refresh rate issues
 
 Assuming you have a 120Hz monitor as the primary monitor and 60Hz monitor as the sub screen, if you forcibly enable V-Sync, the game may incorrectly launch at 60Hz on both screens. To fix this, make sure to use default V-Sync settings. For example, in NVIDIA Control Panel, you want to set V-Sync settings to `Use the 3D application setting`. You also need to ensure that FreeSync and G-Sync are **OFF**.
