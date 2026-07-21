@@ -48,6 +48,8 @@ It's helpful to understand that Windows doesn't know if your second display has 
 
 ## Step by step instructions
 
+### For full screen
+
 1. Connect your touch screen (usually, HDMI for display, USB for touch input, and power)
 1. Make sure it can display things, and touching on the screen results in input. Confirm by dragging around on the Windows desktop. You probably see the selection lasso on the touch screen, right underneath your fingers.
 1. In Windows display settings, ensure that your main monitor is set to primary - **not** the touch screen.
@@ -56,6 +58,10 @@ It's helpful to understand that Windows doesn't know if your second display has 
 1. Next to `Configure your pen and touch displays`, click on `Setup` (this is the first button available).
 1. Follow instructions on the screen. "Lie" so that Windows thinks the primary screen is a touch screen.
 1. To confirm that things were set up correctly, try touching again. The selection lasso should now appear on your primary screen.
+
+### For windowed mode
+
+Do the same as above, but don't "lie" this time, let Windows know that your touch screen is where the touches must be routed.
 
 ## Troubleshooting
 
