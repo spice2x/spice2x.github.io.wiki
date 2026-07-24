@@ -13,7 +13,7 @@ While RB cabs technically use a 27" monitor, the visible gameplay area is only a
 RB requires you to do upward flick motions, which often fails to register when playing with capacitive touch screens. The game engine expects a long & quick swipe motion, which is possible on IR grids with high poll rate, but more difficult to detect on capacitive screens. You don't need to flick straight upwards, you can do a side swipe (slightly angled toward opponent) or a complete downward swipe, which is easier on your fingers.
 
 If you have issues with touch, try the following:
- * enable `RB Touch Debug Overlay (-rbtouchdebug)` option and see if the touches line up with your finger
+ * enable `RB Touch Debug Overlay (-rbtouchdebug)` option and see if red lines line up with your finger - these simulate the IR grid
  * If not, try changing `Raw Input Touch Fix Aspect Ratio (-rawtouchaspect)` especially if your screen is not 16:9
  * As last resort, turn on `Touch Compatibility Mode (Disable Raw Input Touch (-wintouch)` option. While Wintouch is less responsive than RawInput touch, it does provide better compatibility with more touchscreen devices.
 
