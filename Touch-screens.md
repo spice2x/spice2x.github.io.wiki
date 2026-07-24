@@ -10,6 +10,8 @@ This page is about physical touchscreen monitors connected over HDMI/DisplayPort
 
 While RB cabs technically use a 27" monitor, the visible gameplay area is only about 21 inches (54cm diagonal). If your monitor is larger than 21", you can use the combination of `Screen Resize` feature and `RB Scale Touch Input (-rbscaletouch)` to match the cab dimensions. Do note that the screen resolution varies depending on the version (Reflesia is 768x1280, Volzza 2 is 1080p) so you may need to use `Screen Resize Config Path (-resizecfgpath)` to store version-specific scaling options.
 
+RB cabinets use high-frequency polling of IR sensor grid, which means you may see dropped inputs when holding two or more fingers! If you use two fingers to hold touch points [X1, Y1] and [X2, Y2], game cannot recognize another touch point near [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
+
 RB requires you to do upward flick motions, which often fails to register when playing with capacitive touch screens. The game engine expects a long & quick swipe motion, which is possible on IR grids with high poll rate, but more difficult to detect on capacitive screens. You don't need to flick straight upwards, you can do a side swipe (slightly angled toward opponent) or a complete downward swipe, which is easier on your fingers.
 
 If you have issues with touch, try the following:
@@ -18,8 +20,6 @@ If you have issues with touch, try the following:
  * As last resort, turn on `Touch Compatibility Mode (Disable Raw Input Touch (-wintouch)` option. While Wintouch is less responsive than RawInput touch, it does provide better compatibility with more touchscreen devices.
 
 If you're using a touch screen to play, it must be set as the primary monitor.
-
-RB cabinets use high-frequency polling of IR sensor grid, which means you may see dropped inputs when holding two or more fingers! If you use two fingers to hold touch points [X1, Y1] and [X2, Y2], game cannot recognize another touch point near [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
 
 In test menu, in touch screen test option where it shows the touch points, the lines may seem misaligned near the edges. This is actually normal and happens on the cab too; this should not affect in-game detection logic. Instead, try `-rbtouchdebug`.
 
