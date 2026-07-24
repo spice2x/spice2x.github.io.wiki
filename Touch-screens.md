@@ -81,7 +81,7 @@ If you have new data point, please file a doc bug.
 
 Note: early S2240T models (2014-2015) seem to have a hardware bug where recent touches get "replayed" if there are many rapid touches in a row, which can be a major issue for Jubeat.
 
-S2240T devices also have a compatibility issue with USB Selective Suspend feature in Windows; sometimes, the touch screen can stop responding (USB device disappears from Windows and comes back couple minutes later). Disable USB Selective Suspend for `VID_2149&PID_2122&MI_00` and `VID_2149&PID_2122&MI_01` to work around this.
+S2240T devices also have a compatibility issue with USB Selective Suspend feature in Windows; sometimes, the touch screen randomly stop responding (USB device disappears from Windows and comes back couple minutes later). Disable USB Selective Suspend for `VID_2149&PID_2122&MI_00` and `VID_2149&PID_2122&MI_01` to work around this.
 
 ### Dell S2340T (S2340Tt)
 
