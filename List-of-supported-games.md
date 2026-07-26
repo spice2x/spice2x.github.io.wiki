@@ -45,6 +45,11 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ✅ 19 Lincle and up: well tested & supported
 
+# THIS IS NOT THE FAQ PAGE
+
+> [!IMPORTANT]
+> This is just a list of support status for games (in our *nightly builds*) to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and error messages.
+
 ### Jubeat
 
 ✅ Knit and up (Touchscreen supported for buttons)
@@ -128,6 +133,11 @@ We regularly perform tests to ensure all of these games have accurate status bel
 ### Silent Scope: Bone Eater
 
 ❌ [Doesn't work](https://github.com/spice2x/spice2x.github.io/issues/114)
+
+# THIS IS NOT THE FAQ PAGE
+
+> [!IMPORTANT]
+> This is just a list of support status for games (in our *nightly builds*) to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and error messages.
 
 ### Charge Machine
 
