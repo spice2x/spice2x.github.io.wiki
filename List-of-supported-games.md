@@ -33,7 +33,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### GITADORA
 
-⚠️ GFDM XG2, XG3: barely playable; has some stability / graphical issues on modern OS. I/O is fully implemented except no side wail with button. MIDI supported.
+⚠️ GFDM XG2, XG3: barely playable; has some stability / graphical issues on modern OS. I/O is fully implemented except no side wail with button. Try `LargeAddressAware` variant of spice for better experience. MIDI supported.
 
 ✅ GITADORA (first game in reboot) to GITADORA Galaxy Wave: all versions are well tested & should work. MIDI supported.
 
