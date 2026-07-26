@@ -89,7 +89,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Sound Voltex
 
-⚠️ 1 (BOOTH) - playable, but [audio](https://github.com/spice2x/spice2x.github.io/issues/186) and potentially graphical issues on Windows 7+ Use `LargeAddressAware` variant to fix audio issues.
+⚠️ 1 (BOOTH) - playable, but [audio](https://github.com/spice2x/spice2x.github.io/issues/186) and potentially graphical issues on Windows 7+. Use `LargeAddressAware` variant to fix audio issues.
 
 ✅ 2 (Infinite Infection) and above - well tested. Print-to-file supported.
 
