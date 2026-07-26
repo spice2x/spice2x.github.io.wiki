@@ -1,4 +1,15 @@
 # THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
+# THIS IS NOT THE FAQ PAGE
 
 > [!IMPORTANT]
 > This is just a list of support status for games (in our *nightly builds*) to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and error messages.
@@ -44,11 +55,6 @@ We regularly perform tests to ensure all of these games have accurate status bel
 ✅ 18 RA: card reader support [recently added](https://github.com/spice2x/spice2x.github.io/pull/642)
 
 ✅ 19 Lincle and up: well tested & supported
-
-# THIS IS NOT THE FAQ PAGE
-
-> [!IMPORTANT]
-> This is just a list of support status for games (in our *nightly builds*) to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and error messages.
 
 ### Jubeat
 
@@ -134,11 +140,6 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ❌ [Doesn't work](https://github.com/spice2x/spice2x.github.io/issues/114)
 
-# THIS IS NOT THE FAQ PAGE
-
-> [!IMPORTANT]
-> This is just a list of support status for games (in our *nightly builds*) to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and error messages.
-
 ### Charge Machine
 
 ✅
@@ -166,8 +167,3 @@ We regularly perform tests to ensure all of these games have accurate status bel
 ### Polaris Chord
 
 ⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page.
-
-# THIS IS NOT THE FAQ PAGE
-
-> [!IMPORTANT]
-> This is just a list of support status for games to see if your game will run at all. Read the [Known Issues | FAQ](https://github.com/spice2x/spice2x.github.io/wiki/Known-issues) page for troubleshooting crashes, problems, and error messages.
