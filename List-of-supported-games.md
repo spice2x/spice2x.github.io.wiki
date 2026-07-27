@@ -115,7 +115,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Otoca D'or
 
-✅ Compatible webcam required - many cheap webcams will work. Print-to-file supported.
+✅ Compatible webcam required for saving progress. Print-to-file supported.
 
 ### Winning Eleven Arcade Championship 2012
 
