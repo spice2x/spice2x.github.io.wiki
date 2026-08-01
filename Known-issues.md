@@ -285,6 +285,9 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 * If you see a failure to load `kws.dll`, just rename the file to something else (`kws.bak`) to prevent it from loading.
 * There is a bad dump of Knit that is commonly shared that has the game code set to `KDZ`. This is a bad dump, please don't bother with it.
 
+### T44
+* In `2020020180` data, markers are invisible. Enter the hamburger menu and exit to fix this. Seems to be a bug in the game.
+
 ## Pop'n Music
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
  * pop'n may appear to hang immediately after launching (either stuck on black screen, or "not responding" popup from Windows). This may be caused by slow disk I/O when the game tries to access NVRAM. Try waiting a few minutes and see if the game eventually boots. To speed this up, move to an SSD, and add an exception to any anti-virus scanners.
