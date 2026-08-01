@@ -286,7 +286,7 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 * There is a bad dump of Knit that is commonly shared that has the game code set to `KDZ`. This is a bad dump, please don't bother with it.
 
 ### T44
-* In `2020020180` data, markers are invisible. Enter the hamburger menu and exit to fix this. Seems to be a bug in the game.
+* In `2020020180` data, markers are invisible. Enter the hamburger menu and exit to fix this (bottom left button in song select). Seems to be a bug in the game.
 
 ## Pop'n Music
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
