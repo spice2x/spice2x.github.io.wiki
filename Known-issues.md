@@ -286,7 +286,7 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 * There is a bad dump of Knit that is commonly shared that has the game code set to `KDZ`. This is a bad dump, please don't bother with it.
 
 ### T44
-* This game is a proper DX9 game, and it'll try to launch at 1080x1920 by default. Rotate your monitor to fit this, or run in windowed mode.
+* This game is a proper DX9 game, and it'll try to launch at 1080x1920 in fullscreen by default. Rotate your monitor to fit this, or run in windowed mode.
 * In `2020020180` data, markers are invisible. Enter the hamburger menu and exit to fix this (bottom left button in song select). Seems to be a bug in the game.
 * Touch debug overlay is not implemented.
 
