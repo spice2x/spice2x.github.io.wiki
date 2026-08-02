@@ -288,9 +288,8 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 ### T44
 * This game is a proper DX9 game, and it'll try to launch at 1080x1920 in fullscreen by default. Rotate your monitor to fit this, or run in windowed mode.
     * If the game tabs out when you mouse click or touch, or if the screen is frozen, it means the game failed to launch in full screen.
-* In `2020020180` data, markers are invisible. Enter the hamburger menu and exit to fix this (bottom left button in song select). Seems to be a bug in the game.
+* In `2020020180` data, markers are invisible by default for some reason. Enter the hamburger menu and exit to fix this (bottom left button in song select).
 * Touch debug overlay is not implemented.
-
 
 ## Pop'n Music
  * pop'n 19 Tune Street; when HD mode is enabled, it may crash on title screen with `CommReadMyAddr` / `CommPolling` on the stack. This is caused by dirty / incomplete data that is widely distributed.
