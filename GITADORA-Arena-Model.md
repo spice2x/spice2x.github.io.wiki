@@ -25,7 +25,12 @@ This should work by default; spice will scan for number of monitors connected to
 
 The monitor MUST support 4K@60Hz. Any smaller than that, the game will start with a black screen, and when it does occasionally render (alt+tab) you'll see a monitor error.
 
-#### Option B) fullscreen with 4 monitors (AC configuration)
+#### Option B) fullscreen with 2 monitors
+As of [#846](https://github.com/spice2x/spice2x.github.io/pull/846) you can select 2-monitor option and boot into full screen with a 4K primary monitor and a secondary touch screen.
+
+Once in the game, go into test menu and perform touch calibration to fix your touches not lining up.
+
+#### Option C) fullscreen with 4 monitors (AC configuration)
 
 Requires the following, which is the same as what an arcade cab uses:
 
@@ -37,10 +42,6 @@ Requires the following, which is the same as what an arcade cab uses:
 The port number depends on your GPU so you'll need to experiment.
 
 If the requirements are not met, the game will show monitor error on boot, but you can continue past it. You can probably plug in dummy DP cables for the monitors you don't have?
-
-#### What **DOESN'T** work in full screen
-
-Unfortunately, at this time, you cannot have one main monitor + second touch screen for the subscreen. The main screen needs to be adapter 0, and the subscreen to be adapter 3 (the last one), and it requires a lot more hacks in DirectX layer to fake a display adapter to fill the gaps.
 
 ### Windowed
 
