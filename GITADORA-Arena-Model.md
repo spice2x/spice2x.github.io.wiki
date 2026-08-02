@@ -25,7 +25,7 @@ This should work by default; spice will scan for number of monitors connected to
 
 The monitor MUST support 4K@60Hz. Any smaller than that, the game will start with a black screen, and when it does occasionally render (alt+tab) you'll see a monitor error.
 
-#### Option B) fullscreen with 2 monitors
+#### Option B) fullscreen with 2 monitors (4K@60Hz main monitor + touch monitor)
 As of [#846](https://github.com/spice2x/spice2x.github.io/pull/846) you can set `-gdlayout` to `2` boot into full screen with a 4K primary monitor and a secondary touch screen, omitting the side monitors.
 
 Once in the game, go into test menu and perform touch calibration to fix your touches not lining up.
