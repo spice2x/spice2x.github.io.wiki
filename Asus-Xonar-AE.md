@@ -14,7 +14,7 @@ The main purpose of this sound card is to use its ASIO capabilities in 7.1 chann
 > [!CAUTION]
 > Read this section before purchasing Xonar AE; it's not a good general purpose sound card.
 
-As described [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified), it will work great with games that officially use this card, which is just IIDX and SDVX for now.
+As described [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified), it will work great with games that officially use this card, which is just IIDX, SDVX, and GITADORA (Arena Model).
 
 It also seems to work well with PC rhythm games with ASIO support, such as [Infinitas](https://iidx.org/infinitas_asio), DJMAX, and EZ2ON.
 
