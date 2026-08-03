@@ -18,7 +18,7 @@ As described [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-mode
 
 It also seems to work well with PC rhythm games with ASIO support, such as [Infinitas](https://iidx.org/infinitas_asio), DJMAX, and EZ2ON.
 
-While the card works great for ASIO, it's actually **not** good for other games that use WASAPI, especially in exclusive mode. You will need to mess with various audio options to work around this, and even then, it might not be perfect.
+While the card works great for ASIO, it's actually great for other games that use WASAPI, especially in exclusive mode. You will need to mess with various audio options to work around this.
 
 You will also not be able to directly capture audio when ASIO is in use. You are able to adjust Windows audio volume, however.
 
