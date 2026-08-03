@@ -129,7 +129,7 @@ In SDVX access the test menu and increase the volume from 20 to 30. It'll help a
 
 You can also try to adjust the headphone impedance settings and the equalizer in Sonic Studio.
 
-Other than that, when in ASIO mode, it can be a quiet for both. Use a powered (analog) amplifier - that's what Konami uses on cabs.
+You can also try `WASAPI/ASIO Boost Audio Volume (-volumeboost)` option.
 
 ## Some PC games refuse to play sounds
 
