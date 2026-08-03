@@ -87,10 +87,6 @@ For GITADORA and popn, you can perform touch calibration in the test menu, which
 
 For IIDX / SDVX which lack calibration, you may need to tweak your GPU settings to stretch images (e.g., scaling options in NVIDIA Control Panel). You may also need to experiment with [CRU](https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU) - again, YMMV if it will help.
 
-### Overlay
-
-When using the touch screen, make sure the overlay is off (hidden). You don't need to disable the overlay feature entirely, just make sure it's not on the screen. This includes the FPS counter. The overlay can mess with touch coordinates on some configurations.
-
 ## Compatible monitors, white screen issue
 
 * IIDX: 1280x720@60Hz (16:9 ratio)
