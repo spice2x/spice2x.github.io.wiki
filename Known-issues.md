@@ -301,7 +301,7 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 ### PikaPika cabinet (High Cheers)
  * Windowed mode may perform very poorly (frequent frame drops); full screen should be much better.
  * When selecting which payment method, touch may take a while to register - this is a game bug, it's like that in the arcades too.
- * If characters render too small for you, your data is bad, this is not a bug.
+ * If characters render quarter of the normal size on the sides, your data is bad, this is not a bug.
 
 ## HELLO! pop'n music
  * Game may crash if it loses focus during initialization. Let the game fully initialize and don't click away to another window.
