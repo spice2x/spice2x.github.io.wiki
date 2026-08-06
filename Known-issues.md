@@ -186,7 +186,7 @@ When you would need to toggle flag(s) :
 ## IIDX
 
  * For camera hook (enabling webcams in-game) you have a few options: 
-    * IIDX 25-26: enable `-iidxcabcams` off and see if it works - YMMV, unless you're using official cams you will likely have poor experience.
+    * IIDX 25-26: set `-iidxcabcams` to `on` and see if your camera is detected - YMMV, unless you're using official cams you will likely have poor experience.
     * IIDX 27 and above: use `-iidxcamhook` option [described on this page](https://github.com/spice2x/spice2x.github.io/wiki/IIDX-Camera-Hook), should work for most webcams
  * **Depending on the type of DLL you have (003, 010, 012...) and the version of the DLL, you may not be able to freely switch between LDJ and TDJ modes just from spice. You will need to find a patcher to force LDJ mode, or TDJ mode, and in addition, enable the appropriate setting in spice.**
  * If you try to run older games (iidx26 and below) with `-iidxtdj` the game will fail to boot with USB I/O error, because TDJ didn't exist then. Simply omit the flag when running older games.
