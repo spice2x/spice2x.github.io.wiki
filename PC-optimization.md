@@ -162,6 +162,7 @@ difference between LDJ and TDJ.
 * If running UFC (Valk) mode on multiple monitors result in low frame rate, see the [section on Multiple Monitors](https://github.com/spice2x/spice2x.github.io/wiki/PC-optimization#multiple-monitors)
 
 ### SDVX Live2D frame drops
+* Ensure you are running the latest beta version of spice.
 * Try disabling `Image Resize` feature (press F11 and uncheck `Enable` under `Image Resize`) if it is enabled.
 * It's often solved by turning on XMP in BIOS, if it isn't on already.
 * Turning off VBS helps a lot as well, just make sure it's *actually* disabled and not just setting some registry keys someone on reddit told you to do. (open Task Manager and look for `Secure System`)
