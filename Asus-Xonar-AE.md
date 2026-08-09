@@ -111,6 +111,10 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 
 See [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/GITADORA-Arena-Model)
 
+## pop'n music High Cheers (pikapika pop-kun model)
+
+Does not use ASIO! You can use WASAPI, but if you want Exclusive, you'll need to set `WASAPI Exclusive Buffer Size (-exclusivebuffer)` to 16, otherwise audio will play in slow motion. If you still get glitches and crackles, increase it to 20.
+
 # Troubleshooting
 
 ## Headphones become quieter / muted when I card in
