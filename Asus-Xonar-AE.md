@@ -109,7 +109,7 @@ In SpiceCfg, leave `-sdvxasio` as blank. The game will try to use ASIO first, an
 
 ## GITADORA Arena Model
 
-See [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/GITADORA-Arena-Model)
+Cab uses XONAR but it's a bit more complex than IIDX/SDVX. See [this wiki page](https://github.com/spice2x/spice2x.github.io/wiki/GITADORA-Arena-Model)
 
 ## pop'n music High Cheers (pikapika pop-kun model)
 
