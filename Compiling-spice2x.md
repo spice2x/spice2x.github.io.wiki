@@ -12,6 +12,8 @@ If you fork the repo, you will also inherit Github Actions that will run the Doc
 
 See [`README.md`](https://github.com/spice2x/spice2x.github.io/blob/main/src/spice2x/README.md) included in the source file for more details on compiling on Arch Linux.
 
+Even if you're not using Docker, checkout the [Dockerfile](https://github.com/spice2x/spice2x.github.io/blob/main/src/spice2x/external/docker/Dockerfile) which gives you a list of packages needed to compile locally.
+
 If you're on Windows, WSL with Arch should also work in theory.
 
 ### Ubuntu
