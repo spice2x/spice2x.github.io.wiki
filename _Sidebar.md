@@ -27,6 +27,7 @@
 * [patches.json specification](https://github.com/spice2x/spice2x.github.io/wiki/patches.json-specification)
 * [HID Lights](https://github.com/spice2x/spice2x.github.io/wiki/HID-lights)
 * [Spice SDK](https://github.com/spice2x/spice2x.github.io/wiki/Spice-SDK)
+* [Video Stream](https://github.com/spice2x/spice2x.github.io/wiki/Video-Stream)
 * [Spice API](https://github.com/spice2x/spice2x.github.io/wiki/Spice-API)
 
 ## Other information
