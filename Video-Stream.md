@@ -20,7 +20,7 @@ The server ends the connection if the game changes resolution. Treat a closed co
 | --- | --- | --- |
 | Container | multipart/x-mixed-replace | none |
 | Bandwidth | ~20x higher | low |
-| Plays in a normal player | yes | some do, MPC and mpv both decode it |
+| Plays in a normal player | yes | yes |
 | Works in a browser | yes, in an `<img>` tag | no |
 | Client work | none | drives a decoder itself |
 
