@@ -1,5 +1,3 @@
-# Video Stream
-
 Guidance for building an app against the `-apistream` video stream: which format to use, what the parameters mean, and what the client is responsible for. The endpoint list and query parameters are in the main README.
 
 ## Connecting
