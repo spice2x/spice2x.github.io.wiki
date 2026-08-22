@@ -11,6 +11,8 @@ See https://github.com/spice2x/substream which is a web app that performs stream
 
 Open a plain HTTP GET and read the body until you close it or the server does. There is no handshake and no authentication.
 
+The URL is: `http://host:apiport+2/stream.mjpg` where host is the host IP and `apiport` is the value passed to `-api` (and then add two).
+
 A stream always begins at a keyframe, so there is nothing to seek and no startup state to recover.
 
 `screen`, `fps` and `q` are fixed for the life of a connection. Changing any of them means opening a new one.
