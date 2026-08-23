@@ -150,4 +150,4 @@ Decode on the platform side and render into a `Texture`. A platform channel hand
 - View only. Touch and other input still go through the JSON API, so a companion app needs both.
 - No authentication on the stream port. Anyone who can reach it can watch the screen.
 - WinXP builds have no video stream. Neither encoder is compiled in, so nothing listens on the stream port even with `-apistream`, `capture.get_streams()` returns no data, and the JSON API's JPEG screen capture is unavailable for the same reason.
-- Streaming has performance impact on the game. Limit to 30 FPS.
+- Streaming has performance impact on the game. Some games will be more sensitive than others, depending on the game engine. In general, limit streaming to 30 FPS.
