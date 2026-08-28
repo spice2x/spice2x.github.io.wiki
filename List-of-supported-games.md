@@ -127,7 +127,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Silent Scope: Bone Eater
 
-⚠️ Playable
+⚠️ Playable, needs some QoL work
 
 ### Charge Machine
 
