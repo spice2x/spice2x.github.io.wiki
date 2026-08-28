@@ -127,7 +127,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Silent Scope: Bone Eater
 
-❌ [Doesn't work](https://github.com/spice2x/spice2x.github.io/issues/114)
+⚠️ Playable
 
 ### Charge Machine
 
