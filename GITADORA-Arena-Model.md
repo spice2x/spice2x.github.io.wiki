@@ -30,7 +30,7 @@ You can set `-gdlayout` to `2` boot into full screen with a 4K primary monitor a
 
 Your touch monitor must support 800x1280 in portrait (16:10 monitor, not 16:9!!!). You need to rotate the monitor before launching the game.
 
-New in [PR 900](https://github.com/spice2x/spice2x.github.io/pull/900): `-gdasublayout` can be used to display the subscreen on a touch monitor in landscape orientation. It can also display the left / right monitors (live2d animations) on the sub monitor. It can also be combined with `-forceressub`.
+New in [PR 900](https://github.com/spice2x/spice2x.github.io/pull/900): `-gdasublayout` can be used to display the subscreen on a touch monitor in landscape orientation. It can also display the left / right monitors (live2d animations) on the sub monitor. It can be combined with `-forceressub`.
 
 Once in the game, go into test menu and perform touch calibration to fix your touches not lining up.
 
