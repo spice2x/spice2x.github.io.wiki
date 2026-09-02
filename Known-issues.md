@@ -85,7 +85,10 @@
     * GITADORA series uses WASAPI Exclusive @ 48kHz (excludes XG series). There are no shared mode audio patches (except Delta).
     * Check for `W:audio::wasapi: WrappedIAudioClient::IsFormatSupported failed` in the log.
     * If your DAC supports ASIO, you can try that instead following [this guide](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#exclusive-wasapi---asio-conversion).
- * In windowed mode, GITADORA reacts poorly when the window size is changed; symptoms range from the game taking a long time between scene transitions to backgrounds not showing in the UI. Try to stick to the original resolution if possible (720p).
+ * GITADORA is picky about being resized in windowed mode (pre-Delta only)
+     * When resized, side effects range from the game taking a long time between scene transitions to backgrounds not showing in the UI.
+     * This applies to `-windowresize` option and also the F11 menu which has been partially disabled.
+     * Therefore, stick to the original resolution (720p) for windowed mode.
  * To bind wailing for the official guitar controller, [see this issue](https://github.com/spice2x/spice2x.github.io/issues/688) and bind using the Buttons tab.
 
 ### XG2 / XG3
