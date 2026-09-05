@@ -274,10 +274,6 @@ This performs a downmix from 7.1 to 2 channel by extracting audio from specified
 
 # Other audio hooks and hacks
 
-[REAL](https://github.com/miniant-git/REAL) was used in the past to minimize DSound and shared mode WASAPI latency, but it is longer needed as the feature has been integrated into spice2x as of 2023-11-23 (see `Audio latency reduction for DSound and Shared Mode WASAPI` section above).
-
 [hypersonik](https://github.com/decafcode/hypersonik) for hooking older IIDX versions (IIDX24 and below) and pop'n music to output exclusive WASAPI instead of DSound, which significantly reduces latency. Can be used as an alternative to `-lowlatencysharedaudio`.
-
-[win-capture-audio](https://github.com/bozbez/win-capture-audio) OBS plugin for capturing audio from specific application.
 
 If you want to force the game to use a different audio device, you can use the Windows volume mixer and change the default output device on Windows 10/11, and then restart spice. If that's too difficult for you to figure out, you can try [EarTrumpet](https://apps.microsoft.com/detail/9nblggh516xp?hl=en-US&gl=US).
