@@ -55,7 +55,7 @@ Ask your server operator.
 
 Make sure `010-record-api.exe` is running before you launch the game.
 
-Carefully read the instructions on https://github.com/bookqaq/010-record-api, don't forget to apply the patch using the built-in web patcher inside 010-record-api (`Disable Server Region Check for Premium Area Functions` patch), and try again. This happens because Asphyxia Core sends region as `AX` but the game is expecting `JP`. This is regardless of what your client's region code is set to.
+Ensure Asphyxia Core version is updated; old versions run in AX region but the recording function is only enabled in JP region.
 
 ### Camera shows as blank (black image) in Play Recording video
 
