@@ -135,11 +135,15 @@
 ### VW
  * If your game freezes after carding in, make sure the `dx9on12` / `9on12` options are OFF. VW causes the 9on12 layer to crash or hang during certain screen transitions.
 
-### EG
+### EG, Nabla
+
+> [!IMPORTANT]
+> For non-NVIDIA GPU (AMD, Intel, Mac) - install https://github.com/drmext/sdvx-shader-fix to fix invisible lasers and Live2D crashing the game.
+
  * Laptops - especially ones with hybrid iGPU+dGPU configurations - seem to have a **lot** of trouble launching recent EG versions correctly. This includes: the window launching on the wrong monitor, failing to launch at the correct resolution and/or refresh rate, or just failing to launch completely. The main issue seems to be that the game uses Windows and NVIDIA APIs to determine monitor state, but ends up with wrong information on hybrid GPU configurations. There is no fix or workaround at the moment, other than playing in windowed mode (YMMV), or just switching to a desktop PC. [Issue 117](https://github.com/spice2x/spice2x.github.io/issues/117)
  * For EG, running on AMD GPUs (or Intel) will require a few workarounds, as the game takes a dependency on the NVIDIA SDK:
     * You MUST have x64 versions of nvcuda.dll and nvcuvid.dll next to soundvoltex.dll. Normally, these are bundled with NVIDIA GPU drivers and installed automatically, but if you don't have NVIDIA, you can use the stub DLLs included in the release package, starting with version `2023-12-27` and up. Look in the /stubs/64 folder.
-    * If you get graphical glitches, such as missing textures or invisible lasers, enable the `-dx9on12` option, but performance may vary depending on your GPU.
+    * If you get graphical glitches, such as missing textures, invisible lasers, or crashes with certain Live2D characters, install https://github.com/drmext/sdvx-shader-fix.
     * For running in VM mode with an AMD GPU, see the note below about the notes scroll speed issue.
  * Some songs with heavy Live2D effects may result in lowered framerate.
     * Live2D effects are mostly CPU bound, so ensure your CPU is at least an Intel 9400F or better.
