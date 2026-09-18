@@ -61,9 +61,9 @@ After you copy the stubs over and launch the game, if you get a popup dialog say
 
 ## Other game-specific dependencies
 
-### FutureTomTom 
+### FutureTomTom, DanEvo
 
-FutureTomTom requires Kinect v1.0 SDK, Kinect v1.0 Developer Tools, and DirectX SDK.
+Requiires Kinect v1.0 SDK, Kinect v1.0 Developer Tools, and DirectX SDK.
 
 v2.0 will **not** work. v1.8 should work.
 
