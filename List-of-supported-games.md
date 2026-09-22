@@ -161,4 +161,4 @@ Note: older versions of Jubeat (which?) runs at the wrong speed (45 FPS as oppos
 
 ### DANCE aROUND
 
-⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page. Requires compatible motion cameras.
+⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page. Requires compatible motion cameras. Only providing preliminary support, no QoL fixes.
