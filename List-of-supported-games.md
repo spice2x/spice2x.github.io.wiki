@@ -159,6 +159,11 @@ Note: older versions of Jubeat (which?) runs at the wrong speed (45 FPS as oppos
 
 ⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page.
 
+### Card Connect
+
+⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page. Print-to-file supported.
+
 ### DANCE aROUND
 
 ⚠️ Unity engine game - perfectly playable when connected to a proper server, but many options will not work, as described in FAQ page. Requires compatible motion cameras. Only providing preliminary support, no QoL fixes.
+
