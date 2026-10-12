@@ -401,6 +401,10 @@ See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens)
 
  * Windowed mode breaks touch and mouse hooks. Always use full screen for this game.
 
+## Card Connect
+
+ * If the game fails to boot after attempting to print things, try deleting `dev/raw/PrintReserveInfo` file to clear out the pending print queue.
+
 # Unity-based Games
 
 Spicetools was never designed to provide support for games based on the Unity engine. While a few games are supported, many basic features may be missing compared to the support for other games.
