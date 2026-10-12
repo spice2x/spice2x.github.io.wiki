@@ -3,12 +3,6 @@ This page explains how to properly set up a touch screen for IIDX Lightning Mode
 
 For general touch screen info, please see [this page](https://github.com/spice2x/spice2x.github.io/wiki/Touch-screens) instead.
 
-For streaming to a different PC, tablet, or phone, check out companion apps like:
-
- * [Substream](https://github.com/spice2x/substream)
- * [Spice L3](https://github.com/Longhorn3683/spicecompanion)
- * [SpiceCompose](https://github.com/C-F0x/SpiceCompose)
-
 ## Before reading rest of the page, please read these warnings:
 
 > [!CAUTION]
