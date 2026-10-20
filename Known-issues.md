@@ -435,6 +435,8 @@ Note that SpiceCompanion apps are not part of the spice2x project (not forked). 
  * Overlay widgets don't respond well to touch in most cases, requiring two taps in a row. This is due to a quirk of spice using raw input for touch, and it's unlikely to ever get fixed.
 
 # Physical NFC Card Readers
+## Hinata Lite
+As explained in [their documentation](https://hinata.neri.moe/en/game-setting/konami/), enabling Hinata Lite card reader to work with spice requires an extra payment to unlock. Do not contact spice2x devs about this.
 
 ## HID SmartCard (ACR122U)
 
