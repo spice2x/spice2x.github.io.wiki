@@ -66,6 +66,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 * DirectX 9on12 options may result in better or worse performance. This is entirely up to your GPU and the game you are trying to run. Generally, try leaving it off first (use DX9), and only if you have graphical corruption or crashing issues, switch to DX9on12.
 * Forcing triple buffering (using `-vsyncbuffer 3`) will reduce stuttering at the cost of slight visual latency.
 * Image Resize function (F11 menu) will use more of your GPU resources as it needs to render larger size textures. If you are on a low-end GPU, disable this.
+* Try `-maxframelatency 1` to reduce the number of frames queued up to your GPU. This can reduce the graphical input latency by a couple frames.
 
 # Audio
 * Prefer to use exclusive WASAPI or ASIO, and avoid shared mode WASAPI whenever possible. See [this page](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified) for more details.
@@ -76,6 +77,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
     * You may lose some features with this, however; e.g., Stereo Mix, multiple audio channel support, audio effects and filters, etc.
 * Try to disable `audio effects` in Windows audio settings, which may help with latency.
 * Motherboards with USB DAC as on-board audio will give you higher audio latency (see [Issue 501](https://github.com/spice2x/spice2x.github.io/issues/501)). Prefer ones with Realtek HD audio.
+* If you use ASIO with a DAC or an audio interface, try `-asiobuffersize 0` to force the game to use the minimum buffer size, as opposed to the preferred size, which may significantly reduce your audio latency.
 
 # Memory (RAM) and disk (hard drives)
 * Make sure you have enough RAM. 4gb isn't going to cut it these days, even on a minimal OS setup.
