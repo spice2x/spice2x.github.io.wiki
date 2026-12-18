@@ -73,7 +73,7 @@ These won't help with stuttering, but may help with keeping a steady framerate, 
 * For games with shared audio (DirectSound or WASAPI Shared Mode) - try `Low Latency Shared Audio` option to reduce latency. See [here](https://github.com/spice2x/spice2x.github.io/wiki/Audio-modes-demystified#audio-latency-reduction-for-dsound-and-shared-mode-wasapi) for more details.
 * Don't run audio over HDMI or DisplayPort as they may add significant latency and/or be the source of desyncs.
 * Using optical out (SPDIF) port from audio cards usually results in higher latency than analog output.
-* Try using [Windows inbox audio driver](https://matthewvaneerde.wordpress.com/2010/08/23/troubleshooting-how-to-install-the-microsoft-hd-audio-class-driver/) - especially if you have a Realtek audio device, since their drivers can introduce higher latency. The typical minimum latency for Realtek's driver is 10ms, but Windows inbox driver can reach <3ms.
+* For onboard Realtek, try using [Windows inbox audio driver](https://matthewvaneerde.wordpress.com/2010/08/23/troubleshooting-how-to-install-the-microsoft-hd-audio-class-driver/) - especially if you have a Realtek audio device, since their drivers can introduce higher latency. The typical minimum latency for Realtek's driver is 10ms, but Windows inbox driver can reach <3ms.
     * You may lose some features with this, however; e.g., Stereo Mix, multiple audio channel support, audio effects and filters, etc.
 * Try to disable `audio effects` in Windows audio settings, which may help with latency.
 * Motherboards with USB DAC as on-board audio will give you higher audio latency (see [Issue 501](https://github.com/spice2x/spice2x.github.io/issues/501)). Prefer ones with Realtek HD audio.
