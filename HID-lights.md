@@ -41,7 +41,7 @@ Some proprietary protocols are supported:
 * SMX stage / cab (requires [custom DLL](https://github.com/spice2x/spice2x.github.io/issues/228))
 
 ### SpiceSDK
-SDK lets you write a DLL plugin that can control lights directly.
+[SDK](https://github.com/spice2x/spice2x.github.io/wiki/Spice-SDK) lets you write a DLL plugin that can control lights directly.
 
 ### SpiceAPI
 
