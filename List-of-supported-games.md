@@ -21,7 +21,7 @@ We regularly perform tests to ensure all of these games have accurate status bel
 
 ### Beatstream
 
-✅ First game, Animu Tribe
+✅ 
 
 ### Dance Dance Revolution
 
