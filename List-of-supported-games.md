@@ -55,11 +55,11 @@ Note: older versions of Jubeat (which?) runs at the wrong speed (45 FPS as oppos
 
 ### Museca
 
-✅ Both versions
+✅ 
 
 ### Nostalgia
 
-✅ All versions. MIDI supported.
+✅ MIDI supported.
 
 ### Pop'n Music
 
@@ -73,7 +73,7 @@ Note: older versions of Jubeat (which?) runs at the wrong speed (45 FPS as oppos
 
 ### Reflec Beat
 
-✅ All versions (Touchscreen supported)
+✅ Touchscreen supported
 
 ### Tenkaichi Shogikai
 
