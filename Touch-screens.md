@@ -12,7 +12,11 @@ While RB cabs technically use a 27" monitor, the visible gameplay area is only a
 
 RB cabinets use high-frequency polling of IR sensor grid, which means you may see dropped inputs when holding two or more fingers! If you use two fingers to hold touch points [X1, Y1] and [X2, Y2], game cannot recognize another touch point near [X1, Y2] and [X2, Y1]. This is an issue on real cabs too, you just gotta live with it, or learn to play around it; it's a limitation of IR sensor grid technology.
 
-RB requires you to do upward flick motions, which often fails to register when playing with capacitive touch screens. The game engine expects a long & quick swipe motion, which is possible on IR grids with high poll rate, but more difficult to detect on capacitive screens. You don't need to flick straight upwards, you can do a side swipe (slightly angled toward opponent) or a complete downward swipe, which is easier on your fingers.
+RB requires you to do upward flick motions, which often fails to register when playing with capacitive touch screens.
+
+The game engine expects a long & quick swipe motion, which is possible on IR grids with high poll rate, but more difficult to detect on capacitive screens. You don't need to flick straight upwards, you can do a side swipe (slightly angled toward opponent) or a complete downward swipe, which is easier on your fingers.
+
+Remember that your timing also must be perfect (`JUST`) on gold notes to trigger the JUST REFLEC. Many people get miss the timing window and falsely assume that it's a touch issue.
 
 If you have issues with touch, try the following:
  * enable `RB Touch Debug Overlay (-rbtouchdebug)` option and see if red lines line up with your finger - these simulate the IR grid
